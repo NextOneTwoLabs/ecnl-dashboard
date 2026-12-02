@@ -1,7 +1,6 @@
 date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchID
 2026-11-21,10:00 AM,Group Play,Pittsburgh Riverhounds ECNL G2010/11,1,2,Tennessee SC ECNL G2010/11,Montour Junction Sports Complex,Field 2,On Time,1133067
 2026-11-21,10:45 AM,Group Play,WNY Flash ECNL G2010/11,0,2,FC Alliance TN ECNL G2010/11,Flash Fields,Field A,On Time,1133064
-2026-11-21,11:45 AM,Group Play,Internationals SC ECNL G2010/2011,,,Cleveland Force SC ECNL G2010/11,Pinnacle Sports,OT 11v11,On Time,1132860
 2026-11-21,11:45 AM,Group Play,Ohio Premier ECNL G2010/11,4,1,GTFC Impact ECNL G2010/11,The Wellington School (Turf),Field 1,On Time,1132866
 2026-11-22,09:00 AM,Group Play,WNY Flash ECNL G2010/11,2,1,Tennessee SC ECNL G2010/11,Flash Fields,Field B,On Time,1133046
 2026-11-22,10:15 AM,Group Play,Pittsburgh Riverhounds ECNL G2010/11,3,0,FC Alliance TN ECNL G2010/11,Highmark Stadium,Field 1,On Time,1133049
@@ -14,6 +13,7 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-03-06,TBD,Group Play,GTFC Impact ECNL G2010/11,,,Pittsburgh Riverhounds ECNL G2010/11,,,On Time,1132911
 2027-03-07,TBD,Group Play,Ohio Premier ECNL G2010/11,,,Pittsburgh Riverhounds ECNL G2010/11,,,On Time,1132923
 2027-03-07,TBD,Group Play,GTFC Impact ECNL G2010/11,,,WNY Flash ECNL G2010/11,,,On Time,1132926
+2027-03-13,10:30 AM,Group Play,Internationals SC ECNL G2010/2011,,,Cleveland Force SC ECNL G2010/11,Pinnacle Sports,OT 11v11,On Time,1132860
 2027-03-20,TBD,Group Play,Cleveland Force SC ECNL G2010/11,,,WNY Flash ECNL G2010/11,,,On Time,1132959
 2027-03-20,TBD,Group Play,GTFC Impact ECNL G2010/11,,,Indy Eleven ECNL G2010/11,,,On Time,1132965
 2027-03-20,TBD,Group Play,Ohio Premier ECNL G2010/11,,,FC Pride Elite ECNL G2010/11,,,On Time,1132968
