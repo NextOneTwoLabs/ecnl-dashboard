@@ -1,7 +1,7 @@
 {"schema":1
 ,"season":"2026-27"
 ,"base":"2026-07-01"
-,"build":"bd133db639c43e4f"
+,"build":"ad371a35d3571d6e"
 ,"flights":{
 "40551":[4263,"c","GU13","ECNL"]
 ,"40552":[4263,"c","GU14","ECNL"]
@@ -5732,10 +5732,10 @@
 ,[1,2979999,40601,133027,81125,null,null,null,null,null,null,null,[1,0]]
 ,[1,2979999,40600,133029,99201,null,null,null,null,null,null,null,[1,0]]
 ,[1,2979999,40599,133032,121185,null,null,null,null,null,null,null,[1,0]]
-,[1,2979999,40604,130900,131920,null,null,null,null,null,null,null,[1,0]]
-,[1,2979999,40603,130975,131921,null,null,null,null,null,null,null,[1,0]]
-,[1,2979999,40602,130974,131922,null,null,null,null,null,null,null,[1,0]]
-,[1,2979999,40601,130972,131923,null,null,null,null,null,null,null,[1,0]]
+,[1,2971100,40604,130900,131920,null,null,null,null,6698,9,null,[1,0]]
+,[1,2970900,40603,130975,131921,null,null,null,null,6698,9,null,[1,0]]
+,[1,2971300,40602,130974,131922,null,null,null,null,6698,9,null,[1,0]]
+,[1,2971300,40601,130972,131923,null,null,null,null,6698,8,null,[1,0]]
 ,[1,2979999,40600,126748,131924,null,null,null,null,null,null,null,[1,0]]
 ,[1,2979999,40599,126631,131925,null,null,null,null,null,null,null,[1,0]]
 ,[1,2979999,40604,26385,42498,null,null,null,null,null,null,null,[1,0]]
