@@ -1,7 +1,7 @@
 {"schema":1
 ,"season":"2026-27"
 ,"base":"2026-07-01"
-,"build":"ad371a35d3571d6e"
+,"build":"e7912b5aa2dfb6f8"
 ,"flights":{
 "40551":[4263,"c","GU13","ECNL"]
 ,"40552":[4263,"c","GU14","ECNL"]
@@ -4582,7 +4582,7 @@
 ,[1,2131100,40607,111175,71847,null,null,null,null,3192,9,null,[1,0]]
 ,[1,2130900,40606,78763,111254,null,null,null,null,3192,10,null,[1,0]]
 ,[1,2130900,40605,129323,132370,null,null,null,null,3192,9,null,[1,0]]
-,[1,2131100,40610,59502,58631,null,null,null,null,2214,"NOKC Red 4",null,[1,0]]
+,[1,1651130,40610,59502,58631,null,null,null,null,2214,"NOKC Red 5",null,[1,0]]
 ,[1,2131300,40609,61013,69251,null,null,null,null,2214,"NOKC Red 4",null,[1,0]]
 ,[1,2131300,40608,80774,81431,null,null,null,null,2214,"NOKC Red 3",null,[1,0]]
 ,[1,2131300,40607,94440,95108,null,null,null,null,2213,"ESC 4",null,[1,0]]
