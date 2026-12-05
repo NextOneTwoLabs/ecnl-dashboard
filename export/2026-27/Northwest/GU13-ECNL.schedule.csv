@@ -1,5 +1,5 @@
 date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchID
-2026-12-12,TBD,Group Play,PacNW SC ECNL G2013/14,,,Eastside FC ECNL G2013/14,,,On Time,1058629
+2026-12-12,09:00 AM,Group Play,PacNW SC ECNL G2013/14,,,Eastside FC ECNL G2013/14,Valley Ridge,Field 1,On Time,1058629
 2026-12-12,12:00 PM,Group Play,Portland Thorns ECNL G2013/14,,,Oregon Surf ECNL G2013/14,Tualatin High School,Upper Turf,On Time,1058630
 2026-12-12,01:00 PM,Group Play,Washington Premier ECNL G2013/14,,,Avalanche ECNL G2013/14,WPFC Field Complex,Field 3,On Time,1058632
 2026-12-12,01:30 PM,Group Play,XF ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Grasslawn Park,Field 1,On Time,1058633
@@ -82,9 +82,9 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-04-18,TBD,Group Play,Avalanche ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1059095
 2027-04-18,09:00 AM,Group Play,La Roca FC ECNL G2013/14,,,Oregon Surf ECNL G2013/14,La Roca Park,Field 2,On Time,1059092
 2027-04-18,01:30 PM,Group Play,Avalanche ECNL G2013/14,,,Oregon Surf ECNL G2013/14,St. Joseph Catholic High School,Turf Field,On Time,1059094
-2027-04-24,TBD,Group Play,Oregon Surf ECNL G2013/14,,,Seattle United ECNL G2013/14,,,On Time,1059122
 2027-04-24,TBD,Group Play,Portland Thorns ECNL G2013/14,,,XF ECNL G2013/14,,,On Time,1059123
 2027-04-24,TBD,Group Play,Avalanche ECNL G2013/14,,,PacNW SC ECNL G2013/14,,,On Time,1059124
+2027-04-24,10:00 AM,Group Play,Oregon Surf ECNL G2013/14,,,Seattle United ECNL G2013/14,Mountain View Champions Park,Field 3,On Time,1059122
 2027-04-24,01:30 PM,Group Play,La Roca FC ECNL G2013/14,,,Washington Premier ECNL G2013/14,La Roca Park,Field 1,On Time,1059121
 2027-04-25,TBD,Group Play,Portland Thorns ECNL G2013/14,,,Seattle United ECNL G2013/14,,,On Time,1059147
 2027-04-25,09:00 AM,Group Play,La Roca FC ECNL G2013/14,,,PacNW SC ECNL G2013/14,La Roca Park,Field 2,On Time,1059145
