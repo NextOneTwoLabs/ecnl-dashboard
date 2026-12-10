@@ -1,25 +1,25 @@
 date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchID
 2026-12-12,09:00 AM,Group Play,PacNW SC ECNL G2013/14,,,Eastside FC ECNL G2013/14,Valley Ridge,Field 1,On Time,1058629
 2026-12-12,12:00 PM,Group Play,Portland Thorns ECNL G2013/14,,,Oregon Surf ECNL G2013/14,Tualatin High School,Upper Turf,On Time,1058630
+2026-12-12,12:00 PM,Group Play,Seattle United ECNL G2013/14,,,La Roca FC ECNL G2013/14,Ingraham High School,North,On Time,1058631
 2026-12-12,01:00 PM,Group Play,Washington Premier ECNL G2013/14,,,Avalanche ECNL G2013/14,WPFC Field Complex,Field 3,On Time,1058632
 2026-12-12,01:30 PM,Group Play,XF ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Grasslawn Park,Field 1,On Time,1058633
-2026-12-12,02:00 PM,Group Play,Seattle United ECNL G2013/14,,,La Roca FC ECNL G2013/14,Ingraham High School,South,On Time,1058631
 2026-12-13,09:00 AM,Group Play,XF ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Marymoor Park,Field 5,On Time,1058661
 2026-12-13,11:00 AM,Group Play,Seattle United ECNL G2013/14,,,Avalanche ECNL G2013/14,Ingraham High School,Stadium,On Time,1058659
 2026-12-13,01:00 PM,Group Play,Washington Premier ECNL G2013/14,,,La Roca FC ECNL G2013/14,WPFC Field Complex,Field 4,On Time,1058660
-2027-01-16,TBD,Group Play,Oregon Surf ECNL G2013/14,,,Boise Thorns ECNL G2013/14,,,On Time,1058677
 2027-01-16,TBD,Group Play,PacNW SC ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1058678
+2027-01-16,02:00 PM,Group Play,Oregon Surf ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Valley Ridge Park,Field 2,On Time,1058677
 2027-01-17,TBD,Group Play,PacNW SC ECNL G2013/14,,,Oregon Surf ECNL G2013/14,,,On Time,1058689
 2027-01-17,TBD,Group Play,Portland Thorns ECNL G2013/14,,,Boise Thorns ECNL G2013/14,,,On Time,1058690
-2027-01-17,TBD,Group Play,XF ECNL G2013/14,,,Washington Premier ECNL G2013/14,,,On Time,1058691
+2027-01-17,09:00 AM,Group Play,XF ECNL G2013/14,,,Washington Premier ECNL G2013/14,Marymoor Park,Field 1,On Time,1058691
 2027-01-23,TBD,Group Play,PacNW SC ECNL G2013/14,,,XF ECNL G2013/14,,,On Time,1058708
 2027-01-23,11:00 AM,Group Play,Eastside FC ECNL G2013/14,,,Portland Thorns ECNL G2013/14,PRESTON PARK ATHLETIC FIELDS,Field 3,On Time,1058707
 2027-01-23,01:00 PM,Group Play,Washington Premier ECNL G2013/14,,,Seattle United ECNL G2013/14,WPFC Field Complex,Field 4,On Time,1058709
 2027-01-30,TBD,Group Play,PacNW SC ECNL G2013/14,,,Avalanche ECNL G2013/14,,,On Time,1058726
 2027-01-30,TBD,Group Play,Washington Premier ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1058728
-2027-01-30,TBD,Group Play,XF ECNL G2013/14,,,Oregon Surf ECNL G2013/14,,,On Time,1058729
 2027-01-30,07:30 AM,Group Play,Seattle United ECNL G2013/14,,,Boise Thorns ECNL G2013/14,TBD,Field 2,On Time,1058727
 2027-01-30,11:00 AM,Group Play,Eastside FC ECNL G2013/14,,,La Roca FC ECNL G2013/14,PRESTON PARK ATHLETIC FIELDS,Field 3,On Time,1058725
+2027-01-30,11:00 AM,Group Play,XF ECNL G2013/14,,,Oregon Surf ECNL G2013/14,Marymoor Park,Field 2,On Time,1058729
 2027-01-31,TBD,Group Play,PacNW SC ECNL G2013/14,,,La Roca FC ECNL G2013/14,,,On Time,1058756
 2027-01-31,06:00 AM,Group Play,Seattle United ECNL G2013/14,,,Portland Thorns ECNL G2013/14,TBD,Field 2,On Time,1058757
 2027-01-31,09:00 AM,Group Play,Eastside FC ECNL G2013/14,,,Avalanche ECNL G2013/14,PRESTON PARK ATHLETIC FIELDS,Field 3,On Time,1058755
@@ -42,10 +42,10 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-03-06,TBD,Group Play,Oregon Surf ECNL G2013/14,,,La Roca FC ECNL G2013/14,,,On Time,1058858
 2027-03-06,TBD,Group Play,Portland Thorns ECNL G2013/14,,,La Roca FC ECNL G2013/14,,,On Time,1058860
 2027-03-06,TBD,Group Play,Portland Thorns ECNL G2013/14,,,Avalanche ECNL G2013/14,,,On Time,1058861
+2027-03-06,TBD,Group Play,Oregon Surf ECNL G2013/14,,,Avalanche ECNL G2013/14,,,On Time,1058889
+2027-03-06,TBD,Group Play,Portland Thorns ECNL G2013/14,,,La Roca FC ECNL G2013/14,,,On Time,1058890
 2027-03-06,10:00 AM,Group Play,Oregon Surf ECNL G2013/14,,,Avalanche ECNL G2013/14,Mountain View Champions Park,Field 3,On Time,1058859
 2027-03-07,TBD,Group Play,Boise Thorns ECNL G2013/14,,,Eastside FC ECNL G2013/14,,,On Time,1058887
-2027-03-07,TBD,Group Play,Oregon Surf ECNL G2013/14,,,Avalanche ECNL G2013/14,,,On Time,1058889
-2027-03-07,TBD,Group Play,Portland Thorns ECNL G2013/14,,,La Roca FC ECNL G2013/14,,,On Time,1058890
 2027-03-07,TBD,Group Play,Portland Thorns ECNL G2013/14,,,Avalanche ECNL G2013/14,,,On Time,1058891
 2027-03-07,TBD,Group Play,XF ECNL G2013/14,,,Seattle United ECNL G2013/14,,,On Time,1058892
 2027-03-07,02:00 PM,Group Play,Oregon Surf ECNL G2013/14,,,La Roca FC ECNL G2013/14,Mountain View Champions Park,Field 3,On Time,1058888
@@ -74,13 +74,13 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-04-17,TBD,Group Play,Boise Thorns ECNL G2013/14,,,PacNW SC ECNL G2013/14,,,On Time,1059055
 2027-04-17,TBD,Group Play,La Roca FC ECNL G2013/14,,,Oregon Surf ECNL G2013/14,,,On Time,1059056
 2027-04-17,TBD,Group Play,Avalanche ECNL G2013/14,,,Oregon Surf ECNL G2013/14,,,On Time,1059058
+2027-04-17,TBD,Group Play,La Roca FC ECNL G2013/14,,,Oregon Surf ECNL G2013/14,,,On Time,1059092
+2027-04-17,TBD,Group Play,Avalanche ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1059095
 2027-04-17,01:30 PM,Group Play,La Roca FC ECNL G2013/14,,,Portland Thorns ECNL G2013/14,La Roca Park,Field 1,On Time,1059057
 2027-04-17,01:30 PM,Group Play,Avalanche ECNL G2013/14,,,Portland Thorns ECNL G2013/14,St. Joseph Catholic High School,Turf Field,On Time,1059059
 2027-04-17,02:00 PM,Group Play,Washington Premier ECNL G2013/14,,,Eastside FC ECNL G2013/14,WPFC Field Complex,Field 3,On Time,1059060
 2027-04-18,TBD,Group Play,Boise Thorns ECNL G2013/14,,,Seattle United ECNL G2013/14,,,On Time,1059091
 2027-04-18,TBD,Group Play,La Roca FC ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1059093
-2027-04-18,TBD,Group Play,Avalanche ECNL G2013/14,,,Portland Thorns ECNL G2013/14,,,On Time,1059095
-2027-04-18,09:00 AM,Group Play,La Roca FC ECNL G2013/14,,,Oregon Surf ECNL G2013/14,La Roca Park,Field 2,On Time,1059092
 2027-04-18,01:30 PM,Group Play,Avalanche ECNL G2013/14,,,Oregon Surf ECNL G2013/14,St. Joseph Catholic High School,Turf Field,On Time,1059094
 2027-04-24,TBD,Group Play,Portland Thorns ECNL G2013/14,,,XF ECNL G2013/14,,,On Time,1059123
 2027-04-24,TBD,Group Play,Avalanche ECNL G2013/14,,,PacNW SC ECNL G2013/14,,,On Time,1059124
