@@ -1,7 +1,7 @@
 {"schema":1
 ,"season":"2026-27"
 ,"base":"2026-07-01"
-,"build":"818e9cc1f5651885"
+,"build":"bfc6e76fd6c53b5a"
 ,"flights":{
 "40551":[4263,"c","GU13","ECNL"]
 ,"40552":[4263,"c","GU14","ECNL"]
@@ -4630,7 +4630,7 @@
 ,[1,2341115,40607,71847,95047,null,null,null,null,3728,"West Turf",null,[1,0]]
 ,[1,2340900,40606,111254,90652,null,null,null,null,3728,"West Turf",null,[1,0]]
 ,[1,2340900,40605,132370,132180,null,null,null,null,3728,"Middle Turf",null,[1,0]]
-,[1,1611900,40610,59553,58541,null,null,null,null,8794,3,null,[1,0]]
+,[1,1611900,40610,59553,58541,1,5,null,null,8794,3,null,[1,0]]
 ,[1,2901300,40609,48667,46266,null,null,null,null,8794,"Field B",null,[1,0]]
 ,[1,2901100,40608,80765,63889,null,null,null,null,8794,"Field B",null,[1,0]]
 ,[1,2901300,40607,116000,94652,null,null,null,null,8794,"Field A",null,[1,0]]
@@ -4666,7 +4666,7 @@
 ,[1,2971300,40607,94652,134488,null,null,null,null,480,10,null,[1,0]]
 ,[1,2971100,40606,115991,134489,null,null,null,null,480,12,null,[1,0]]
 ,[1,2970900,40605,96490,134490,null,null,null,null,480,10,null,[1,0]]
-,[1,1611900,40610,68973,59562,null,null,null,null,8794,"Championship Field",null,[1,0]]
+,[1,1611900,40610,68973,59562,2,5,null,null,8794,"Championship Field",null,[1,0]]
 ,[1,2971300,40609,68974,66050,null,null,null,null,8794,"TBD",null,[1,0]]
 ,[1,2971100,40608,80240,81882,null,null,null,null,8794,"TBD",null,[1,0]]
 ,[1,2971100,40607,59609,59566,null,null,null,null,8794,"TBD",null,[1,0]]

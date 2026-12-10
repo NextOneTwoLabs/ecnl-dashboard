@@ -1,12 +1,12 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,Real Colorado National ECNL G2008/09,Real Colorado,58631,13,11,0,2,35,2.69,40,9,31
-2,FC Dallas Youth ECNL G2008/09,FC Dallas Youth,58541,13,11,1,1,34,2.62,36,11,25
-3,SOLAR SC ECNL G2008/09,Solar SC,59562,12,10,2,0,30,2.5,34,12,22
+2,FC Dallas Youth ECNL G2008/09,FC Dallas Youth,58541,14,12,1,1,37,2.64,41,12,29
+3,SOLAR SC ECNL G2008/09,Solar SC,59562,13,11,2,0,33,2.54,39,14,25
 4,FC Westlake ECNL G2008/09,FC Westlake ,131277,15,10,3,2,32,2.13,46,26,20
 5,Challenge SC ECNL G2008/09,Challenge SC,129337,15,6,4,5,23,1.53,27,27,0
 6,OK Energy FC ECNL G2008/09,Oklahoma Energy FC,59502,9,4,4,1,13,1.44,26,19,7
-7,Sting Royal ECNL G2008/09,Sting Soccer Club,68973,13,4,3,6,18,1.38,23,20,3
-8,Sting Black ECNL G2008/09,Sting Soccer Club,59553,12,5,6,1,16,1.33,23,20,3
+7,Sting Royal ECNL G2008/09,Sting Soccer Club,68973,14,4,4,6,18,1.29,25,25,0
+8,Sting Black ECNL G2008/09,Sting Soccer Club,59553,13,5,7,1,16,1.23,24,25,-1
 9,Dallas Texans ECNL G2008/09,Dallas Texans,134483,13,5,7,1,16,1.23,22,45,-23
 10,Colorado Storm ECNL G2008/09,Colorado Storm,59850,12,4,6,2,14,1.17,21,26,-5
 11,DKSC ECNL G2008/09,DKSC,47082,13,4,7,2,14,1.08,26,32,-6
