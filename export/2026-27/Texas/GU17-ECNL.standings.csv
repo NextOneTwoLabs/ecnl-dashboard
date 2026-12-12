@@ -1,6 +1,6 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,Colorado Storm ECNL G2009/10,Colorado Storm,69485,12,9,0,3,30,2.5,29,9,20
-2,Sting Black ECNL G2009/10,Sting Soccer Club,48667,9,7,1,1,22,2.44,27,11,16
+2,Sting Black ECNL G2009/10,Sting Soccer Club,48667,10,8,1,1,25,2.5,29,12,17
 3,SOLAR SC ECNL G2009/10,Solar SC,66050,9,7,1,1,22,2.44,27,5,22
 4,FC Dallas Youth ECNL G2009/10,FC Dallas Youth,46266,11,7,2,2,23,2.09,32,12,20
 5,Real Colorado National ECNL G2009/10,Real Colorado,69251,13,9,4,0,27,2.08,33,12,21
@@ -12,6 +12,6 @@ rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 11,Dallas Texans ECNL G2009/10,Dallas Texans,134485,11,3,6,2,11,1.0,15,28,-13
 12,OK Energy FC ECNL G2009/10,Oklahoma Energy FC,61013,9,2,6,1,7,0.78,16,20,-4
 13,West Side Alliance ECNL G2009/10,West Side Alliance SC,110467,9,2,6,1,7,0.78,10,24,-14
-14,Colorado Rush ECNL G2009/10,Colorado Rush,94985,10,1,8,1,4,0.4,6,26,-20
-15,Real Colorado Athletico ECNL G2009/10,Real Colorado,69250,11,1,9,1,4,0.36,6,29,-23
-16,DKSC ECNL G2009/10,DKSC,68923,8,0,8,0,0,0.0,3,36,-33
+14,Colorado Rush ECNL G2009/10,Colorado Rush,94985,11,2,8,1,7,0.64,9,27,-18
+15,Real Colorado Athletico ECNL G2009/10,Real Colorado,69250,12,1,10,1,4,0.33,7,31,-24
+16,DKSC ECNL G2009/10,DKSC,68923,9,0,9,0,0,0.0,4,39,-35

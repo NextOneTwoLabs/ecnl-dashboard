@@ -11,7 +11,6 @@
 {"season":"2024-25","stage":"Playoffs","eventID":3865,"eventName":"ECNL Girls National Playoffs","divisionID":18501,"division":"G2010","flightID":32793,"flightName":"Champions League","tier":"Champions League","teamID":68924,"games":3,"played":3,"w":0,"d":2,"l":1,"gf":3,"ga":6,"group":{"name":"Group G","pos":3,"of":4},"reached":null,"champion":false,"cup":null,"reconstructed":false,"dataGap":false},
 {"season":"2025-26","stage":"Playoffs & Finals","eventID":4251,"eventName":"ECNL Girls National Playoffs and Finals","divisionID":21549,"division":"G2010","flightID":39385,"flightName":"Champions League","tier":"Champions League","teamID":68924,"games":3,"played":3,"w":1,"d":0,"l":2,"gf":5,"ga":5,"group":null,"reached":"Round of 32","champion":false,"cup":"Champions League Cup: Quarterfinals","reconstructed":false,"dataGap":false}
 ],"showcases":[],"maybe":[
-{"season":"2026-27","teamID":131497,"name":"GSA ECNL G2009/10","division":"GU17","conference":"Southeast"},
 {"season":"2026-27","teamID":131498,"name":"GSA ECNL G2010/11","division":"GU16","conference":"Southeast"}
 ]}
 ]}

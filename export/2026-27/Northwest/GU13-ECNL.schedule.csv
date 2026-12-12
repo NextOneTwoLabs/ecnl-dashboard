@@ -1,7 +1,7 @@
 date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchID
-2026-12-12,09:00 AM,Group Play,PacNW SC ECNL G2013/14,,,Eastside FC ECNL G2013/14,Valley Ridge,Field 1,On Time,1058629
-2026-12-12,12:00 PM,Group Play,Portland Thorns ECNL G2013/14,,,Oregon Surf ECNL G2013/14,Tualatin High School,Upper Turf,On Time,1058630
-2026-12-12,12:00 PM,Group Play,Seattle United ECNL G2013/14,,,La Roca FC ECNL G2013/14,Ingraham High School,North,On Time,1058631
+2026-12-12,09:00 AM,Group Play,PacNW SC ECNL G2013/14,1,2,Eastside FC ECNL G2013/14,Valley Ridge,Field 1,On Time,1058629
+2026-12-12,12:00 PM,Group Play,Portland Thorns ECNL G2013/14,5,0,Oregon Surf ECNL G2013/14,Tualatin High School,Upper Turf,On Time,1058630
+2026-12-12,12:00 PM,Group Play,Seattle United ECNL G2013/14,2,1,La Roca FC ECNL G2013/14,Ingraham High School,North,On Time,1058631
 2026-12-12,01:00 PM,Group Play,Washington Premier ECNL G2013/14,,,Avalanche ECNL G2013/14,WPFC Field Complex,Field 3,On Time,1058632
 2026-12-12,01:30 PM,Group Play,XF ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Grasslawn Park,Field 1,On Time,1058633
 2026-12-13,09:00 AM,Group Play,XF ECNL G2013/14,,,Boise Thorns ECNL G2013/14,Marymoor Park,Field 5,On Time,1058661

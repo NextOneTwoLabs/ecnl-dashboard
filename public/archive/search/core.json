@@ -1,6 +1,6 @@
 {"schema":2
-,"build":"e3d9bc2ecbe808e0"
-,"directoryBuild":"cf6a055be680abaa"
+,"build":"35c710a094c2e513"
+,"directoryBuild":"26db3eb078649641"
 ,"activeSeason":"2026-27"
 ,"seasons":["2020-21","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"]
 ,"birthYears":[2002,2014]
@@ -819,7 +819,7 @@
 ,{"b":[2002,2003],"c":21,"s":[[0,47965,"Eagles SC ECNL GU18/U19 Composite",0,5,10,14]]}
 ,{"b":[2002,2003],"c":68,"s":[[0,48009,"Eastside FC ECNL GU18/U19 Composite",5,5,4,5]]}
 ,{"b":[2008],"c":94,"s":[[0,48226,"Pride SC ECNL GU13",5,12,3,5],[1,48226,"Pride SC ECNL GU14",5,13,4,6],[2,35220,"Pride SC ECNL G08",5,14,8,14],[3,35220,"Pride SC ECNL G08",6,15,14,16]]}
-,{"b":[2009],"best":0,"c":74,"e":[[4,8,0,"Group 2/4"],[5,10,10,"Semifinals"]],"s":[[1,4298,"Pittsburgh Riverhounds ECNL GU13",9,22,6,6],[2,4298,"Pittsburgh Riverhounds ECNL G09",9,23,5,6],[3,4298,"Pittsburgh Riverhounds ECNL G09",9,24,6,6],[4,4298,"Pittsburgh Riverhounds ECNL G09",9,25,2,12],[5,4298,"Pittsburgh Riverhounds ECNL G09",9,26,3,6],[6,4298,"Pittsburgh Riverhounds ECNL G2008/09",9,27,7,12]]}
+,{"b":[2009],"best":0,"c":74,"e":[[4,8,0,"Group 2/4"],[5,10,10,"Semifinals"]],"s":[[1,4298,"Pittsburgh Riverhounds ECNL GU13",9,22,6,6],[2,4298,"Pittsburgh Riverhounds ECNL G09",9,23,5,6],[3,4298,"Pittsburgh Riverhounds ECNL G09",9,24,6,6],[4,4298,"Pittsburgh Riverhounds ECNL G09",9,25,2,12],[5,4298,"Pittsburgh Riverhounds ECNL G09",9,26,3,6],[6,4298,"Pittsburgh Riverhounds ECNL G2008/09",9,27,9,12]]}
 ,{"b":[2006],"best":2,"c":108,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 2/4"],[3,6,0,"Round of 16"]],"s":[[1,4624,"Legends FC ECNL GU16",0,18,1,9],[2,4624,"Legends FC ECNL G06",0,19,3,9],[3,4624,"Legends FC ECNL G06/05",0,20,1,9]]}
 ,{"b":[2009],"best":4,"c":21,"e":[[1,2,0,"Group 1/4"],[2,4,0,"Group 3/4"],[3,6,7,"Round of 16"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"m":[1515,1516],"s":[[1,5544,"Eagles SC ECNL GU13",0,22,2,9],[2,5544,"Eagles SC ECNL G09",0,23,3,9],[3,5544,"Eagles SC ECNL G09",0,24,4,9],[4,5544,"Eagles SC ECNL G09",0,25,7,17],[5,5544,"Eagles SC ECNL G09",0,26,2,17]]}
 ,{"b":[2008],"best":3,"c":108,"e":[[1,2,0,"Round of 16"],[1,3,5,"Final"],[2,4,0,"Round of 16"],[2,5,0,"Final"],[3,6,0,"Group 2/4"],[4,8,0,"Group 2/4"]],"s":[[1,8362,"Legends FC ECNL GU14",0,13,2,9],[2,8362,"Legends FC ECNL G08",0,14,1,9],[3,8362,"Legends FC ECNL G08",0,15,1,9],[4,8362,"Legends FC ECNL G08",0,16,4,17],[5,8362,"Legends FC ECNL G07/08",0,21,3,17]]}
@@ -846,7 +846,7 @@
 ,{"b":[2009],"best":0,"c":72,"e":[[4,8,0,"Group 2/4"],[5,10,10,"Round of 16"]],"m":[1530,1538],"s":[[1,45064,"Florida Elite ECNL GU13",4,22,4,7],[2,45064,"Florida Elite ECNL G09",4,23,10,16],[3,45064,"Florida Elite ECNL G09",4,24,9,16],[4,45064,"Florida Elite ECNL G09",4,25,5,16],[5,45064,"Sporting Jax ECNL G09",4,26,6,16]]}
 ,{"b":[2009],"c":76,"e":[[4,8,7,"Semifinals"]],"s":[[1,45246,"Sting Austin ECNL GU13",6,22,12,12],[2,45246,"Sting Austin ECNL G09",6,23,12,12],[3,45246,"Sting Austin ECNL G09",6,24,12,16],[4,45246,"Sting Austin ECNL G09",6,25,7,16],[5,45246,"Sting Austin ECNL G09",6,26,8,16]]}
 ,{"b":[2009],"c":63,"s":[[1,45667,"Jacksonville FC ECNL GU13",4,22,6,7],[2,45667,"Jacksonville FC ECNL G09",4,23,16,16],[3,45667,"Jacksonville FC ECNL G09",4,24,16,16],[4,45667,"Jacksonville FC ECNL G09",4,25,12,16],[5,45667,"Jacksonville FC ECNL G09",4,26,13,16],[6,45667,"Jacksonville FC ECNL G2008/09",4,27,15,16]]}
-,{"b":[2009],"c":109,"s":[[1,45768,"FC Pride Elite ECNL GU13",9,22,6,6],[2,45768,"FC Pride Elite ECNL G09",9,23,6,6],[3,45768,"FC Pride Elite ECNL G09",9,24,6,6],[4,45768,"FC Pride Elite ECNL G09",9,25,10,12],[5,45768,"FC Pride Elite ECNL G09",9,26,4,6],[6,45768,"FC Pride Elite ECNL G2008/09",9,27,12,12]]}
+,{"b":[2009],"c":109,"s":[[1,45768,"FC Pride Elite ECNL GU13",9,22,6,6],[2,45768,"FC Pride Elite ECNL G09",9,23,6,6],[3,45768,"FC Pride Elite ECNL G09",9,24,6,6],[4,45768,"FC Pride Elite ECNL G09",9,25,10,12],[5,45768,"FC Pride Elite ECNL G09",9,26,4,6],[6,45768,"FC Pride Elite ECNL G2008/09",9,27,10,12]]}
 ,{"b":[2008],"c":27,"s":[[1,45785,"NCFC Youth ECNL GU14",2,13,11,14],[2,45785,"NCFC Youth ECNL G08",2,14,13,13],[3,45785,"NCFC Youth ECNL G08",2,15,10,13],[4,45785,"NCFC Youth ECNL G08",2,16,12,12],[5,45785,"NCFC Youth ECNL G08/07",2,21,10,10]],"x":[[0,45785]]}
 ,{"b":[2008],"c":13,"s":[[1,45786,"Dallas Texans ECNL GU14",6,13,6,12],[2,45786,"Dallas Texans ECNL G08",6,14,8,12],[3,45786,"Dallas Texans ECNL G08",6,15,12,16],[4,45786,"Dallas Texans ECNL G08",6,16,15,16],[5,45786,"Dallas Texans ECNL G08/07",6,21,11,16]],"x":[[0,45786]]}
 ,{"b":[2005],"best":1,"c":98,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Quarterfinals"]],"s":[[1,45837,"United Futbol Academy ECNL GU17",4,10,3,12],[2,45837,"United Futbol Academy ECNL G05/04",4,11,2,16]],"x":[[0,45837]]}
@@ -880,19 +880,19 @@
 ,{"b":[2009],"best":3,"c":62,"e":[[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Round of 16"],[4,9,0,"Semifinals"],[5,10,0,"Round of 32"]],"m":[1944,1945],"s":[[1,46945,"Penn Fusion SA ECNL GU13",1,22,4,9],[2,46945,"Penn Fusion SA ECNL G09",1,23,4,10],[3,46945,"Penn Fusion SA ECNL G09",1,24,3,10],[4,46945,"Penn Fusion SA ECNL G09",1,25,1,11],[5,46945,"Penn Fusion SA ECNL G09",1,26,1,10]]}
 ,{"b":[2009],"best":5,"c":8,"e":[[1,2,0,"Round of 16"],[1,3,5,"Quarterfinals"],[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,0,"Final"]],"s":[[1,46947,"Match Fit Academy ECNL GU13",1,22,1,9],[2,46947,"Match Fit Academy ECNL G09",1,23,2,10],[3,46947,"Match Fit Academy ECNL G09",1,24,2,10],[4,46947,"Match Fit Academy ECNL G09",1,25,3,11],[5,46947,"Match Fit Surf ECNL G09",1,26,2,10],[6,46947,"Match Fit Surf ECNL G2008/09",1,27,5,10]]}
 ,{"b":[2009],"best":0,"c":97,"e":[[1,2,0,"Group 4/4"],[4,8,2,"Quarterfinals"]],"m":[1531,1539],"s":[[1,46948,"Pipeline SC ECNL GU13",1,22,3,9],[2,46948,"Pipeline SC ECNL G09",1,23,5,10],[3,46948,"Pipeline SC ECNL G09",1,24,6,10],[4,46948,"Pipeline SC ECNL G09",1,25,6,11],[5,46948,"Pipeline SC ECNL G09",1,26,6,10]]}
-,{"b":[2009],"best":0,"c":18,"e":[[2,4,0,"Group 4/4"]],"s":[[1,46953,"FSA FC ECNL GU13",3,22,5,9],[2,46953,"FSA FC ECNL G09",3,23,2,8],[3,46953,"FSA FC ECNL G09",3,24,5,8],[4,46953,"FSA FC ECNL G09",3,25,8,9],[5,46953,"FSA FC ECNL G09",3,26,9,9],[6,46953,"FSA FC ECNL G2008/09",3,27,6,9]]}
+,{"b":[2009],"best":0,"c":18,"e":[[2,4,0,"Group 4/4"]],"s":[[1,46953,"FSA FC ECNL GU13",3,22,5,9],[2,46953,"FSA FC ECNL G09",3,23,2,8],[3,46953,"FSA FC ECNL G09",3,24,5,8],[4,46953,"FSA FC ECNL G09",3,25,8,9],[5,46953,"FSA FC ECNL G09",3,26,9,9],[6,46953,"FSA FC ECNL G2008/09",3,27,9,9]]}
 ,{"b":[2009],"c":29,"e":[[4,8,7,"Round of 16"]],"m":[1904,1905],"s":[[1,46957,"East Meadow SC ECNL GU13",3,22,8,9],[2,46957,"East Meadow SC ECNL G09",3,23,7,8],[3,46957,"East Meadow SC ECNL G09",3,24,7,8],[4,46957,"East Meadow SC ECNL G09",3,25,5,9],[5,46957,"East Meadow SC ECNL G09",3,26,8,9]]}
-,{"b":[2009],"best":3,"c":44,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 16"]],"s":[[1,46959,"World Class FC ECNL GU13",3,22,2,9],[2,46959,"World Class FC ECNL G09",3,23,4,8],[3,46959,"World Class FC ECNL G09",3,24,3,8],[4,46959,"World Class FC ECNL G09",3,25,2,9],[5,46959,"World Class FC ECNL G09",3,26,1,9],[6,46959,"World Class FC ECNL G2008/09",3,27,8,9]]}
-,{"b":[2009],"c":17,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Round of 16"],[5,12,11,""]],"s":[[1,46961,"Scorpions Soccer ECNL GU13",3,22,7,9],[2,36639,"Scorpions Soccer ECNL G09",3,23,6,8],[3,36639,"Scorpions SC ECNL G09",3,24,4,8],[4,36639,"Scorpions SC ECNL G09",3,25,6,9],[5,36639,"Scorpions SC ECNL G09",3,26,6,9],[6,36639,"Scorpions SC ECNL G2008/09",3,27,1,9]]}
-,{"b":[2009],"best":1,"c":82,"e":[[1,2,0,"Round of 16"],[1,3,5,"Quarterfinals"],[2,4,0,"Group 2/4"],[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"s":[[1,46963,"SUSA FC ECNL GU13",3,22,1,9],[2,46963,"SUSA FC ECNL G09",3,23,1,8],[3,46963,"SUSA FC ECNL G09",3,24,2,8],[4,46963,"SUSA FC ECNL G09",3,25,3,9],[5,46963,"SUSA FC ECNL G09",3,26,4,9],[6,46963,"SUSA FC ECNL G2008/09",3,27,7,9]]}
-,{"b":[2009],"c":112,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Semifinals"],[5,12,11,""]],"s":[[1,46987,"Cleveland Force SC ECNL GU13",9,22,3,6],[2,46987,"Cleveland Force SC ECNL G09",9,23,3,6],[3,46987,"Cleveland Force SC ECNL G09",9,24,3,6],[4,46987,"Cleveland Force SC ECNL G09",9,25,8,12],[5,46987,"Cleveland Force SC ECNL G09",9,26,5,6],[6,46987,"Cleveland Force SC ECNL G2008/09",9,27,8,12]]}
+,{"b":[2009],"best":3,"c":44,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 16"]],"s":[[1,46959,"World Class FC ECNL GU13",3,22,2,9],[2,46959,"World Class FC ECNL G09",3,23,4,8],[3,46959,"World Class FC ECNL G09",3,24,3,8],[4,46959,"World Class FC ECNL G09",3,25,2,9],[5,46959,"World Class FC ECNL G09",3,26,1,9],[6,46959,"World Class FC ECNL G2008/09",3,27,3,9]]}
+,{"b":[2009],"c":17,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Round of 16"],[5,12,11,""]],"s":[[1,46961,"Scorpions Soccer ECNL GU13",3,22,7,9],[2,36639,"Scorpions Soccer ECNL G09",3,23,6,8],[3,36639,"Scorpions SC ECNL G09",3,24,4,8],[4,36639,"Scorpions SC ECNL G09",3,25,6,9],[5,36639,"Scorpions SC ECNL G09",3,26,6,9],[6,36639,"Scorpions SC ECNL G2008/09",3,27,2,9]]}
+,{"b":[2009],"best":1,"c":82,"e":[[1,2,0,"Round of 16"],[1,3,5,"Quarterfinals"],[2,4,0,"Group 2/4"],[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"s":[[1,46963,"SUSA FC ECNL GU13",3,22,1,9],[2,46963,"SUSA FC ECNL G09",3,23,1,8],[3,46963,"SUSA FC ECNL G09",3,24,2,8],[4,46963,"SUSA FC ECNL G09",3,25,3,9],[5,46963,"SUSA FC ECNL G09",3,26,4,9],[6,46963,"SUSA FC ECNL G2008/09",3,27,6,9]]}
+,{"b":[2009],"c":112,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Semifinals"],[5,12,11,""]],"s":[[1,46987,"Cleveland Force SC ECNL GU13",9,22,3,6],[2,46987,"Cleveland Force SC ECNL G09",9,23,3,6],[3,46987,"Cleveland Force SC ECNL G09",9,24,3,6],[4,46987,"Cleveland Force SC ECNL G09",9,25,8,12],[5,46987,"Cleveland Force SC ECNL G09",9,26,5,6],[6,46987,"Cleveland Force SC ECNL G2008/09",9,27,12,12]]}
 ,{"b":[2008],"best":0,"c":112,"e":[[4,8,0,"Group 3/4"]],"s":[[1,46988,"Cleveland Force SC ECNL GU14",9,13,5,6],[2,46988,"Cleveland Force SC ECNL G08",9,14,5,6],[3,46988,"Cleveland Force SC ECNL G08",9,15,6,6],[4,46988,"Cleveland Force SC ECNL G08",9,16,4,12],[5,46988,"Cleveland Force SC ECNL G08/07",9,21,3,6]]}
 ,{"b":[2007],"best":2,"c":112,"e":[[1,2,0,"Group 3/4"],[2,4,1,"Final"],[3,6,0,"Group 3/4"]],"s":[[1,46989,"Cleveland Force SC ECNL GU15",9,1,2,6],[2,46989,"Cleveland Force SC ECNL G07",9,2,4,6],[3,46989,"Cleveland Force SC ECNL G07",9,3,2,6],[4,46989,"Cleveland Force SC ECNL G07/06",9,4,7,12]]}
 ,{"b":[2006],"c":112,"e":[[1,2,2,"Semifinals"],[2,4,1,"Final"]],"s":[[1,46990,"Cleveland Force SC ECNL GU16",9,18,4,6],[2,46990,"Cleveland Force SC ECNL G06",9,19,4,6],[3,46990,"Cleveland Force SC ECNL G06/05",9,20,6,6]]}
 ,{"b":[2005],"c":112,"e":[[1,2,2,"Round of 16"]],"s":[[1,46992,"Cleveland Force SC ECNL GU17",9,10,6,6],[2,46992,"Cleveland Force SC ECNL G05/04",9,11,6,6]]}
 ,{"b":[2003,2004],"c":112,"s":[[1,46993,"Cleveland Force SC ECNL GU18/U19",9,7,6,6]]}
-,{"b":[2009],"best":2,"c":50,"e":[[3,6,7,"Round of 16"],[4,8,7,"Round of 16"],[5,10,0,"Round of 32"]],"s":[[1,46997,"Indiana Fire ECNL GU13",9,22,4,6],[2,46997,"Indiana Fire ECNL G09",9,23,4,6],[3,46997,"Indy Eleven Pro Academy ECNL G09",9,24,3,6],[4,46997,"Indy Eleven Pro Academy ECNL G09",9,25,6,12],[5,46997,"Indy Eleven Pro Academy ECNL G09",9,26,2,6],[6,46997,"Indy Eleven ECNL G2008/09",9,27,9,12]]}
-,{"b":[2009],"best":4,"c":59,"e":[[1,2,0,"Group 2/4"],[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[1,47003,"Internationals SC ECNL GU13",9,22,1,6],[2,47003,"Internationals SC ECNL G09",9,23,1,6],[3,47003,"Internationals SC ECNL G09",9,24,1,6],[4,47003,"Internationals SC ECNL G09",9,25,1,12],[5,47003,"Internationals SC ECNL G09",9,26,1,6],[6,47003,"Internationals SC ECNL G2008/2009",9,27,10,12]]}
+,{"b":[2009],"best":2,"c":50,"e":[[3,6,7,"Round of 16"],[4,8,7,"Round of 16"],[5,10,0,"Round of 32"]],"s":[[1,46997,"Indiana Fire ECNL GU13",9,22,4,6],[2,46997,"Indiana Fire ECNL G09",9,23,4,6],[3,46997,"Indy Eleven Pro Academy ECNL G09",9,24,3,6],[4,46997,"Indy Eleven Pro Academy ECNL G09",9,25,6,12],[5,46997,"Indy Eleven Pro Academy ECNL G09",9,26,2,6],[6,46997,"Indy Eleven ECNL G2008/09",9,27,7,12]]}
+,{"b":[2009],"best":4,"c":59,"e":[[1,2,0,"Group 2/4"],[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[1,47003,"Internationals SC ECNL GU13",9,22,1,6],[2,47003,"Internationals SC ECNL G09",9,23,1,6],[3,47003,"Internationals SC ECNL G09",9,24,1,6],[4,47003,"Internationals SC ECNL G09",9,25,1,12],[5,47003,"Internationals SC ECNL G09",9,26,1,6],[6,47003,"Internationals SC ECNL G2008/2009",9,27,11,12]]}
 ,{"b":[2009],"best":3,"c":41,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Group 3/4"],[4,8,7,"Final"],[5,10,0,"Round of 32"]],"s":[[1,47010,"Ohio Elite Soccer Academy ECNL GU13",9,22,2,6],[2,47010,"Ohio Elite Soccer Academy ECNL G09",9,23,3,6],[3,47010,"Ohio Elite Soccer Academy ECNL G09",9,24,1,6],[4,47010,"Ohio Elite Soccer Academy ECNL G09",9,25,5,12],[5,47010,"Ohio Elite SA ECNL G09",9,26,1,6],[6,47010,"Ohio Elite SA ECNL G2008/09",9,27,3,12]]}
 ,{"b":[2009],"c":113,"e":[[4,8,2,"Quarterfinals"]],"s":[[1,47016,"Kings Hammer SC ECNL GU13",9,22,5,6],[2,47016,"Kings Hammer SC ECNL G09",9,23,4,6],[3,47016,"Kings Hammer SC ECNL G09",9,24,4,6],[4,47016,"Kings Hammer SC ECNL G09",9,25,7,12]]}
 ,{"b":[2008],"best":0,"c":113,"e":[[2,4,0,"Group 2/4"]],"s":[[1,47017,"Kings Hammer SC ECNL GU14",9,13,3,6],[2,47017,"Kings Hammer SC ECNL G08",9,14,1,6],[3,47017,"Kings Hammer SC ECNL G08",9,15,4,6],[4,47017,"Kings Hammer SC ECNL G08",9,16,9,12]]}
@@ -900,9 +900,9 @@
 ,{"b":[2006],"c":113,"e":[[1,2,2,"Round of 16"]],"s":[[1,47019,"Kings Hammer SC ECNL GU16",9,18,5,6],[2,47019,"Kings Hammer SC ECNL G06",9,19,6,6],[3,47019,"Kings Hammer SC ECNL G06/05",9,20,5,6]]}
 ,{"b":[2005],"best":0,"c":113,"e":[[1,2,0,"Group 4/4"]],"s":[[1,47020,"Kings Hammer SC ECNL GU17",9,10,5,6],[2,47020,"Kings Hammer SC ECNL G05/04",9,11,4,6]]}
 ,{"b":[2003,2004],"c":113,"s":[[1,47023,"Kings Hammer SC ECNL GU18/U19",9,7,4,6]]}
-,{"b":[2009],"best":0,"c":30,"e":[[4,8,0,"Group 3/4"],[5,12,11,""]],"s":[[1,47024,"Connecticut FC ECNL GU13",3,22,6,9],[2,47024,"Connecticut FC ECNL G09",3,23,5,8],[3,47024,"Connecticut FC ECNL G09",3,24,6,8],[4,47024,"Connecticut FC ECNL G09",3,25,4,9],[5,47024,"Connecticut FC United ECNL G09",3,26,7,9],[6,47024,"Connecticut FC United ECNL G2008/09",3,27,2,9]]}
+,{"b":[2009],"best":0,"c":30,"e":[[4,8,0,"Group 3/4"],[5,12,11,""]],"s":[[1,47024,"Connecticut FC ECNL GU13",3,22,6,9],[2,47024,"Connecticut FC ECNL G09",3,23,5,8],[3,47024,"Connecticut FC ECNL G09",3,24,6,8],[4,47024,"Connecticut FC ECNL G09",3,25,4,9],[5,47024,"Connecticut FC United ECNL G09",3,26,7,9],[6,47024,"Connecticut FC United ECNL G2008/09",3,27,7,9]]}
 ,{"b":[2009],"best":2,"c":65,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"m":[1811,1812],"s":[[1,47036,"Tennessee Soccer Club ECNL GU13",9,22,1,6],[2,47036,"Tennessee Soccer Club ECNL G09",9,23,1,6],[3,47036,"Tennessee Soccer Club ECNL G09",9,24,2,6],[4,47036,"Tennessee SC ECNL G09",9,25,4,12],[5,47036,"Tennessee SC ECNL G09",9,26,3,6]]}
-,{"b":[2009],"c":60,"e":[[5,12,11,""]],"s":[[1,47038,"WNY Flash Academy ECNL GU13",9,22,4,6],[2,47038,"WNY Flash ECNL G09",9,23,6,6],[3,47038,"WNY Flash ECNL G09",9,24,5,6],[4,47038,"WNY Flash ECNL G09",9,25,9,12],[5,47038,"WNY Flash ECNL G09",9,26,4,6],[6,47038,"WNY Flash ECNL G2008/09",9,27,5,12]]}
+,{"b":[2009],"c":60,"e":[[5,12,11,""]],"s":[[1,47038,"WNY Flash Academy ECNL GU13",9,22,4,6],[2,47038,"WNY Flash ECNL G09",9,23,6,6],[3,47038,"WNY Flash ECNL G09",9,24,5,6],[4,47038,"WNY Flash ECNL G09",9,25,9,12],[5,47038,"WNY Flash ECNL G09",9,26,4,6],[6,47038,"WNY Flash ECNL G2008/09",9,27,6,12]]}
 ,{"b":[2009],"best":1,"c":114,"e":[[1,2,0,"Round of 16"],[2,4,0,"Round of 16"]],"s":[[1,47082,"DKSC ECNL GU13",6,22,2,12],[2,47082,"DKSC ECNL G09",6,23,1,12],[3,47082,"DKSC ECNL G09",6,24,15,16],[4,47082,"DKSC ECNL G09",6,25,13,16],[5,47082,"DKSC ECNL G09",6,26,12,16],[6,47082,"DKSC ECNL G2008/09",6,27,11,16]]}
 ,{"b":[2009],"c":61,"m":[1523],"s":[[1,49152,"Tampa Bay United ECNL GU13",4,22,3,7],[2,49152,"Tampa Bay United ECNL G09",4,23,14,16],[3,49152,"Tampa Bay United ECNL G09",4,24,15,16],[4,49152,"Tampa Bay United ECNL G09",4,25,14,16],[5,49152,"Tampa Bay United ECNL G09",4,26,15,16]]}
 ,{"b":[2009],"best":0,"c":43,"e":[[1,2,0,"Group 2/4"],[5,12,11,""]],"m":[1772,1773],"s":[[1,49621,"Santa Rosa United ECNL GU13",5,22,3,8],[2,49621,"Santa Rosa United ECNL G09",7,23,5,10],[3,49621,"Santa Rosa United ECNL G09",7,24,8,10],[4,49621,"Santa Rosa United ECNL G09",7,25,7,10],[5,49621,"Santa Rosa United ECNL G09",7,26,10,11]]}
@@ -932,7 +932,7 @@
 ,{"b":[2009],"best":1,"c":69,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Round of 16"],[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"],[5,12,11,""]],"m":[1527,1546],"s":[[1,56728,"Seattle United ECNL GU13",5,22,2,9],[2,56728,"Seattle United ECNL G09",5,23,3,14],[3,56728,"Seattle United ECNL G09",5,24,1,10],[4,56728,"Seattle United ECNL G09",5,25,3,10],[5,56728,"Seattle United ECNL G09",5,26,4,10]]}
 ,{"b":[2009],"c":52,"s":[[1,57358,"FC Portland ECNL GU13",5,22,9,9]]}
 ,{"b":[2009],"best":1,"c":54,"e":[[1,2,0,"Group 4/4"],[2,4,0,"Group 4/4"],[3,6,7,"Quarterfinals"],[5,10,3,"Group 3/14"],[5,12,11,""]],"s":[[1,58149,"Utah Avalanche ECNL GU13",5,22,2,6],[2,58149,"Utah Avalanche ECNL G09",5,23,5,14],[3,58149,"Utah Avalanche ECNL G09",5,24,4,10],[4,58149,"Utah Avalanche ECNL G09",5,25,9,10],[5,58149,"Utah Avalanche ECNL G09",5,26,8,10],[6,58149,"Avalanche ECNL G2008/09",5,27,1,10]]}
-,{"b":[2009],"best":2,"c":31,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"s":[[1,58426,"Sting Dallas Black ECNL GU13",6,22,9,12],[2,68973,"Sting Dallas Royal ECNL G09",6,23,11,12],[3,68973,"Sting Dallas Royal ECNL G09",6,24,3,16],[4,68973,"Sting Royal ECNL G09",6,25,2,16],[5,68973,"Sting Royal ECNL G09",6,26,3,16],[6,68973,"Sting Royal ECNL G2008/09",6,27,7,16]]}
+,{"b":[2009],"best":2,"c":31,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"s":[[1,58426,"Sting Dallas Black ECNL GU13",6,22,9,12],[2,68973,"Sting Dallas Royal ECNL G09",6,23,11,12],[3,68973,"Sting Dallas Royal ECNL G09",6,24,3,16],[4,68973,"Sting Royal ECNL G09",6,25,2,16],[5,68973,"Sting Royal ECNL G09",6,26,3,16],[6,68973,"Sting Royal ECNL G2008/09",6,27,8,16]]}
 ,{"b":[2009],"best":4,"c":107,"e":[[1,2,0,"Group 4/4"],[2,4,0,"Group 3/4"],[3,6,0,"Round of 16"],[4,8,0,"Round of 16"],[5,10,0,"Champion"]],"s":[[1,58541,"FC Dallas ECNL GU13",6,22,3,12],[2,58541,"FC Dallas ECNL G09",6,23,3,12],[3,58541,"FC Dallas ECNL G09",6,24,2,16],[4,58541,"FC Dallas ECNL G09",6,25,3,16],[5,58541,"FC Dallas ECNL G09",6,26,2,16],[6,58541,"FC Dallas Youth ECNL G2008/09",6,27,2,16]],"t":1}
 ,{"b":[2009],"best":2,"c":83,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"m":[1861,1862],"s":[[1,58586,"AZ Arsenal ECNL GU13",0,22,4,8],[2,58586,"Arizona Arsenal ECNL G09",0,23,4,8],[3,58586,"Arizona Arsenal ECNL G09",0,24,1,8],[4,58586,"Arizona Arsenal ECNL G09",0,25,2,17],[5,58586,"Arizona Arsenal ECNL G09",0,26,5,17]]}
 ,{"b":[2009],"best":4,"c":101,"e":[[1,2,0,"Round of 16"],[2,4,0,"Round of 16"],[3,6,0,"Round of 16"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"s":[[1,58631,"Real Colorado National ECNL GU13",5,22,1,6],[2,58631,"Real Colorado National ECNL G09",5,23,1,14],[3,58631,"Real Colorado National ECNL G09",6,24,4,16],[4,58631,"Real Colorado National ECNL G09",6,25,4,16],[5,58631,"Real Colorado National ECNL G09",6,26,4,16],[6,58631,"Real Colorado National ECNL G2008/09",6,27,1,16]]}
@@ -943,7 +943,7 @@
 ,{"b":[2005],"c":116,"s":[[1,58651,"Liverpool FC IA Michigan ECNL GU17",8,10,14,14],[2,58651,"Liverpool FC IA Michigan ECNL G05/04",8,11,11,15]]}
 ,{"b":[2003,2004],"c":116,"s":[[1,58652,"Liverpool FC IA Michigan ECNL GU18/U19",8,7,6,14]]}
 ,{"b":[2009],"best":0,"c":70,"e":[[1,2,0,"Round of 16"],[4,8,7,"Quarterfinals"]],"s":[[1,59088,"Charlotte Independence ECNL GU13",2,22,5,14],[2,59088,"Charlotte Independence ECNL G09",2,23,7,13],[3,59088,"Charlotte Independence ECNL G09",2,24,9,13],[4,59088,"Charlotte Independence ECNL G09",2,25,6,12]]}
-,{"b":[2009],"best":0,"c":14,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 4/4"],[3,6,7,"Quarterfinals"],[4,8,6,"Champion"],[5,10,7,"Round of 16"]],"m":[1722,1723],"s":[[1,59311,"GSA ECNL GU13",4,22,1,7],[2,59311,"GSA ECNL G09",4,23,5,16],[3,59311,"GSA ECNL G09",4,24,8,16],[4,59311,"GSA ECNL G09",4,25,11,16],[5,59311,"GSA ECNL G09",4,26,4,16]],"t":1}
+,{"b":[2009],"best":0,"c":14,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 4/4"],[3,6,7,"Quarterfinals"],[4,8,6,"Champion"],[5,10,7,"Round of 16"]],"m":[1722],"s":[[1,59311,"GSA ECNL GU13",4,22,1,7],[2,59311,"GSA ECNL G09",4,23,5,16],[3,59311,"GSA ECNL G09",4,24,8,16],[4,59311,"GSA ECNL G09",4,25,11,16],[5,59311,"GSA ECNL G09",4,26,4,16]],"t":1}
 ,{"b":[2003,2004],"c":117,"s":[[1,59312,"Midwest United FC ECNL GU18/U19",8,7,10,14]]}
 ,{"b":[2005],"c":117,"e":[[1,2,2,"Round of 16"]],"s":[[1,59330,"Midwest United FC ECNL GU17",8,10,10,14],[2,59312,"Midwest United FC ECNL G05/04",8,11,9,15]]}
 ,{"b":[2006],"c":117,"s":[[1,59332,"Midwest United FC ECNL GU16",8,18,12,14],[2,59330,"Midwest United FC ECNL G06",8,19,15,15],[3,59330,"Midwest United FC ECNL G06/05",8,20,13,15]]}
@@ -962,7 +962,7 @@
 ,{"b":[2005],"best":0,"c":118,"e":[[1,2,0,"Group 3/4"]],"s":[[1,59506,"OK Energy FC ECNL GU17",6,10,4,12],[2,59506,"OK Energy FC ECNL G05/04",6,11,7,12]]}
 ,{"b":[2003,2004],"c":118,"s":[[1,59507,"OK Energy FC ECNL GU18/U19",6,7,12,12]]}
 ,{"b":[2009],"best":0,"c":105,"e":[[2,4,0,"Group 4/4"]],"m":[1796,1797],"s":[[1,59527,"Racing Louisville Academy ECNL GU13",9,22,3,6],[2,59527,"Racing Louisville Academy ECNL G09",9,23,2,6],[3,59527,"Racing Louisville Academy ECNL G09",9,24,4,6],[4,59527,"Racing Louisville Academy ECNL G09",9,25,12,12],[5,59527,"Racing Louisville Academy ECNL G09",9,26,5,6]]}
-,{"b":[2009],"best":1,"c":31,"e":[[3,6,7,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Quarterfinals"]],"s":[[1,59553,"Sting Dallas Royal ECNL GU13",6,22,5,12],[2,59553,"Sting Dallas Black ECNL G09",6,23,5,12],[3,59553,"Sting Dallas Black ECNL G09",6,24,7,16],[4,59553,"Sting Black ECNL G09",6,25,5,16],[5,59553,"Sting Black ECNL G09",6,26,5,16],[6,59553,"Sting Black ECNL G2008/09",6,27,8,16]]}
+,{"b":[2009],"best":1,"c":31,"e":[[3,6,7,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Quarterfinals"]],"s":[[1,59553,"Sting Dallas Royal ECNL GU13",6,22,5,12],[2,59553,"Sting Dallas Black ECNL G09",6,23,5,12],[3,59553,"Sting Dallas Black ECNL G09",6,24,7,16],[4,59553,"Sting Black ECNL G09",6,25,5,16],[5,59553,"Sting Black ECNL G09",6,26,5,16],[6,59553,"Sting Black ECNL G2008/09",6,27,7,16]]}
 ,{"b":[2009],"c":34,"e":[[4,8,6,"Quarterfinals"],[5,10,3,"Group 8/14"],[5,12,11,""]],"s":[[1,59556,"Boise Thorns FC ECNL GU13",5,22,7,9],[2,59556,"Boise Thorns FC ECNL G09",5,23,10,14],[3,59556,"Boise Thorns FC ECNL G09",5,24,7,10],[4,59556,"Boise Thorns FC ECNL G09",5,25,7,10],[5,59556,"Boise Thorns FC ECNL G09",5,26,7,10],[6,59556,"Boise Thorns ECNL G2008/09",5,27,2,10]]}
 ,{"b":[2009],"best":1,"c":15,"e":[[1,2,0,"Round of 16"],[1,3,5,"Champion"],[2,4,0,"Round of 16"],[2,5,0,"Semifinals"],[3,6,0,"Round of 16"],[3,7,0,"Semifinals"],[4,8,0,"Round of 16"],[5,10,0,"Semifinals"]],"s":[[1,59562,"Solar SC ECNL GU13",6,22,1,12],[2,59562,"Solar SC ECNL G09",6,23,2,12],[3,59562,"Solar SC ECNL G09",6,24,1,16],[4,59562,"Solar SC ECNL G09",6,25,1,16],[5,59562,"SOLAR SC ECNL G09",6,26,1,16],[6,59562,"SOLAR SC ECNL G2008/09",6,27,3,16]],"t":1}
 ,{"b":[2009],"best":0,"c":102,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 4/4"],[4,8,7,"Round of 16"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"m":[1689,1690],"s":[[1,59582,"Portland Thorns ECNL GU13",5,22,3,9],[2,59582,"Portland Thorns ECNL G09",5,23,4,14],[3,59582,"Portland Thorns ECNL G09",5,24,6,10],[4,59582,"Portland Thorns ECNL G09",5,25,4,10],[5,59582,"Portland Thorns ECNL G09",5,26,3,10]]}
@@ -975,7 +975,7 @@
 ,{"b":[2003,2004],"c":119,"s":[[1,59756,"Sporting Iowa ECNL GU18/U19",8,7,14,14]]}
 ,{"b":[2009],"c":92,"e":[[4,8,6,"Quarterfinals"],[5,12,11,""]],"s":[[1,59771,"Phoenix Rising ECNL GU13",0,22,7,8],[2,59771,"Phoenix Rising ECNL G09",0,23,6,8],[3,59771,"Phoenix Rising ECNL G09",0,24,7,8],[4,59771,"Phoenix Rising ECNL G09",0,25,13,17],[5,59771,"Phoenix Rising ECNL G09",0,26,14,17],[6,59771,"Phoenix Rising FC ECNL G2008/09",0,27,16,17]]}
 ,{"b":[2009],"c":32,"s":[[1,59824,"Eclipse Select SC North ECNL GU13",8,22,4,7],[2,59824,"Eclipse Select SC North ECNL G09",8,23,14,15]]}
-,{"b":[2009],"c":11,"e":[[4,8,2,"Quarterfinals"],[5,10,10,"Semifinals"]],"s":[[1,59850,"Colorado Rapids ECNL GU13",5,22,3,6],[2,59850,"Colorado Rapids ECNL G09",5,23,6,14],[3,59850,"Colorado Rapids ECNL G09",6,24,10,16],[4,59850,"Colorado Rapids ECNL G09",6,25,10,16],[5,59850,"Colorado Rapids ECNL G09",6,26,7,16],[6,59850,"Colorado Storm ECNL G2008/09",6,27,10,16]]}
+,{"b":[2009],"c":11,"e":[[4,8,2,"Quarterfinals"],[5,10,10,"Semifinals"]],"s":[[1,59850,"Colorado Rapids ECNL GU13",5,22,3,6],[2,59850,"Colorado Rapids ECNL G09",5,23,6,14],[3,59850,"Colorado Rapids ECNL G09",6,24,10,16],[4,59850,"Colorado Rapids ECNL G09",6,25,10,16],[5,59850,"Colorado Rapids ECNL G09",6,26,7,16],[6,59850,"Colorado Storm ECNL G2008/09",6,27,9,16]]}
 ,{"b":[2009],"c":68,"e":[[4,8,2,"Round of 16"],[5,10,3,"Group 1/14"],[5,12,11,""]],"s":[[1,59855,"Eastside FC ECNL GU13",5,22,5,9],[2,59855,"Eastside FC ECNL G09",5,23,9,14],[3,59855,"Eastside FC ECNL G09",5,24,5,10],[4,59855,"Eastside FC ECNL G09",5,25,6,10],[5,59855,"Eastside FC ECNL G09",5,26,9,10],[6,59855,"Eastside FC ECNL G2008/09",5,27,3,10]]}
 ,{"b":[2009],"c":104,"e":[[4,8,7,"Quarterfinals"],[5,10,3,"Group 6/14"],[5,12,11,""]],"m":[1818,1819],"s":[[1,59866,"LAFC So Cal ECNL GU13",0,22,6,9],[2,59866,"LAFC So Cal ECNL G09",0,23,8,9],[3,59866,"LAFC So Cal ECNL G09",0,24,8,9],[4,59866,"LAFC So Cal ECNL G09",0,25,10,17],[5,59866,"LAFC So Cal ECNL G09",0,26,13,17]]}
 ,{"b":[2009],"c":94,"s":[[1,59883,"Pride SC ECNL GU13",5,22,4,6],[2,48226,"Pride SC ECNL G09",5,23,12,14],[3,48226,"Pride SC ECNL G09",6,24,16,16]]}
@@ -1003,7 +1003,7 @@
 ,{"b":[2009],"best":4,"c":58,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Round of 16"],[3,6,0,"Group 2/4"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,0,"Round of 16"],[5,12,11,""]],"s":[[1,60436,"Crossfire Premier ECNL GU13",5,22,1,9],[2,60436,"Crossfire Premier ECNL G09",5,23,2,14],[3,60436,"XF Academy ECNL G09",5,24,2,10],[4,60436,"XF Academy ECNL G09",5,25,1,10],[5,60436,"XF Academy ECNL G09",5,26,2,10],[6,60436,"XF ECNL G2008/09",5,27,9,10]]}
 ,{"b":[2009],"best":1,"c":111,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,2,"Round of 16"]],"m":[1732,1733],"s":[[1,60884,"Sporting Blue Valley ECNL GU13",8,22,4,7],[2,60884,"Sporting Blue Valley ECNL G09",8,23,5,15],[3,60884,"Sporting Blue Valley ECNL G09",8,24,4,15],[4,60884,"Sporting Blue Valley ECNL G09",8,25,10,16],[5,60884,"Sporting Blue Valley ECNL G09",8,26,15,16]]}
 ,{"b":[2009],"best":5,"c":103,"e":[[1,2,0,"Round of 16"],[1,3,5,"Semifinals"],[2,4,0,"Round of 16"],[2,5,0,"Final"],[3,6,0,"Round of 16"],[3,7,0,"Champion"],[4,8,0,"Round of 16"],[4,9,0,"Semifinals"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"m":[1777,1778],"s":[[1,61178,"San Diego Surf ECNL GU13",0,22,3,8],[2,61178,"San Diego Surf ECNL G09",0,23,1,8],[3,61178,"San Diego Surf ECNL G09",0,24,2,8],[4,61178,"San Diego Surf ECNL G09",0,25,1,17],[5,61178,"San Diego Surf ECNL G09",0,26,1,17]],"t":1}
-,{"b":[2010],"best":0,"c":44,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"s":[[2,14328,"World Class FC ECNL G10",3,28,2,8],[3,14328,"World Class FC ECNL G10",3,29,1,8],[4,14328,"World Class FC ECNL G10",3,30,3,9],[5,14328,"World Class FC ECNL G10",3,31,2,9],[6,14328,"World Class FC ECNL G2009/10",3,32,8,9]]}
+,{"b":[2010],"best":0,"c":44,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"s":[[2,14328,"World Class FC ECNL G10",3,28,2,8],[3,14328,"World Class FC ECNL G10",3,29,1,8],[4,14328,"World Class FC ECNL G10",3,30,3,9],[5,14328,"World Class FC ECNL G10",3,31,2,9],[6,14328,"World Class FC ECNL G2009/10",3,32,7,9]]}
 ,{"b":[2007],"c":121,"e":[[3,6,2,"Round of 16"]],"s":[[2,15637,"Rockford Raptors FC ECNL G07",8,2,14,15],[3,15637,"Rockford Raptors ECNL G07",8,3,9,15],[4,15637,"Rockford Raptors ECNL G07/06",8,4,14,16]]}
 ,{"b":[2010],"best":0,"c":110,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 2/4"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"m":[1754,1755],"s":[[2,18443,"Beach FC ECNL G10",0,28,2,9],[3,18443,"Beach FC ECNL G10",0,29,3,9],[4,18443,"Beach FC ECNL G10",0,30,4,17],[5,18443,"Beach FC (CA) ECNL G10",0,31,6,17]]}
 ,{"b":[2010],"best":1,"c":20,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"m":[1595],"s":[[2,18712,"Mustang SC ECNL G10",7,28,2,10],[3,18712,"Mustang SC ECNL G10",7,29,2,10],[4,18712,"Mustang SC ECNL G10",7,30,3,10],[5,18712,"Mustang SC ECNL G10",7,31,3,11]]}
@@ -1028,12 +1028,12 @@
 ,{"b":[2006],"c":121,"e":[[2,4,1,"Round of 16"]],"s":[[2,46931,"Rockford Raptors FC ECNL G06",8,19,8,15],[3,46931,"Rockford Raptors ECNL G06/05",8,20,9,15]]}
 ,{"b":[2010],"c":4,"m":[1524,1540],"s":[[2,46951,"FC Stars White ECNL G10",3,28,4,8],[3,46951,"FC Stars White ECNL G10",3,29,5,8],[4,46951,"FC Stars White ECNL G10",3,30,6,9],[5,46951,"FC Stars White ECNL G10",3,31,7,9]]}
 ,{"b":[2010],"best":2,"c":4,"e":[[2,4,0,"Group 4/4"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,0,"Round of 32"]],"m":[1525,1541],"s":[[2,46955,"FC Stars Blue ECNL G10",3,28,3,8],[3,46955,"FC Stars Blue ECNL G10",3,29,4,8],[4,46955,"FC Stars Blue ECNL G10",3,30,1,9],[5,46955,"FC Stars Blue ECNL G10",3,31,1,9]]}
-,{"b":[2010],"c":112,"e":[[5,10,3,"Group 6/18"],[5,12,11,""]],"s":[[2,46986,"Cleveland Force SC ECNL G10",9,28,4,6],[3,46986,"Cleveland Force SC ECNL G10",9,29,3,6],[4,46986,"Cleveland Force SC ECNL G10",9,30,10,12],[5,46986,"Cleveland Force SC ECNL G10",9,31,4,6],[6,46986,"Cleveland Force SC ECNL G2009/10",9,32,4,6]]}
+,{"b":[2010],"c":112,"e":[[5,10,3,"Group 6/18"],[5,12,11,""]],"s":[[2,46986,"Cleveland Force SC ECNL G10",9,28,4,6],[3,46986,"Cleveland Force SC ECNL G10",9,29,3,6],[4,46986,"Cleveland Force SC ECNL G10",9,30,10,12],[5,46986,"Cleveland Force SC ECNL G10",9,31,4,6],[6,46986,"Cleveland Force SC ECNL G2009/10",9,32,1,6]]}
 ,{"b":[2010],"best":1,"c":50,"e":[[2,4,0,"Round of 16"],[2,5,0,"Quarterfinals"],[3,6,0,"Round of 16"],[4,8,0,"Group 4/4"]],"s":[[2,46996,"Indiana Fire ECNL G10",9,28,2,6],[3,46996,"Indy Eleven Pro Academy ECNL G10",9,29,2,6],[4,46996,"Indy Eleven Pro Academy ECNL G10",9,30,4,12],[5,46996,"Indy Eleven Pro Academy ECNL G10",9,31,4,6],[6,46996,"Indy Eleven ECNL G2009/10",9,32,5,6]]}
-,{"b":[2010],"best":1,"c":59,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,7,"Quarterfinals"],[5,10,7,"Round of 16"],[5,12,11,""]],"s":[[2,47002,"Internationals SC ECNL G10",9,28,1,6],[3,47002,"Internationals SC ECNL G10",9,29,1,6],[4,47002,"Internationals SC ECNL G10",9,30,5,12],[5,47002,"Internationals SC ECNL G10",9,31,2,6],[6,47002,"Internationals SC ECNL G2009/2010",9,32,5,6]]}
+,{"b":[2010],"best":1,"c":59,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,7,"Quarterfinals"],[5,10,7,"Round of 16"],[5,12,11,""]],"s":[[2,47002,"Internationals SC ECNL G10",9,28,1,6],[3,47002,"Internationals SC ECNL G10",9,29,1,6],[4,47002,"Internationals SC ECNL G10",9,30,5,12],[5,47002,"Internationals SC ECNL G10",9,31,2,6],[6,47002,"Internationals SC ECNL G2009/2010",9,32,2,6]]}
 ,{"b":[2010],"c":41,"e":[[5,10,7,"Final"]],"s":[[2,47009,"Ohio Elite Soccer Academy ECNL G10",9,28,6,6],[3,47009,"Ohio Elite Soccer Academy ECNL G10",9,29,4,6],[4,47009,"Ohio Elite Soccer Academy ECNL G10",9,30,7,12],[5,47009,"Ohio Elite SA ECNL G10",9,31,3,6],[6,47009,"Ohio Elite SA ECNL G2009/10",9,32,2,6]]}
 ,{"b":[2010],"c":113,"s":[[2,47015,"Kings Hammer SC ECNL G10",9,28,6,6],[3,47015,"Kings Hammer SC ECNL G10",9,29,6,6],[4,47015,"Kings Hammer SC ECNL G10",9,30,12,12]]}
-,{"b":[2010],"best":0,"c":60,"e":[[2,4,0,"Group 2/4"],[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"],[5,12,11,""]],"s":[[2,47037,"WNY Flash ECNL G10",9,28,2,6],[3,47037,"WNY Flash ECNL G10",9,29,2,6],[4,47037,"WNY Flash ECNL G10",9,30,1,12],[5,47037,"WNY Flash ECNL G10",9,31,3,6],[6,47037,"WNY Flash ECNL G2009/10",9,32,2,6]]}
+,{"b":[2010],"best":0,"c":60,"e":[[2,4,0,"Group 2/4"],[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"],[5,12,11,""]],"s":[[2,47037,"WNY Flash ECNL G10",9,28,2,6],[3,47037,"WNY Flash ECNL G10",9,29,2,6],[4,47037,"WNY Flash ECNL G10",9,30,1,12],[5,47037,"WNY Flash ECNL G10",9,31,3,6],[6,47037,"WNY Flash ECNL G2009/10",9,32,3,6]]}
 ,{"b":[2008],"c":122,"s":[[2,47396,"Florida West FC ECNL G08",4,14,16,16],[3,47396,"Florida West FC ECNL G08",4,15,16,16],[4,47396,"Florida West FC ECNL G08",4,16,16,16],[5,47396,"Florida West FC ECNL G08/07",4,21,16,16]]}
 ,{"b":[2007],"c":0,"s":[[2,47397,"Florida West FC ECNL G07",4,2,16,16],[3,47397,"Florida West FC ECNL G07",4,3,15,16],[4,47397,"Florida West FC ECNL G07/06",4,4,15,16]]}
 ,{"b":[2006],"c":122,"s":[[2,47398,"Florida West FC ECNL G06",4,19,15,16],[3,47398,"Florida West FC ECNL G06/05",4,20,14,16]]}
@@ -1052,8 +1052,8 @@
 ,{"b":[2009],"best":3,"c":98,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 4/4"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"m":[1532,1548],"s":[[2,59536,"United Futbol Academy ECNL G09",4,23,2,16],[3,59536,"United Futbol Academy ECNL G09",4,24,1,16],[4,59536,"United Futbol Academy ECNL G09",4,25,3,16],[5,59536,"United Futbol Academy ECNL G09",4,26,2,16]],"x":[[1,59536]]}
 ,{"b":[2010],"best":3,"c":62,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 2/4"],[4,8,0,"Group 2/4"],[5,10,0,"Semifinals"]],"m":[1943,1944],"s":[[2,59666,"Penn Fusion SA ECNL G10",1,28,1,10],[3,59666,"Penn Fusion SA ECNL G10",1,29,2,10],[4,59666,"Penn Fusion SA ECNL G10",1,30,1,11],[5,59666,"Penn Fusion SA ECNL G10",1,31,1,10]]}
 ,{"b":[2010],"c":19,"s":[[2,59671,"FC DELCO ECNL G10",1,28,5,10],[3,59671,"FC DELCO ECNL G10",1,29,5,10],[4,59671,"FC DELCO ECNL G10",1,30,4,11],[5,59671,"FC DELCO ECNL G10",1,31,6,10],[6,59671,"FC DELCO ECNL G2009/10",1,32,2,10]]}
-,{"b":[2010],"best":0,"c":82,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"s":[[2,59680,"SUSA FC ECNL G10",3,28,1,8],[3,59680,"SUSA FC ECNL G10",3,29,2,8],[4,59680,"SUSA FC ECNL G10",3,30,5,9],[5,59680,"SUSA FC ECNL G10",3,31,3,9],[6,59680,"SUSA FC ECNL G2009/10",3,32,7,9]]}
-,{"b":[2010],"best":0,"c":17,"e":[[4,8,0,"Group 4/4"],[5,12,11,""]],"s":[[2,59799,"Scorpions Soccer ECNL G10",3,28,7,8],[3,59799,"Scorpions SC ECNL G10",3,29,6,8],[4,59799,"Scorpions SC ECNL G10",3,30,2,9],[5,59799,"Scorpions SC ECNL G10",3,31,6,9],[6,59799,"Scorpions SC ECNL G2009/10",3,32,9,9]]}
+,{"b":[2010],"best":0,"c":82,"e":[[2,4,0,"Round of 16"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"s":[[2,59680,"SUSA FC ECNL G10",3,28,1,8],[3,59680,"SUSA FC ECNL G10",3,29,2,8],[4,59680,"SUSA FC ECNL G10",3,30,5,9],[5,59680,"SUSA FC ECNL G10",3,31,3,9],[6,59680,"SUSA FC ECNL G2009/10",3,32,6,9]]}
+,{"b":[2010],"best":0,"c":17,"e":[[4,8,0,"Group 4/4"],[5,12,11,""]],"s":[[2,59799,"Scorpions Soccer ECNL G10",3,28,7,8],[3,59799,"Scorpions SC ECNL G10",3,29,6,8],[4,59799,"Scorpions SC ECNL G10",3,30,2,9],[5,59799,"Scorpions SC ECNL G10",3,31,6,9],[6,59799,"Scorpions SC ECNL G2009/10",3,32,3,9]]}
 ,{"b":[2010],"c":94,"s":[[2,59883,"Pride SC ECNL G10",5,28,7,14],[3,59883,"Pride SC ECNL G10",6,29,13,16]]}
 ,{"b":[2010],"best":1,"c":2,"e":[[2,4,0,"Round of 16"],[2,5,0,"Semifinals"],[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 3/4"],[5,10,10,"Quarterfinals"]],"m":[1930,1931],"s":[[2,60101,"Bethesda SC ECNL G10",1,28,3,10],[3,60101,"Bethesda SC ECNL G10",1,29,1,10],[4,60101,"Bethesda SC ECNL G10",1,30,5,11],[5,60101,"Bethesda SC ECNL G10",1,31,5,10]]}
 ,{"b":[2010],"c":29,"m":[1905,1906],"s":[[2,60351,"East Meadow SC ECNL G10",3,28,5,8],[3,60351,"East Meadow SC ECNL G10",3,29,8,8],[4,60351,"East Meadow SC ECNL G10",3,30,7,9],[5,60351,"East Meadow SC ECNL G10",3,31,9,9]]}
@@ -1063,8 +1063,8 @@
 ,{"b":[2010],"c":105,"m":[1795,1796],"s":[[2,60642,"Racing Louisville Academy ECNL G10",9,28,3,6],[3,60642,"Racing Louisville Academy ECNL G10",9,29,6,6],[4,60642,"Racing Louisville Academy ECNL G10",9,30,9,12],[5,60642,"Racing Louisville Academy ECNL G10",9,31,6,6]]}
 ,{"b":[2010],"best":0,"c":120,"e":[[2,4,0,"Group 3/4"],[4,8,7,"Round of 16"],[5,10,10,"Final"]],"m":[1856,1857],"s":[[2,60688,"Arlington Soccer ECNL G10",2,28,4,13],[3,82198,"Arlington Soccer ECNL G10",2,29,11,13],[4,82198,"Arlington Soccer ECNL G10",2,30,6,12],[5,82198,"Arlington Soccer ECNL G10",2,31,5,10]]}
 ,{"b":[2010],"c":77,"e":[[5,10,3,"Group 10/18"]],"m":[1750,1751],"s":[[2,60717,"Gretna Elite Academy ECNL G10",8,28,12,15],[3,60717,"Gretna Elite Academy ECNL G10",8,29,11,15],[4,60717,"Gretna Elite Academy ECNL G10",8,30,10,16],[5,60717,"Gretna Elite Academy ECNL G10",8,31,12,16]]}
-,{"b":[2010],"c":74,"s":[[2,60737,"Pittsburgh Riverhounds ECNL G10",9,28,5,6],[3,60737,"Pittsburgh Riverhounds ECNL G10",9,29,5,6],[4,60737,"Pittsburgh Riverhounds ECNL G10",9,30,8,12],[5,60737,"Pittsburgh Riverhounds ECNL G10",9,31,5,6],[6,60737,"Pittsburgh Riverhounds ECNL G2009/10",9,32,3,6]]}
-,{"b":[2010],"c":18,"s":[[2,60791,"FSA FC ECNL G10",3,28,8,8],[3,60791,"FSA FC ECNL G10",3,29,7,8],[4,60791,"FSA FC ECNL G10",3,30,8,9],[5,60791,"FSA FC ECNL G10",3,31,8,9],[6,60791,"FSA FC ECNL G2009/10",3,32,6,9]]}
+,{"b":[2010],"c":74,"s":[[2,60737,"Pittsburgh Riverhounds ECNL G10",9,28,5,6],[3,60737,"Pittsburgh Riverhounds ECNL G10",9,29,5,6],[4,60737,"Pittsburgh Riverhounds ECNL G10",9,30,8,12],[5,60737,"Pittsburgh Riverhounds ECNL G10",9,31,5,6],[6,60737,"Pittsburgh Riverhounds ECNL G2009/10",9,32,5,6]]}
+,{"b":[2010],"c":18,"s":[[2,60791,"FSA FC ECNL G10",3,28,8,8],[3,60791,"FSA FC ECNL G10",3,29,7,8],[4,60791,"FSA FC ECNL G10",3,30,8,9],[5,60791,"FSA FC ECNL G10",3,31,8,9],[6,60791,"FSA FC ECNL G2009/10",3,32,9,9]]}
 ,{"b":[2010],"best":0,"c":118,"e":[[4,8,0,"Group 3/4"]],"s":[[2,61013,"OK Energy FC ECNL G10",6,28,5,12],[3,61013,"OK Energy FC ECNL G10",6,29,7,16],[4,61013,"OK Energy FC ECNL G10",6,30,6,16],[5,61013,"OK Energy FC ECNL G10",6,31,10,16],[6,61013,"OK Energy FC ECNL G2009/10",6,32,12,16]]}
 ,{"b":[2010],"c":93,"e":[[5,12,11,""]],"s":[[2,62042,"Marin FC ECNL G10",7,28,5,10],[3,62042,"Marin FC ECNL G10",7,29,8,10],[4,62042,"Marin FC ECNL G10",7,30,10,10],[5,62042,"Marin FC ECNL G10",7,31,11,11],[6,62042,"Marin FC ECNL G2009/10",7,32,10,12]]}
 ,{"b":[2010],"best":0,"c":21,"e":[[2,4,0,"Round of 16"],[4,8,7,"Quarterfinals"],[5,10,10,"Round of 16"],[5,12,11,""]],"m":[1515,1554],"s":[[2,62045,"Eagles SC ECNL G10",0,28,1,9],[3,62045,"Eagles SC ECNL G10",0,29,4,9],[4,62045,"Eagles SC ECNL G10",0,30,9,17],[5,62045,"Eagles SC ECNL G10",0,31,8,17]]}
@@ -1073,13 +1073,13 @@
 ,{"b":[2010],"c":46,"e":[[5,10,7,"Round of 16"]],"m":[1825,1826],"s":[[2,62158,"Richmond United ECNL G10",2,28,7,13],[3,62158,"Richmond United ECNL G10",2,29,9,13],[4,62158,"Richmond United ECNL G10",2,30,11,12],[5,62158,"Richmond United ECNL G10",2,31,4,10]]}
 ,{"b":[2010],"best":0,"c":69,"e":[[2,4,0,"Group 4/4"],[5,12,11,""]],"m":[1546,1555],"s":[[2,62229,"Seattle United ECNL G10",5,28,4,14],[3,62229,"Seattle United ECNL G10",5,29,4,10],[4,62229,"Seattle United ECNL G10",5,30,7,10],[5,62229,"Seattle United ECNL G10",5,31,9,10]]}
 ,{"b":[2010],"c":99,"e":[[4,8,7,"Semifinals"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"m":[1551,1556],"s":[[2,62271,"De Anza Force ECNL G10",7,28,4,10],[3,62271,"De Anza Force ECNL G10",7,29,4,10],[4,62271,"De Anza Force ECNL G10",7,30,4,10],[5,62271,"Force (CA) ECNL G10",7,31,4,11]]}
-,{"b":[2010],"best":0,"c":58,"e":[[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[2,62279,"Crossfire Premier ECNL G10",5,28,8,14],[3,62279,"XF Academy ECNL G10",5,29,5,10],[4,62279,"XF Academy ECNL G10",5,30,6,10],[5,62279,"XF Academy ECNL G10",5,31,2,10],[6,62279,"XF ECNL G2009/10",5,32,9,10]]}
+,{"b":[2010],"best":0,"c":58,"e":[[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[2,62279,"Crossfire Premier ECNL G10",5,28,8,14],[3,62279,"XF Academy ECNL G10",5,29,5,10],[4,62279,"XF Academy ECNL G10",5,30,6,10],[5,62279,"XF Academy ECNL G10",5,31,2,10],[6,62279,"XF ECNL G2009/10",5,32,3,10]]}
 ,{"b":[2010],"c":115,"e":[[5,12,11,""]],"s":[[2,62330,"Utah Royals FC-AZ ECNL G10",0,28,9,9],[3,62330,"Utah Royals FC-AZ ECNL G10",0,29,9,9],[4,62330,"Utah Royals FC-AZ ECNL G10",0,30,15,17],[5,62330,"Utah Royals FC-AZ ECNL G10",0,31,16,17],[6,62330,"Utah Royals FC-AZ ECNL G2009/10",0,32,8,17]]}
 ,{"b":[2010],"best":3,"c":95,"e":[[2,4,0,"Group 2/4"],[3,6,0,"Group 2/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"m":[1719,1720],"s":[[2,63697,"Charlotte SA ECNL G10",2,28,1,13],[3,63697,"Charlotte SA ECNL G10",2,29,1,13],[4,63697,"Charlotte SA ECNL G10",2,30,3,12],[5,63697,"Charlotte SA ECNL G10",2,31,2,10]]}
 ,{"b":[2010],"c":67,"e":[[5,10,3,"Group 12/18"],[5,12,11,""]],"m":[1743,1744],"s":[[2,64321,"Del Mar Sharks ECNL G10",0,28,4,8],[3,64321,"Del Mar Sharks ECNL G10",0,29,6,8],[4,64321,"Legends FC San Diego ECNL G10",0,30,14,17],[5,64321,"Legends FC San Diego ECNL G10",0,31,12,17]]}
 ,{"b":[2010],"best":3,"c":66,"e":[[2,4,0,"Round of 16"],[2,5,0,"Champion"],[3,6,0,"Round of 16"],[3,7,0,"Champion"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,0,"Round of 16"],[5,12,11,""]],"m":[1815,1816],"s":[[2,64905,"Slammers FC HB Koge ECNL G10",0,28,2,8],[3,64905,"Slammers FC HB Koge ECNL G10",0,29,1,8],[4,64905,"Slammers FC HB Koge ECNL G10",0,30,1,17],[5,64905,"Slammers FC HB Koge ECNL G10",0,31,2,17]],"t":2}
 ,{"b":[2010],"best":1,"c":1,"e":[[3,6,0,"Round of 16"],[4,8,0,"Round of 16"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"s":[[2,64956,"SLAMMERS FC ECNL G10",0,28,4,9],[3,64956,"SLAMMERS FC ECNL G10",0,29,1,9],[4,64956,"SLAMMERS FC ECNL G10",0,30,7,17],[5,64956,"SLAMMERS FC ECNL G10",0,31,5,17],[6,64956,"SLAMMERS FC ECNL G2009/10",0,32,14,17]]}
-,{"b":[2010],"best":1,"c":51,"e":[[4,8,0,"Group 4/4"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[2,65018,"Ohio Premier ECNL G10",9,28,3,6],[3,65018,"Ohio Premier ECNL G10",9,29,4,6],[4,65018,"Ohio Premier ECNL G10",9,30,3,12],[5,65018,"Ohio Premier ECNL G10",9,31,1,6],[6,65018,"Ohio Premier ECNL G2009/10",9,32,1,6]]}
+,{"b":[2010],"best":1,"c":51,"e":[[4,8,0,"Group 4/4"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[2,65018,"Ohio Premier ECNL G10",9,28,3,6],[3,65018,"Ohio Premier ECNL G10",9,29,4,6],[4,65018,"Ohio Premier ECNL G10",9,30,3,12],[5,65018,"Ohio Premier ECNL G10",9,31,1,6],[6,65018,"Ohio Premier ECNL G2009/10",9,32,4,6]]}
 ,{"b":[2010],"c":83,"e":[[5,10,3,"Group 18/18"],[5,12,11,""]],"m":[1862,1875],"s":[[2,65042,"Arizona Arsenal ECNL G10",0,28,5,8],[3,65042,"Arizona Arsenal ECNL G10",0,29,8,8],[4,65042,"Arizona Arsenal ECNL G10",0,30,17,17],[5,65042,"Arizona Arsenal ECNL G10",0,31,14,17]]}
 ,{"b":[2010],"best":3,"c":108,"e":[[3,6,0,"Round of 16"],[3,7,0,"Final"],[4,8,0,"Round of 16"],[4,9,0,"Final"],[5,10,0,"Round of 16"],[5,12,11,""]],"m":[1799,1800],"s":[[2,65115,"Legends FC ECNL G10",0,28,5,9],[3,65115,"Legends FC ECNL G10",0,29,2,9],[4,65115,"Legends FC ECNL G10",0,30,3,17],[5,65115,"Legends FC ECNL G10",0,31,3,17]]}
 ,{"b":[2004,2005],"c":123,"s":[[2,65150,"Bay Area Surf ECNL G05/04",7,11,3,10]]}
@@ -1113,7 +1113,7 @@
 ,{"b":[2010],"c":122,"s":[[2,68716,"Florida West FC ECNL G10",4,28,10,16],[3,68716,"Florida West FC ECNL G10",4,29,16,16],[4,68716,"Florida West FC ECNL G10",4,30,14,16],[5,68716,"Florida West FC ECNL G10",4,31,14,16]]}
 ,{"b":[2010],"best":2,"c":48,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 32"]],"m":[1916,1917,1918,1920],"s":[[2,68758,"SLSG Navy ECNL G10",8,28,2,15],[3,68758,"SLSG Navy ECNL G10",8,29,2,15],[4,68758,"SLSG Navy ECNL G10",8,30,4,16],[5,68758,"SLSG Navy ECNL G10",8,31,2,16]]}
 ,{"b":[2010],"best":2,"c":48,"e":[[2,4,0,"Group 4/4"],[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"]],"m":[1916,1917,1918,1920],"s":[[2,68780,"SLSG Green ECNL G10",8,28,5,15],[3,68780,"SLSG Green MO ECNL G10",8,29,3,15],[4,68780,"SLSG Green ECNL G10",8,30,6,16],[5,68780,"SLSG Green ECNL G10",8,31,10,16]]}
-,{"b":[2010],"c":86,"e":[[5,12,11,""]],"s":[[2,68795,"PacNW SC ECNL G10",5,28,14,14],[3,68795,"PacNW SC ECNL G10",5,29,10,10],[4,68795,"PacNW SC ECNL G10",5,30,10,10],[5,68795,"PacNW SC ECNL G10",5,31,10,10],[6,68795,"PacNW SC ECNL G2009/10",5,32,6,10]]}
+,{"b":[2010],"c":86,"e":[[5,12,11,""]],"s":[[2,68795,"PacNW SC ECNL G10",5,28,14,14],[3,68795,"PacNW SC ECNL G10",5,29,10,10],[4,68795,"PacNW SC ECNL G10",5,30,10,10],[5,68795,"PacNW SC ECNL G10",5,31,10,10],[6,68795,"PacNW SC ECNL G2009/10",5,32,2,10]]}
 ,{"b":[2010],"c":12,"s":[[2,68797,"Concorde Fire Premier ECNL G10",4,28,16,16],[3,68797,"Concorde Fire Premier ECNL G10",4,29,15,16],[4,68797,"Concorde Fire Premier ECNL G10",4,30,16,16],[5,68797,"Concorde Fire Premier ECNL G10",4,31,16,16],[6,68797,"Concorde Fire Premier ECNL G2009/10",4,32,8,16]]}
 ,{"b":[2010],"best":3,"c":12,"e":[[2,4,0,"Group 3/4"],[3,6,0,"Group 4/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"s":[[2,68802,"Concorde Fire Platinum ECNL G10",4,28,3,16],[3,68802,"Concorde Fire Platinum ECNL G10",4,29,3,16],[4,68802,"Concorde Fire Platinum ECNL G10",4,30,2,16],[5,68802,"Concorde Fire Platinum ECNL G10",4,31,3,16],[6,68802,"Concorde Fire Platinum ECNL G2009/10",4,32,4,16]]}
 ,{"b":[2007],"c":125,"e":[[2,4,6,"Round of 16"],[3,6,7,"Round of 16"]],"s":[[2,68830,"Placer United ECNL G07",7,2,6,10],[3,68830,"Placer United ECNL G07",7,3,4,10],[4,68830,"Placer United ECNL G07/06",7,4,4,10]]}
@@ -1129,8 +1129,8 @@
 ,{"b":[2006],"c":126,"e":[[2,4,6,"Final"]],"s":[[2,68897,"Pateadores ECNL G06",0,19,6,8],[3,68897,"Pateadores ECNL G06/05",0,20,6,8]]}
 ,{"b":[2004,2005],"c":126,"s":[[2,68900,"Pateadores ECNL G05/04",0,11,8,8]]}
 ,{"b":[2010],"best":0,"c":114,"e":[[2,4,0,"Round of 16"]],"s":[[2,68923,"DKSC ECNL G10",6,28,4,12],[3,68923,"DKSC ECNL G10",6,29,8,16],[4,68923,"DKSC ECNL G10",6,30,14,16],[5,68923,"DKSC ECNL G10",6,31,11,16],[6,68923,"DKSC ECNL G2009/10",6,32,16,16]]}
-,{"b":[2010],"best":2,"c":14,"e":[[2,4,0,"Group 2/4"],[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"m":[1723,1724],"s":[[2,68924,"GSA ECNL G10",4,28,5,16],[3,68924,"GSA ECNL G10",4,29,1,16],[4,68924,"GSA ECNL G10",4,30,1,16],[5,68924,"GSA ECNL G10",4,31,2,16]]}
-,{"b":[2010],"best":0,"c":30,"e":[[3,6,0,"Group 4/4"],[5,10,10,"Semifinals"],[5,12,11,""]],"s":[[2,68939,"Connecticut FC ECNL G10",3,28,6,8],[3,68939,"Connecticut FC ECNL G10",3,29,3,8],[4,68939,"Connecticut FC ECNL G10",3,30,9,9],[5,68939,"Connecticut FC United ECNL G10",3,31,4,9],[6,68939,"Connecticut FC United ECNL G2009/10",3,32,2,9]]}
+,{"b":[2010],"best":2,"c":14,"e":[[2,4,0,"Group 2/4"],[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"m":[1724],"s":[[2,68924,"GSA ECNL G10",4,28,5,16],[3,68924,"GSA ECNL G10",4,29,1,16],[4,68924,"GSA ECNL G10",4,30,1,16],[5,68924,"GSA ECNL G10",4,31,2,16]]}
+,{"b":[2010],"best":0,"c":30,"e":[[3,6,0,"Group 4/4"],[5,10,10,"Semifinals"],[5,12,11,""]],"s":[[2,68939,"Connecticut FC ECNL G10",3,28,6,8],[3,68939,"Connecticut FC ECNL G10",3,29,3,8],[4,68939,"Connecticut FC ECNL G10",3,30,9,9],[5,68939,"Connecticut FC United ECNL G10",3,31,4,9],[6,68939,"Connecticut FC United ECNL G2009/10",3,32,4,9]]}
 ,{"b":[2010],"best":1,"c":31,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,7,"Quarterfinals"]],"s":[[2,68974,"Sting Dallas Royal ECNL G10",6,28,9,12],[3,68974,"Sting Dallas Royal ECNL G10",6,29,5,16],[4,68974,"Sting Royal ECNL G10",6,30,5,16],[5,68974,"Sting Royal ECNL G10",6,31,6,16],[6,68974,"Sting Royal ECNL G2009/10",6,32,8,16]]}
 ,{"b":[2010],"best":0,"c":70,"e":[[4,8,0,"Group 3/4"]],"s":[[2,68981,"Charlotte Independence ECNL G10",2,28,8,13],[3,68981,"Charlotte Independence ECNL G10",2,29,6,13],[4,68981,"Charlotte Independence ECNL G10",2,30,4,12]]}
 ,{"b":[2010],"best":0,"c":100,"e":[[3,6,0,"Round of 16"],[4,8,0,"Group 4/4"],[5,10,7,"Champion"],[5,12,11,""]],"m":[1841],"s":[[2,69014,"La Roca FC ECNL G10",5,28,9,14],[3,69014,"La Roca FC ECNL G10",5,29,3,10],[4,69014,"La Roca FC ECNL G10",5,30,3,10],[5,69014,"La Roca FC ECNL G10",5,31,3,10]],"t":1}
@@ -1152,11 +1152,11 @@
 ,{"b":[2008],"c":127,"e":[[3,6,6,"Round of 16"],[4,8,2,"Round of 16"]],"s":[[2,69291,"FL Premier FC ECNL G08",4,14,12,16],[3,69291,"FL Premier FC ECNL G08",4,15,12,16],[4,69291,"FL Premier FC ECNL G08",4,16,9,16],[5,69291,"FL Premier FC ECNL G08/07",4,21,4,16]]}
 ,{"b":[2009],"best":1,"c":127,"e":[[3,6,7,"Round of 16"],[4,8,0,"Group 4/4"],[5,10,7,"Round of 16"]],"s":[[2,69292,"FL Premier FC ECNL G09",4,23,7,16],[3,69292,"FL Premier FC ECNL G09",4,24,7,16],[4,69292,"FL Premier FC ECNL G09",4,25,6,16],[5,69292,"FL Premier FC ECNL G09",4,26,5,16],[6,69292,"Florida Premier FC ECNL G2008/09",4,27,4,16]]}
 ,{"b":[2010],"best":2,"c":127,"e":[[2,4,0,"Round of 16"],[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"s":[[2,69293,"FL Premier FC ECNL G10",4,28,1,16],[3,69293,"FL Premier FC ECNL G10",4,29,2,16],[4,69293,"FL Premier FC ECNL G10",4,30,3,16],[5,69293,"FL Premier FC ECNL G10",4,31,1,16],[6,69293,"Florida Premier FC ECNL G2009/10",4,32,2,16]]}
-,{"b":[2010],"best":0,"c":34,"e":[[2,4,0,"Group 4/4"],[5,10,3,"Group 1/18"],[5,12,11,""]],"s":[[2,69320,"Boise Thorns FC ECNL G10",5,28,5,14],[3,69320,"Boise Thorns FC ECNL G10",5,29,6,10],[4,69320,"Boise Thorns FC ECNL G10",5,30,9,10],[5,69320,"Boise Thorns FC ECNL G10",5,31,6,10],[6,69320,"Boise Thorns ECNL G2009/10",5,32,2,10]]}
+,{"b":[2010],"best":0,"c":34,"e":[[2,4,0,"Group 4/4"],[5,10,3,"Group 1/18"],[5,12,11,""]],"s":[[2,69320,"Boise Thorns FC ECNL G10",5,28,5,14],[3,69320,"Boise Thorns FC ECNL G10",5,29,6,10],[4,69320,"Boise Thorns FC ECNL G10",5,30,9,10],[5,69320,"Boise Thorns FC ECNL G10",5,31,6,10],[6,69320,"Boise Thorns ECNL G2009/10",5,32,8,10]]}
 ,{"b":[2010],"c":90,"s":[[2,69367,"Loudoun Soccer ECNL G10",2,28,6,13],[3,69367,"NVA ECNL G10",2,29,8,13],[4,69367,"NVA ECNL G10",2,30,9,12]]}
 ,{"b":[2010],"best":2,"c":96,"e":[[3,6,0,"Group 4/4"],[4,8,7,"Round of 16"],[5,10,0,"Round of 32"]],"s":[[2,69433,"NC Courage ECNL G10",2,28,10,13],[3,69433,"NC Courage ECNL G10",2,29,4,13],[4,69433,"NC Courage ECNL G10",2,30,5,12],[5,69433,"NC Courage ECNL G10",2,31,3,10]]}
 ,{"b":[2010],"c":89,"m":[1901,1902],"s":[[2,69446,"Wilmington Hammerheads ECNL G10",2,28,12,13],[3,69446,"Wilmington Hammerheads ECNL G10",2,29,12,13],[4,69446,"Wilmington Hammerheads ECNL G10",2,30,8,12],[5,69446,"Wilmington Hammerheads ECNL G10",2,31,7,10]]}
-,{"b":[2010],"best":1,"c":68,"e":[[2,4,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[2,69451,"Eastside FC ECNL G10",5,28,1,14],[3,69451,"Eastside FC ECNL G10",5,29,1,10],[4,69451,"Eastside FC ECNL G10",5,30,1,10],[5,69451,"Eastside FC ECNL G10",5,31,1,10],[6,69451,"Eastside FC ECNL G2009/10",5,32,3,10]]}
+,{"b":[2010],"best":1,"c":68,"e":[[2,4,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[2,69451,"Eastside FC ECNL G10",5,28,1,14],[3,69451,"Eastside FC ECNL G10",5,29,1,10],[4,69451,"Eastside FC ECNL G10",5,30,1,10],[5,69451,"Eastside FC ECNL G10",5,31,1,10],[6,69451,"Eastside FC ECNL G2009/10",5,32,9,10]]}
 ,{"b":[2010],"c":63,"e":[[4,8,7,"Round of 16"]],"s":[[2,69484,"Jacksonville FC ECNL G10",4,28,15,16],[3,69484,"Jacksonville FC ECNL G10",4,29,10,16],[4,69484,"Jacksonville FC ECNL G10",4,30,7,16],[5,69484,"Jacksonville FC ECNL G10",4,31,15,16],[6,69484,"Jacksonville FC ECNL G2009/10",4,32,16,16]]}
 ,{"b":[2010],"c":11,"e":[[5,10,3,"Group 9/18"]],"s":[[2,69485,"Colorado Rapids ECNL G10",5,28,13,14],[3,69485,"Colorado Rapids ECNL G10",6,29,15,16],[4,69485,"Colorado Rapids ECNL G10",6,30,15,16],[5,69485,"Colorado Rapids ECNL G10",6,31,9,16],[6,69485,"Colorado Storm ECNL G2009/10",6,32,1,16]]}
 ,{"b":[2010],"c":54,"e":[[5,10,10,"Quarterfinals"],[5,12,11,""]],"s":[[2,69486,"Utah Avalanche ECNL G10",5,28,10,14],[3,69486,"Utah Avalanche ECNL G10",5,29,7,10],[4,69486,"Utah Avalanche ECNL G10",5,30,8,10],[5,69486,"Utah Avalanche ECNL G10",5,31,5,10],[6,69486,"Avalanche ECNL G2009/10",5,32,1,10]]}
@@ -1176,9 +1176,9 @@
 ,{"b":[2011],"best":2,"c":21,"e":[[3,6,0,"Round of 16"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,7,"Round of 16"],[5,11,13,""],[5,12,11,""]],"m":[1519,1554],"s":[[3,25917,"Eagles SC ECNL G11",0,33,1,9],[4,25917,"Eagles SC ECNL G11",0,34,5,17],[5,25917,"Eagles SC ECNL G11",0,35,7,17]]}
 ,{"b":[2011],"best":2,"c":20,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Group 4/4"],[5,10,0,"Quarterfinals"],[5,11,13,""],[5,12,11,""]],"s":[[3,31529,"Mustang SC ECNL G11",7,33,2,10],[4,31529,"Mustang SC ECNL G11",7,34,1,10],[5,31529,"Mustang SC ECNL G11",7,35,3,11],[6,31529,"Mustang SC ECNL G2010/11",7,36,1,12]]}
 ,{"b":[2011],"best":0,"c":8,"e":[[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"]],"s":[[3,34875,"Match Fit Academy ECNL G11",1,33,4,10],[4,34875,"Match Fit Academy ECNL G11",1,34,3,11],[5,34875,"Match Fit Surf ECNL G11",1,35,5,10],[6,34875,"Match Fit Surf ECNL G2010/11",1,36,5,10]]}
-,{"b":[2011],"c":73,"e":[[5,10,7,"Round of 16"]],"s":[[3,34957,"Florida Krush ECNL G11",4,33,9,16],[4,34957,"Florida Krush ECNL G11",4,34,8,16],[5,34957,"Florida Krush ECNL G11",4,35,5,16],[6,34957,"Florida Kraze Krush ECNL G2010/11",4,36,3,16]]}
-,{"b":[2011],"best":0,"c":60,"e":[[4,8,0,"Group 4/4"]],"s":[[3,36933,"WNY Flash ECNL G11",9,33,3,6],[4,36933,"WNY Flash ECNL G11",9,34,2,6],[5,36933,"WNY Flash ECNL G11",9,35,5,6],[6,36933,"WNY Flash ECNL G2010/11",9,36,3,6]]}
-,{"b":[2011],"c":44,"e":[[5,10,10,"Round of 16"]],"s":[[3,40890,"World Class FC ECNL G11",3,33,4,8],[4,40890,"World Class FC ECNL G11",3,34,5,9],[5,40890,"World Class FC ECNL G11",3,35,4,9],[6,40890,"World Class FC ECNL G2010/11",3,36,8,9]]}
+,{"b":[2011],"c":73,"e":[[5,10,7,"Round of 16"]],"s":[[3,34957,"Florida Krush ECNL G11",4,33,9,16],[4,34957,"Florida Krush ECNL G11",4,34,8,16],[5,34957,"Florida Krush ECNL G11",4,35,5,16],[6,34957,"Florida Kraze Krush ECNL G2010/11",4,36,2,16]]}
+,{"b":[2011],"best":0,"c":60,"e":[[4,8,0,"Group 4/4"]],"s":[[3,36933,"WNY Flash ECNL G11",9,33,3,6],[4,36933,"WNY Flash ECNL G11",9,34,2,6],[5,36933,"WNY Flash ECNL G11",9,35,5,6],[6,36933,"WNY Flash ECNL G2010/11",9,36,4,6]]}
+,{"b":[2011],"c":44,"e":[[5,10,10,"Round of 16"]],"s":[[3,40890,"World Class FC ECNL G11",3,33,4,8],[4,40890,"World Class FC ECNL G11",3,34,5,9],[5,40890,"World Class FC ECNL G11",3,35,4,9],[6,40890,"World Class FC ECNL G2010/11",3,36,5,9]]}
 ,{"b":[2011],"c":0,"s":[[3,42914,"Tulsa SC ECNL G11",6,33,7,16],[4,42914,"Tulsa SC ECNL G11",6,34,13,16]]}
 ,{"b":[2011],"c":64,"e":[[5,10,10,"Round of 16"],[5,11,13,""]],"s":[[3,44142,"Classics Elite ECNL G11",6,33,12,16],[4,44142,"Classics Elite ECNL G11",6,34,12,16],[5,44142,"Classics Elite ECNL G11",6,35,8,16]]}
 ,{"b":[2011],"c":37,"e":[[5,11,13,""],[5,12,11,""]],"s":[[3,44313,"Pleasanton RAGE ECNL G11",7,33,9,10],[4,44313,"Pleasanton RAGE ECNL G11",7,34,8,10],[5,44313,"Pleasanton RAGE ECNL G11",7,35,8,11],[6,44313,"Pleasanton RAGE ECNL G2010/11",7,36,6,12]]}
@@ -1196,11 +1196,11 @@
 ,{"b":[2011],"c":90,"s":[[3,57280,"NVA ECNL G11",2,33,8,13],[4,57280,"NVA ECNL G11",2,34,6,12]]}
 ,{"b":[2011],"best":0,"c":79,"e":[[3,6,0,"Group 4/4"]],"m":[1894,1895],"s":[[3,59429,"FC Alliance ECNL G11",9,33,2,6],[4,59429,"FC Alliance ECNL G11",9,34,4,6],[5,59429,"FC Alliance ECNL G11",9,35,4,6]]}
 ,{"b":[2011],"best":1,"c":82,"e":[[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,59943,"SUSA FC ECNL G11",3,33,1,8],[4,59943,"SUSA FC ECNL G11",3,34,3,9],[5,59943,"SUSA FC ECNL G11",3,35,2,9],[6,59943,"SUSA FC ECNL G2010/11",3,36,7,9]]}
-,{"b":[2011],"best":1,"c":112,"e":[[3,6,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,60170,"Cleveland Force SC ECNL G11",9,33,1,6],[4,60170,"Cleveland Force SC ECNL G11",9,34,3,6],[5,60170,"Cleveland Force SC ECNL G11",9,35,1,6],[6,60170,"Cleveland Force SC ECNL G2010/11",9,36,4,6]]}
+,{"b":[2011],"best":1,"c":112,"e":[[3,6,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,60170,"Cleveland Force SC ECNL G11",9,33,1,6],[4,60170,"Cleveland Force SC ECNL G11",9,34,3,6],[5,60170,"Cleveland Force SC ECNL G11",9,35,1,6],[6,60170,"Cleveland Force SC ECNL G2010/11",9,36,2,6]]}
 ,{"b":[2011],"best":0,"c":29,"e":[[3,6,0,"Group 3/4"],[5,10,10,"Round of 16"]],"m":[1906,1907],"s":[[3,60352,"East Meadow SC ECNL G11",3,33,2,8],[4,60352,"East Meadow SC ECNL G11",3,34,4,9],[5,60352,"East Meadow SC ECNL G11",3,35,5,9]]}
 ,{"b":[2011],"c":105,"m":[1794,1795],"s":[[3,60641,"Racing Louisville Academy ECNL G11",9,33,5,6],[4,60641,"Racing Louisville Academy ECNL G11",9,34,6,6],[5,60641,"Racing Louisville Academy ECNL G11",9,35,5,6]]}
 ,{"b":[2011],"c":77,"m":[1749,1750],"s":[[3,60713,"Gretna Elite Academy ECNL G11",8,33,14,15],[4,60713,"Gretna Elite Academy ECNL G11",8,34,15,16],[5,60713,"Gretna Elite Academy ECNL G11",8,35,14,16]]}
-,{"b":[2011],"c":18,"s":[[3,60789,"FSA FC ECNL G11",3,33,6,8],[4,60789,"FSA FC ECNL G11",3,34,9,9],[5,60789,"FSA FC ECNL G11",3,35,9,9],[6,60789,"FSA FC ECNL G2010/11",3,36,6,9]]}
+,{"b":[2011],"c":18,"s":[[3,60789,"FSA FC ECNL G11",3,33,6,8],[4,60789,"FSA FC ECNL G11",3,34,9,9],[5,60789,"FSA FC ECNL G11",3,35,9,9],[6,60789,"FSA FC ECNL G2010/11",3,36,9,9]]}
 ,{"b":[2011],"c":4,"m":[1540,1552],"s":[[3,61270,"FC Stars White ECNL G11",3,33,8,8],[4,61270,"FC Stars White ECNL G11",3,34,8,9],[5,61270,"FC Stars White ECNL G11",3,35,8,9]]}
 ,{"b":[2011],"best":0,"c":1,"e":[[3,6,0,"Round of 16"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,61426,"SLAMMERS FC ECNL G11",0,33,3,9],[4,61426,"SLAMMERS FC ECNL G11",0,34,7,17],[5,61426,"SLAMMERS FC ECNL G11",0,35,5,17],[6,61426,"SLAMMERS FC ECNL G2010/11",0,36,5,17]]}
 ,{"b":[2011],"best":1,"c":4,"e":[[3,6,0,"Round of 16"],[3,7,0,"Semifinals"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,0,"Quarterfinals"]],"m":[1541,1553],"s":[[3,61500,"FC Stars Blue ECNL G11",3,33,3,8],[4,61500,"FC Stars Blue ECNL G11",3,34,1,9],[5,61500,"FC Stars Blue ECNL G11",3,35,1,9]]}
@@ -1220,25 +1220,25 @@
 ,{"b":[2011],"c":61,"s":[[3,69067,"Tampa Bay United ECNL G11",4,33,11,16],[4,69067,"Tampa Bay United ECNL G11",4,34,14,16],[5,69067,"Tampa Bay United ECNL G11",4,35,12,16],[6,69067,"Tampa Bay United ECNL G2010/11",4,36,13,16]]}
 ,{"b":[2011],"best":0,"c":127,"e":[[3,6,0,"Group 3/4"]],"s":[[3,69294,"FL Premier FC ECNL G11",4,33,4,16],[4,69294,"FL Premier FC ECNL G11",4,34,11,16],[5,69294,"FL Premier FC ECNL G11",4,35,8,16],[6,69294,"Florida Premier FC ECNL G2010/11",4,36,6,16]]}
 ,{"b":[2011],"best":1,"c":72,"e":[[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"]],"m":[1562,1566],"s":[[3,69334,"Florida Elite ECNL G11",4,33,5,16],[4,69334,"Florida Elite ECNL G11",4,34,5,16],[5,69334,"Sporting Jax ECNL G11",4,35,10,16]]}
-,{"b":[2011],"c":17,"e":[[5,12,11,""]],"s":[[3,69533,"Scorpions SC ECNL G11",3,33,7,8],[4,69533,"Scorpions SC ECNL G11",3,34,7,9],[5,69533,"Scorpions SC ECNL G11",3,35,7,9],[6,69533,"Scorpions SC ECNL G2010/11",3,36,9,9]]}
+,{"b":[2011],"c":17,"e":[[5,12,11,""]],"s":[[3,69533,"Scorpions SC ECNL G11",3,33,7,8],[4,69533,"Scorpions SC ECNL G11",3,34,7,9],[5,69533,"Scorpions SC ECNL G11",3,35,7,9],[6,69533,"Scorpions SC ECNL G2010/11",3,36,3,9]]}
 ,{"b":[2011],"best":1,"c":2,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 32"]],"m":[1929,1930],"s":[[3,69569,"Bethesda SC ECNL G11",1,33,1,10],[4,69569,"Bethesda SC ECNL G11",1,34,1,11],[5,69569,"Bethesda SC ECNL G11",1,35,1,10]]}
-,{"b":[2011],"best":0,"c":116,"e":[[3,6,0,"Group 3/4"]],"s":[[3,69697,"Liverpool FC IA Michigan ECNL G11",8,33,5,15],[4,69697,"Liverpool FC IA Michigan ECNL G11",8,34,7,16],[5,69697,"Liverpool FC IA Michigan ECNL G11",8,35,6,16],[6,69697,"Liverpool FC MI ECNL G2010/11",8,36,13,16]]}
+,{"b":[2011],"best":0,"c":116,"e":[[3,6,0,"Group 3/4"]],"s":[[3,69697,"Liverpool FC IA Michigan ECNL G11",8,33,5,15],[4,69697,"Liverpool FC IA Michigan ECNL G11",8,34,7,16],[5,69697,"Liverpool FC IA Michigan ECNL G11",8,35,6,16],[6,69697,"Liverpool FC MI ECNL G2010/11",8,36,14,16]]}
 ,{"b":[2011],"best":0,"c":47,"e":[[4,8,0,"Group 4/4"]],"s":[[3,69710,"Maryland United FC ECNL G11",1,33,8,10],[4,69710,"Maryland United FC ECNL G11",1,34,4,11],[5,69710,"Maryland United FC ECNL G11",1,35,8,10],[6,69710,"Maryland United FC ECNL G2010/11",1,36,4,10]]}
 ,{"b":[2010],"c":128,"e":[[5,10,10,"Quarterfinals"]],"m":[1655,1656],"s":[[3,69849,"Chicago Inter Soccer ECNL G10",8,29,13,15],[4,69849,"Chicago Inter Soccer ECNL G10",8,30,9,16],[5,69849,"Chicago Inter Soccer ECNL G10",8,31,8,16]]}
 ,{"b":[2009],"c":128,"e":[[3,6,7,"Round of 16"],[4,8,2,"Quarterfinals"],[5,10,3,"Group 4/14"]],"m":[1654,1655],"s":[[3,69850,"Chicago Inter Soccer ECNL G09",8,24,7,15],[4,69850,"Chicago Inter Soccer ECNL G09",8,25,9,16],[5,69850,"Chicago Inter Soccer ECNL G09",8,26,9,16]]}
 ,{"b":[2008],"c":128,"s":[[3,69851,"Chicago Inter Soccer ECNL G08",8,15,15,15],[4,69851,"Chicago Inter Soccer ECNL G08",8,16,12,16],[5,69851,"Chicago Inter Soccer ECNL G08/07",8,21,9,16]]}
 ,{"b":[2007],"c":128,"e":[[3,6,6,"Round of 16"]],"s":[[3,69853,"Chicago Inter Soccer ECNL G07",8,3,10,15],[4,69853,"Chicago Inter Soccer ECNL G07/06",8,4,5,16]]}
 ,{"b":[2005,2006],"c":128,"s":[[3,69854,"Chicago Inter Soccer ECNL G06/05",8,20,6,15]]}
-,{"b":[2011],"best":0,"c":54,"e":[[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,69910,"Utah Avalanche ECNL G11",5,33,10,10],[4,69910,"Utah Avalanche ECNL G11",5,34,5,10],[5,69910,"Utah Avalanche ECNL G11",5,35,2,10],[6,69910,"Avalanche ECNL G2010/11",5,36,1,10]],"x":[[5,112470]]}
+,{"b":[2011],"best":0,"c":54,"e":[[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,69910,"Utah Avalanche ECNL G11",5,33,10,10],[4,69910,"Utah Avalanche ECNL G11",5,34,5,10],[5,69910,"Utah Avalanche ECNL G11",5,35,2,10],[6,69910,"Avalanche ECNL G2010/11",5,36,9,10]],"x":[[5,112470]]}
 ,{"b":[2011],"best":0,"c":41,"e":[[5,10,0,"Round of 32"]],"s":[[3,69945,"Ohio Elite Soccer Academy ECNL G11",9,33,6,6],[4,69945,"Ohio Elite Soccer Academy ECNL G11",9,34,3,6],[5,69945,"Ohio Elite SA ECNL G11",9,35,1,6],[6,69945,"Ohio Elite SA ECNL G2010/11",9,36,1,6]]}
 ,{"b":[2011],"best":0,"c":117,"e":[[4,8,0,"Group 4/4"]],"s":[[3,71849,"Midwest United FC ECNL G11",8,33,9,15],[4,71849,"Midwest United FC ECNL G11",8,34,4,16]]}
 ,{"b":[2011],"c":106,"e":[[5,10,7,"Round of 16"],[5,12,11,""]],"m":[1881,1882],"s":[[3,71852,"Minnesota Thunder ECNL G11",8,33,11,15],[4,71852,"Minnesota Thunder ECNL G11",8,34,8,16],[5,71852,"Minnesota Thunder ECNL G11",8,35,7,16]]}
 ,{"b":[2011],"c":36,"s":[[3,71855,"FC Wisconsin ECNL G11",8,33,15,15],[4,71855,"FC Wisconsin ECNL G11",8,34,16,16],[5,71855,"FC Wisconsin ECNL G11",8,35,16,16],[6,71855,"FC Wisconsin ECNL G2010/11",8,36,15,16]]}
-,{"b":[2011],"c":11,"e":[[5,11,13,""]],"s":[[3,72334,"Colorado Rapids ECNL G11",6,33,13,16],[4,72334,"Colorado Rapids ECNL G11",6,34,11,16],[5,72334,"Colorado Rapids ECNL G11",6,35,9,16],[6,72334,"Colorado Storm ECNL G2010/11",6,36,7,16]]}
+,{"b":[2011],"c":11,"e":[[5,11,13,""]],"s":[[3,72334,"Colorado Rapids ECNL G11",6,33,13,16],[4,72334,"Colorado Rapids ECNL G11",6,34,11,16],[5,72334,"Colorado Rapids ECNL G11",6,35,9,16],[6,72334,"Colorado Storm ECNL G2010/11",6,36,8,16]]}
 ,{"b":[2011],"best":1,"c":123,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 32"],[5,11,13,""],[5,12,11,""]],"s":[[3,74987,"Bay Area Surf ECNL G11",7,33,3,10],[4,74987,"Bay Area Surf ECNL G11",7,34,2,10],[5,74987,"Bay Area Surf ECNL G11",7,35,2,11],[6,74987,"Bay Area Surf ECNL G2010/11",7,36,3,12]]}
 ,{"b":[2011],"c":126,"e":[[5,11,13,""],[5,12,11,""]],"m":[1702,1703],"s":[[3,75387,"Pateadores ECNL G11",0,33,4,8],[4,75387,"Pateadores ECNL G11",0,34,13,17],[5,75387,"Pateadores ECNL G11",0,35,12,17]]}
 ,{"b":[2011],"c":94,"s":[[3,76044,"Pride SC ECNL G11",6,33,16,16]]}
-,{"b":[2011],"best":0,"c":68,"e":[[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"s":[[3,76992,"Eastside FC ECNL G11",5,33,2,10],[4,76992,"Eastside FC ECNL G11",5,34,2,10],[5,76992,"Eastside FC ECNL G11",5,35,4,10],[6,76992,"Eastside FC ECNL G2010/11",5,36,3,10]]}
+,{"b":[2011],"best":0,"c":68,"e":[[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"s":[[3,76992,"Eastside FC ECNL G11",5,33,2,10],[4,76992,"Eastside FC ECNL G11",5,34,2,10],[5,76992,"Eastside FC ECNL G11",5,35,4,10],[6,76992,"Eastside FC ECNL G2010/11",5,36,1,10]]}
 ,{"b":[2011],"c":69,"e":[[5,12,11,""]],"m":[1555,1574],"s":[[3,77000,"Seattle United ECNL G11",5,33,7,10],[4,77000,"Seattle United ECNL G11",5,34,10,10],[5,77000,"Seattle United ECNL G11",5,35,9,10]]}
 ,{"b":[2011],"c":42,"e":[[5,10,10,"Semifinals"],[5,11,13,""],[5,12,11,""]],"s":[[3,77003,"San Juan SC ECNL G11",7,33,4,10],[4,77003,"San Juan SC ECNL G11",7,34,4,10],[5,77003,"San Juan SC ECNL G11",7,35,5,11],[6,77003,"San Juan SC ECNL G2010/11",7,36,8,12]]}
 ,{"b":[2011],"best":3,"c":103,"e":[[3,6,0,"Round of 16"],[3,7,0,"Champion"],[4,8,0,"Round of 16"],[4,9,0,"Champion"],[5,10,0,"Round of 32"],[5,11,13,""],[5,12,11,""]],"m":[1779,1780],"s":[[3,77020,"San Diego Surf ECNL G11",0,33,2,8],[4,77020,"San Diego Surf ECNL G11",0,34,3,17],[5,77020,"San Diego Surf ECNL G11",0,35,2,17]],"t":2}
@@ -1268,39 +1268,39 @@
 ,{"b":[2011],"best":1,"c":76,"e":[[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"s":[[3,80047,"Sting Austin ECNL G11",6,33,11,16],[4,80047,"Sting Austin ECNL G11",6,34,5,16],[5,80047,"Sting Austin ECNL G11",6,35,3,16]]}
 ,{"b":[2011],"c":31,"e":[[5,10,7,"Semifinals"]],"s":[[3,80240,"Sting Dallas Royal ECNL G11",6,33,10,16],[4,80240,"Sting Royal ECNL G11",6,34,7,16],[5,80240,"Sting Royal ECNL G11",6,35,6,16],[6,80240,"Sting Royal ECNL G2010/11",6,36,4,16]]}
 ,{"b":[2011],"c":35,"s":[[3,80370,"Orlando City ECNL G11",4,33,15,16],[4,80370,"Orlando City ECNL G11",4,34,16,16],[5,80370,"Orlando Pride ECNL G11",4,35,16,16],[6,80370,"Seminole United ECNL G2010/11",4,36,14,16]]}
-,{"b":[2011],"best":1,"c":31,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Group 2/4"],[5,10,10,"Round of 16"]],"s":[[3,80765,"Sting Dallas Black ECNL G11",6,33,3,16],[4,80765,"Sting Black ECNL G11",6,34,1,16],[5,80765,"Sting Black ECNL G11",6,35,7,16],[6,80765,"Sting Black ECNL G2010/11",6,36,8,16]]}
+,{"b":[2011],"best":1,"c":31,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Group 2/4"],[5,10,10,"Round of 16"]],"s":[[3,80765,"Sting Dallas Black ECNL G11",6,33,3,16],[4,80765,"Sting Black ECNL G11",6,34,1,16],[5,80765,"Sting Black ECNL G11",6,35,7,16],[6,80765,"Sting Black ECNL G2010/11",6,36,7,16]]}
 ,{"b":[2011],"best":1,"c":118,"e":[[3,6,0,"Group 4/4"],[4,8,0,"Group 2/4"],[5,10,7,"Quarterfinals"],[5,12,11,""]],"s":[[3,80774,"OK Energy FC ECNL G11",6,33,5,16],[4,80774,"OK Energy FC ECNL G11",6,34,4,16],[5,80774,"OK Energy FC ECNL G11",6,35,5,16],[6,80774,"OK Energy FC ECNL G2010/11",6,36,9,16]]}
 ,{"b":[2011],"c":27,"s":[[3,80895,"NCFC Youth ECNL G11",2,33,12,13],[4,80895,"NCFC Youth ECNL G11",2,34,11,12],[5,80895,"NCFC Youth ECNL G11",2,35,8,10],[6,80895,"NCFC Youth ECNL G2010/11",2,36,10,11]]}
-,{"b":[2011],"c":114,"e":[[5,12,11,""]],"s":[[3,81104,"DKSC ECNL G11",6,33,14,16],[4,81104,"DKSC ECNL G11",6,34,16,16],[5,81104,"DKSC ECNL G11",6,35,16,16],[6,81104,"DKSC ECNL G2010/11",6,36,14,16]]}
+,{"b":[2011],"c":114,"e":[[5,12,11,""]],"s":[[3,81104,"DKSC ECNL G11",6,33,14,16],[4,81104,"DKSC ECNL G11",6,34,16,16],[5,81104,"DKSC ECNL G11",6,35,16,16],[6,81104,"DKSC ECNL G2010/11",6,36,13,16]]}
 ,{"b":[2011],"c":63,"s":[[3,81133,"Jacksonville FC ECNL G11",4,33,10,16],[4,81133,"Jacksonville FC ECNL G11",4,34,9,16],[5,81133,"Jacksonville FC ECNL G11",4,35,11,16],[6,81133,"Jacksonville FC ECNL G2010/11",4,36,12,16]]}
-,{"b":[2011],"c":86,"e":[[5,12,11,""]],"s":[[3,81140,"PacNW SC ECNL G11",5,33,4,10],[4,81140,"PacNW SC ECNL G11",5,34,4,10],[5,81140,"PacNW SC ECNL G11",5,35,7,10],[6,81140,"PacNW SC ECNL G2010/11",5,36,6,10]]}
+,{"b":[2011],"c":86,"e":[[5,12,11,""]],"s":[[3,81140,"PacNW SC ECNL G11",5,33,4,10],[4,81140,"PacNW SC ECNL G11",5,34,4,10],[5,81140,"PacNW SC ECNL G11",5,35,7,10],[6,81140,"PacNW SC ECNL G2010/11",5,36,10,10]]}
 ,{"b":[2011],"c":71,"e":[[5,11,13,""],[5,12,11,""]],"s":[[3,81189,"Davis Legacy ECNL G11",7,33,5,10],[4,81189,"Davis Legacy ECNL G11",7,34,6,10],[5,81189,"Davis Legacy ECNL G11",7,35,7,11],[6,81189,"Davis Legacy ECNL G2010/11",7,36,4,12]]}
 ,{"b":[2011],"c":125,"e":[[5,11,13,""],[5,12,11,""]],"s":[[3,81251,"Placer United ECNL G11",7,33,8,10],[4,81251,"Placer United ECNL G11",7,34,7,10],[5,81251,"Placer United ECNL G11",7,35,6,11],[6,81251,"Placer United ECNL G2010/11",7,36,9,12]]}
 ,{"b":[2011],"best":0,"c":81,"e":[[3,6,0,"Group 4/4"],[5,10,10,"Final"]],"s":[[3,81266,"VDA ECNL G11",2,33,3,13],[4,81266,"VDA ECNL G11",2,34,5,12],[5,81266,"VDA ECNL G11",2,35,5,10],[6,81266,"VDA ECNL G2010/11",2,36,1,11]]}
 ,{"b":[2011],"best":3,"c":12,"e":[[3,6,0,"Group 4/4"],[4,8,0,"Round of 16"],[4,9,0,"Semifinals"],[5,10,0,"Final"]],"s":[[3,81340,"Concorde Fire Platinum ECNL G11",4,33,6,16],[4,81340,"Concorde Fire Platinum ECNL G11",4,34,1,16],[5,81340,"Concorde Fire Platinum ECNL G11",4,35,1,16],[6,81340,"Concorde Fire Platinum ECNL G2010/11",4,36,1,16]]}
 ,{"b":[2011],"best":0,"c":12,"e":[[4,8,0,"Group 4/4"],[5,10,7,"Round of 16"]],"s":[[3,81344,"Concorde Fire Premier ECNL G11",4,33,12,16],[4,81344,"Concorde Fire Premier ECNL G11",4,34,4,16],[5,81344,"Concorde Fire Premier ECNL G11",4,35,4,16],[6,81344,"Concorde Fire Premier ECNL G2010/11",4,36,5,16]]}
 ,{"b":[2011],"best":2,"c":101,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"s":[[3,81431,"Real Colorado National ECNL G11",6,33,4,16],[4,81431,"Real Colorado National ECNL G11",6,34,3,16],[5,81431,"Real Colorado National ECNL G11",6,35,2,16],[6,81431,"Real Colorado National ECNL G2010/11",6,36,5,16]]}
-,{"b":[2011],"c":101,"s":[[3,81521,"Real Colorado Athletico ECNL G11",6,33,15,16],[4,81521,"Real Colorado Athletico ECNL G11",6,34,14,16],[5,81521,"Real Colorado Athletico ECNL G11",6,35,14,16],[6,81521,"Real Colorado Athletico ECNL G2010/11",6,36,13,16]]}
-,{"b":[2011],"best":0,"c":16,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"],[5,12,11,""]],"s":[[3,81526,"Washington Premier ECNL G11",5,33,3,10],[4,81526,"Washington Premier ECNL G11",5,34,3,10],[5,81526,"Washington Premier ECNL G11",5,35,6,10],[6,81526,"Washington Premier ECNL G2010/11",5,36,10,10]]}
+,{"b":[2011],"c":101,"s":[[3,81521,"Real Colorado Athletico ECNL G11",6,33,15,16],[4,81521,"Real Colorado Athletico ECNL G11",6,34,14,16],[5,81521,"Real Colorado Athletico ECNL G11",6,35,14,16],[6,81521,"Real Colorado Athletico ECNL G2010/11",6,36,14,16]]}
+,{"b":[2011],"best":0,"c":16,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Group 4/4"],[5,10,10,"Round of 16"],[5,12,11,""]],"s":[[3,81526,"Washington Premier ECNL G11",5,33,3,10],[4,81526,"Washington Premier ECNL G11",5,34,3,10],[5,81526,"Washington Premier ECNL G11",5,35,6,10],[6,81526,"Washington Premier ECNL G2010/11",5,36,2,10]]}
 ,{"b":[2011],"c":70,"s":[[3,81530,"Charlotte Independence ECNL G11",2,33,10,13],[4,81530,"Charlotte Independence ECNL G11",2,34,10,12]]}
 ,{"b":[2011],"c":13,"m":[1887,1888],"s":[[3,81587,"Dallas Texans ECNL G11",6,33,8,16],[4,81587,"Dallas Texans ECNL G11",6,34,9,16],[5,81587,"Dallas Texans ECNL G11",6,35,11,16]]}
 ,{"b":[2011],"best":2,"c":46,"e":[[3,6,0,"Round of 16"],[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"m":[1826,1827],"s":[[3,81703,"Richmond United ECNL G11",2,33,5,13],[4,81703,"Richmond United ECNL G11",2,34,3,12],[5,81703,"Richmond United ECNL G11",2,35,2,10]]}
-,{"b":[2011],"c":26,"e":[[5,10,10,"Quarterfinals"]],"s":[[3,81762,"Alabama FC ECNL G11",4,33,8,16],[4,81762,"Alabama FC ECNL G11",4,34,10,16],[5,81762,"Alabama FC ECNL G11",4,35,7,16],[6,81762,"Alabama FC ECNL G2010/11",4,36,7,16]]}
+,{"b":[2011],"c":26,"e":[[5,10,10,"Quarterfinals"]],"s":[[3,81762,"Alabama FC ECNL G11",4,33,8,16],[4,81762,"Alabama FC ECNL G11",4,34,10,16],[5,81762,"Alabama FC ECNL G11",4,35,7,16],[6,81762,"Alabama FC ECNL G2010/11",4,36,9,16]]}
 ,{"b":[2011],"c":9,"e":[[5,11,13,""],[5,12,11,""]],"s":[[3,81798,"Rebels SC ECNL G11",0,33,8,8],[4,81798,"Rebels SC ECNL G11",0,34,17,17],[5,81798,"Rebels SC ECNL G11",0,35,15,17],[6,81798,"Rebels SC ECNL G2010/11",0,36,16,17]]}
 ,{"b":[2011],"best":1,"c":96,"e":[[3,6,0,"Group 3/4"],[4,8,0,"Group 2/4"],[5,10,7,"Quarterfinals"]],"s":[[3,81852,"NC Courage ECNL G11",2,33,4,13],[4,81852,"NC Courage ECNL G11",2,34,2,12],[5,81852,"NC Courage ECNL G11",2,35,4,10]]}
 ,{"b":[2011],"best":2,"c":15,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Round of 16"],[4,9,0,"Quarterfinals"],[5,10,0,"Round of 16"]],"s":[[3,81882,"Solar SC ECNL G11",6,33,1,16],[4,81882,"Solar SC ECNL G11",6,34,2,16],[5,81882,"SOLAR SC ECNL G11",6,35,1,16],[6,81882,"SOLAR SC ECNL G2010/11",6,36,3,16]]}
 ,{"b":[2011],"c":24,"m":[1583],"s":[[3,81918,"Albion Hurricanes FC ECNL G11",6,33,9,16],[4,81918,"Albion Hurricanes FC ECNL G11",6,34,8,16],[5,81918,"Albion Hurricanes FC ECNL G11",6,35,15,16]]}
 ,{"b":[2011],"best":2,"c":95,"e":[[3,6,0,"Round of 16"],[4,8,0,"Round of 16"],[5,10,0,"Round of 16"]],"m":[1718,1719],"s":[[3,82098,"Charlotte SA ECNL G11",2,33,2,13],[4,82098,"Charlotte SA ECNL G11",2,34,4,12],[5,82098,"Charlotte SA ECNL G11",2,35,3,10]]}
-,{"b":[2011],"c":34,"e":[[5,12,11,""]],"s":[[3,82108,"Boise Thorns FC ECNL G11",5,33,8,10],[4,82108,"Boise Thorns FC ECNL G11",5,34,8,10],[5,82108,"Boise Thorns FC ECNL G11",5,35,10,10],[6,82108,"Boise Thorns ECNL G2010/11",5,36,2,10]]}
+,{"b":[2011],"c":34,"e":[[5,12,11,""]],"s":[[3,82108,"Boise Thorns FC ECNL G11",5,33,8,10],[4,82108,"Boise Thorns FC ECNL G11",5,34,8,10],[5,82108,"Boise Thorns FC ECNL G11",5,35,10,10],[6,82108,"Boise Thorns ECNL G2010/11",5,36,5,10]]}
 ,{"b":[2011],"c":40,"m":[1565,1584],"s":[[3,82112,"NC Fusion ECNL G11",2,33,11,13],[4,82112,"NC Fusion ECNL G11",2,34,9,12],[5,82112,"NC Fusion ECNL G11",2,35,9,10]]}
-,{"b":[2011],"best":1,"c":58,"e":[[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,82131,"XF Academy ECNL G11",5,33,1,10],[4,82131,"XF Academy ECNL G11",5,34,1,10],[5,82131,"XF Academy ECNL G11",5,35,1,10],[6,82131,"XF ECNL G2010/11",5,36,9,10]]}
+,{"b":[2011],"best":1,"c":58,"e":[[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[3,82131,"XF Academy ECNL G11",5,33,1,10],[4,82131,"XF Academy ECNL G11",5,34,1,10],[5,82131,"XF Academy ECNL G11",5,35,1,10],[6,82131,"XF ECNL G2010/11",5,36,8,10]]}
 ,{"b":[2011],"best":4,"c":49,"e":[[3,6,0,"Round of 16"],[3,7,0,"Final"],[4,8,0,"Round of 16"],[4,9,0,"Semifinals"],[5,10,0,"Champion"],[5,11,13,""],[5,12,11,""]],"m":[1955,1956],"s":[[3,82132,"So Cal Blues ECNL G11",0,33,1,8],[4,82132,"So Cal Blues ECNL G11",0,34,1,17],[5,82132,"So Cal Blues ECNL G11",0,35,4,17]],"t":1}
 ,{"b":[2011],"c":104,"e":[[5,10,7,"Round of 16"],[5,11,13,""],[5,12,11,""]],"m":[1820,1821],"s":[[3,82136,"LAFC So Cal ECNL G11",0,33,6,9],[4,82136,"LAFC So Cal ECNL G11",0,34,9,17],[5,82136,"LAFC So Cal ECNL G11",0,35,6,17]]}
 ,{"b":[2011],"c":88,"e":[[5,10,10,"Round of 16"],[5,11,13,""],[5,12,11,""]],"s":[[3,82166,"LA Breakers FC ECNL G11",0,33,9,9],[4,82166,"LA Breakers FC ECNL G11",0,34,16,17],[5,82166,"LA Breakers FC ECNL G11",0,35,9,17],[6,82166,"LA Breakers FC ECNL G2010/11",0,36,10,17]]}
 ,{"b":[2011],"c":93,"e":[[5,11,13,""],[5,12,11,""]],"s":[[3,82192,"Marin FC ECNL G11",7,33,7,10],[4,82192,"Marin FC ECNL G11",7,34,10,10],[5,82192,"Marin FC ECNL G11",7,35,9,11],[6,82192,"Marin FC ECNL G2010/11",7,36,7,12]]}
 ,{"b":[2011],"best":3,"c":120,"e":[[3,6,0,"Round of 16"],[3,7,0,"Quarterfinals"],[4,8,0,"Round of 16"],[5,10,0,"Quarterfinals"]],"m":[1857,1858],"s":[[3,82199,"Arlington Soccer ECNL G11",2,33,1,13],[4,82199,"Arlington Soccer ECNL G11",2,34,1,12],[5,82199,"Arlington Soccer ECNL G11",2,35,1,10]]}
-,{"b":[2011],"c":74,"e":[[5,10,7,"Quarterfinals"]],"s":[[3,82213,"Pittsburgh Riverhounds ECNL G11",9,33,6,6],[4,82213,"Pittsburgh Riverhounds ECNL G11",9,34,4,6],[5,82213,"Pittsburgh Riverhounds ECNL G11",9,35,3,6],[6,82213,"Pittsburgh Riverhounds ECNL G2010/11",9,36,2,6]]}
-,{"b":[2011],"c":30,"e":[[5,12,11,""]],"s":[[3,82324,"Connecticut FC ECNL G11",3,33,5,8],[4,82324,"Connecticut FC ECNL G11",3,34,6,9],[5,82324,"Connecticut FC United ECNL G11",3,35,6,9],[6,82324,"Connecticut FC United ECNL G2010/11",3,36,2,9]]}
+,{"b":[2011],"c":74,"e":[[5,10,7,"Quarterfinals"]],"s":[[3,82213,"Pittsburgh Riverhounds ECNL G11",9,33,6,6],[4,82213,"Pittsburgh Riverhounds ECNL G11",9,34,4,6],[5,82213,"Pittsburgh Riverhounds ECNL G11",9,35,3,6],[6,82213,"Pittsburgh Riverhounds ECNL G2010/11",9,36,3,6]]}
+,{"b":[2011],"c":30,"e":[[5,12,11,""]],"s":[[3,82324,"Connecticut FC ECNL G11",3,33,5,8],[4,82324,"Connecticut FC ECNL G11",3,34,6,9],[5,82324,"Connecticut FC United ECNL G11",3,35,6,9],[6,82324,"Connecticut FC United ECNL G2010/11",3,36,4,9]]}
 ,{"b":[2011],"best":0,"c":65,"e":[[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,10,"Final"]],"m":[1809,1810],"s":[[3,82416,"Tennessee Soccer Club ECNL G11",9,33,1,6],[4,82416,"Tennessee SC ECNL G11",9,34,1,6],[5,82416,"Tennessee SC ECNL G11",9,35,3,6]]}
 ,{"b":[2011],"best":1,"c":84,"e":[[3,6,0,"Group 4/4"],[4,8,0,"Group 4/4"],[5,10,10,"Quarterfinals"]],"m":[1534,1593],"s":[[3,83371,"FC Prime ECNL G11",4,33,3,16],[4,83371,"FC Prime ECNL G11",4,34,3,16],[5,83371,"FC Prime ECNL G11",4,35,6,16]]}
 ,{"b":[2012],"best":1,"c":20,"e":[[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,11,13,""]],"s":[[4,29444,"Mustang SC ECNL G12",7,37,1,10],[5,29444,"Mustang SC ECNL G12",7,38,3,11],[6,29444,"Mustang SC ECNL G2011/12",7,39,2,12]]}
@@ -1308,19 +1308,19 @@
 ,{"b":[2012],"best":1,"c":6,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Round of 16"]],"m":[1661,1662],"s":[[4,44350,"PDA Blue ECNL G12",1,37,1,11],[5,44350,"PDA Blue ECNL G12",1,38,2,10]]}
 ,{"b":[2012],"best":1,"c":73,"e":[[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"]],"s":[[4,46056,"Florida Krush ECNL G12",4,37,2,16],[5,46056,"Florida Krush ECNL G12",4,38,1,16],[6,46056,"Florida Kraze Krush ECNL G2011/12",4,39,1,16]]}
 ,{"b":[2012],"best":1,"c":19,"e":[[4,8,0,"Group 2/4"],[4,9,0,"Quarterfinals"]],"s":[[4,48170,"FC DELCO ECNL G12",1,37,2,11],[5,48170,"FC DELCO ECNL G12",1,38,3,10],[6,48170,"FC DELCO ECNL G2011/12",1,39,2,10]]}
-,{"b":[2012],"best":1,"c":44,"e":[[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"s":[[4,48903,"World Class FC ECNL G12",3,37,1,9],[5,48903,"World Class FC ECNL G12",3,38,1,9],[6,48903,"World Class FC ECNL G2011/12",3,39,8,9]]}
+,{"b":[2012],"best":1,"c":44,"e":[[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"s":[[4,48903,"World Class FC ECNL G12",3,37,1,9],[5,48903,"World Class FC ECNL G12",3,38,1,9],[6,48903,"World Class FC ECNL G2011/12",3,39,2,9]]}
 ,{"b":[2012],"c":126,"e":[[5,12,11,""]],"m":[1650,1702],"s":[[4,53888,"Pateadores ECNL G12",0,37,9,17],[5,53888,"Pateadores ECNL G12",0,38,13,17]]}
 ,{"b":[2012],"c":8,"s":[[4,54497,"Match Fit Academy ECNL G12",1,37,5,11],[5,54497,"Match Fit Surf ECNL G12",1,38,7,10],[6,54497,"Match Fit Surf ECNL G2011/12",1,39,5,10]]}
 ,{"b":[2012],"best":1,"c":56,"e":[[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"],[5,11,13,""],[5,12,11,""]],"s":[[4,55325,"MVLA ECNL G12",7,37,2,10],[5,55325,"MVLA ECNL G12",7,38,1,11],[6,55325,"MVLA ECNL G2011/12",7,39,3,12]]}
 ,{"b":[2012],"c":7,"s":[[4,56441,"PDA South ECNL G12",1,37,8,11]]}
 ,{"b":[2012],"best":0,"c":117,"e":[[4,8,0,"Group 4/4"]],"s":[[4,59332,"Midwest United FC ECNL G12",8,37,1,16]]}
-,{"b":[2012],"c":41,"s":[[4,59470,"Ohio Elite Soccer Academy ECNL G12",9,37,5,6],[5,59470,"Ohio Elite SA ECNL G12",9,38,9,12],[6,59470,"Ohio Elite SA ECNL G2011/12",9,39,1,6]]}
+,{"b":[2012],"c":41,"s":[[4,59470,"Ohio Elite Soccer Academy ECNL G12",9,37,5,6],[5,59470,"Ohio Elite SA ECNL G12",9,38,9,12],[6,59470,"Ohio Elite SA ECNL G2011/12",9,39,4,6]]}
 ,{"b":[2012],"best":1,"c":15,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Semifinals"]],"s":[[4,59566,"Solar SC ECNL G12",6,37,3,16],[5,59566,"SOLAR SC ECNL G12",6,38,1,16],[6,59566,"SOLAR SC ECNL G2011/12",6,39,1,16]]}
 ,{"b":[2012],"best":2,"c":31,"e":[[4,8,0,"Group 1/4"],[4,9,0,"Quarterfinals"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[4,59609,"Sting Black ECNL G12",6,37,1,16],[5,59609,"Sting Royal ECNL G12",6,38,2,16],[6,59609,"Sting Royal ECNL G2011/12",6,39,2,16]]}
 ,{"b":[2012],"c":109,"s":[[4,59612,"FC Pride Elite ECNL G12",9,37,3,6],[5,59612,"FC Pride Elite ECNL G12",9,38,6,12],[6,59612,"FC Pride Elite ECNL G2011/12",9,39,2,6]]}
-,{"b":[2012],"c":112,"s":[[4,60141,"Cleveland Force SC ECNL G12",9,37,3,6],[5,60141,"Cleveland Force SC ECNL G12",9,38,4,12],[6,60141,"Cleveland Force SC ECNL G2011/12",9,39,4,6]]}
-,{"b":[2012],"best":1,"c":59,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Round of 32"]],"s":[[4,61433,"Internationals SC ECNL G12",9,37,2,6],[5,61433,"Internationals SC ECNL G12",9,38,3,12],[6,61433,"Internationals SC ECNL G2011/2012",9,39,5,6]]}
-,{"b":[2012],"c":60,"s":[[4,61753,"WNY Flash ECNL G12",9,37,5,6],[5,61753,"WNY Flash ECNL G12",9,38,10,12],[6,61753,"WNY Flash ECNL G2011/12",9,39,3,6]]}
+,{"b":[2012],"c":112,"s":[[4,60141,"Cleveland Force SC ECNL G12",9,37,3,6],[5,60141,"Cleveland Force SC ECNL G12",9,38,4,12],[6,60141,"Cleveland Force SC ECNL G2011/12",9,39,5,6]]}
+,{"b":[2012],"best":1,"c":59,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Round of 32"]],"s":[[4,61433,"Internationals SC ECNL G12",9,37,2,6],[5,61433,"Internationals SC ECNL G12",9,38,3,12],[6,61433,"Internationals SC ECNL G2011/2012",9,39,3,6]]}
+,{"b":[2012],"c":60,"s":[[4,61753,"WNY Flash ECNL G12",9,37,5,6],[5,61753,"WNY Flash ECNL G12",9,38,10,12],[6,61753,"WNY Flash ECNL G2011/12",9,39,4,6]]}
 ,{"b":[2012],"c":105,"m":[1793,1794],"s":[[4,62251,"Racing Louisville Academy ECNL G12",9,37,6,6],[5,62251,"Racing Louisville Academy ECNL G12",9,38,11,12]]}
 ,{"b":[2012],"c":37,"e":[[5,11,13,""],[5,12,11,""]],"s":[[4,63606,"Pleasanton RAGE ECNL G12",7,37,9,10],[5,63606,"Pleasanton RAGE ECNL G12",7,38,10,11],[6,63606,"Pleasanton RAGE ECNL G2011/12",7,39,11,12]]}
 ,{"b":[2012],"c":113,"s":[[4,63804,"Kings Hammer SC ECNL G12",9,37,6,6]]}
@@ -1332,16 +1332,16 @@
 ,{"b":[2012],"best":0,"c":125,"e":[[4,8,0,"Group 4/4"],[5,11,13,""],[5,12,11,""]],"s":[[4,68030,"Placer United ECNL G12",7,37,3,10],[5,68030,"Placer United ECNL G12",7,38,5,11],[6,68030,"Placer United ECNL G2011/12",7,39,5,12]]}
 ,{"b":[2010],"c":129,"e":[[5,10,7,"Quarterfinals"]],"m":[1923,1924],"s":[[4,68066,"Philadelphia Ukrainian Nationals ECNL G10",1,30,6,11],[5,68066,"Philadelphia Ukrainian Nationals ECNL G10",1,31,3,10]]}
 ,{"b":[2012],"c":43,"e":[[5,11,13,""],[5,12,11,""]],"m":[1769,1770],"s":[[4,68207,"Santa Rosa United ECNL G12",7,37,6,10],[5,68207,"Santa Rosa United ECNL G12",7,38,7,11]]}
-,{"b":[2012],"c":82,"e":[[5,12,11,""]],"s":[[4,68848,"SUSA FC ECNL G12",3,37,4,9],[5,68848,"SUSA FC ECNL G12",3,38,3,9],[6,68848,"SUSA FC ECNL G2011/12",3,39,7,9]]}
+,{"b":[2012],"c":82,"e":[[5,12,11,""]],"s":[[4,68848,"SUSA FC ECNL G12",3,37,4,9],[5,68848,"SUSA FC ECNL G12",3,38,3,9],[6,68848,"SUSA FC ECNL G2011/12",3,39,6,9]]}
 ,{"b":[2012],"best":0,"c":84,"e":[[5,10,0,"Round of 16"]],"m":[1593],"s":[[4,68940,"FC Prime ECNL G12",4,37,9,16],[5,68940,"FC Prime ECNL G12",4,38,3,16]]}
 ,{"b":[2012],"c":61,"s":[[4,69068,"Tampa Bay United ECNL G12",4,37,15,16],[5,69068,"Tampa Bay United ECNL G12",4,38,16,16],[6,69068,"Tampa Bay United ECNL G2011/12",4,39,11,16]]}
-,{"b":[2012],"c":18,"s":[[4,69502,"FSA FC ECNL G12",3,37,8,9],[5,69502,"FSA FC ECNL G12",3,38,9,9],[6,69502,"FSA FC ECNL G2011/12",3,39,6,9]]}
+,{"b":[2012],"c":18,"s":[[4,69502,"FSA FC ECNL G12",3,37,8,9],[5,69502,"FSA FC ECNL G12",3,38,9,9],[6,69502,"FSA FC ECNL G2011/12",3,39,9,9]]}
 ,{"b":[2012],"c":74,"s":[[4,69761,"Pittsburgh Riverhounds ECNL G12",9,37,4,6],[5,69761,"Pittsburgh Riverhounds ECNL G12",9,38,8,12],[6,69761,"Pittsburgh Riverhounds ECNL G2011/12",9,39,2,6]]}
 ,{"b":[2012],"best":0,"c":4,"e":[[5,10,0,"Round of 32"]],"m":[1553,1571],"s":[[4,70655,"FC Stars Blue ECNL G12",3,37,5,9],[5,70655,"FC Stars Blue ECNL G12",3,38,2,9]]}
 ,{"b":[2012],"best":1,"c":51,"e":[[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"]],"s":[[4,71333,"Ohio Premier ECNL G12",9,37,1,6],[5,71333,"Ohio Premier ECNL G12",9,38,1,12],[6,71333,"Ohio Premier ECNL G2011/12",9,39,1,6]]}
 ,{"b":[2012],"c":24,"m":[1573,1583],"s":[[4,71431,"Albion Hurricanes FC ECNL G12",6,37,10,16],[5,71431,"Albion Hurricanes FC ECNL G12",6,38,12,16]]}
 ,{"b":[2009],"c":129,"e":[[4,8,7,"Round of 16"]],"m":[1922,1923],"s":[[4,71617,"Philadelphia Ukrainian Nationals ECNL G09",1,25,5,11],[5,71617,"Philadelphia Ukrainian Nationals ECNL G09",1,26,8,10]]}
-,{"b":[2012],"c":11,"e":[[5,12,11,""]],"s":[[4,71847,"Colorado Rapids ECNL G12",6,37,12,16],[5,71847,"Colorado Rapids ECNL G12",6,38,9,16],[6,71847,"Colorado Storm ECNL G2011/12",6,39,10,16]]}
+,{"b":[2012],"c":11,"e":[[5,12,11,""]],"s":[[4,71847,"Colorado Rapids ECNL G12",6,37,12,16],[5,71847,"Colorado Rapids ECNL G12",6,38,9,16],[6,71847,"Colorado Storm ECNL G2011/12",6,39,11,16]]}
 ,{"b":[2012],"c":106,"e":[[5,12,11,""]],"m":[1880,1881],"s":[[4,71856,"Minnesota Thunder ECNL G12",8,37,8,16],[5,71856,"Minnesota Thunder ECNL G12",8,38,6,16]]}
 ,{"b":[2008],"c":129,"s":[[4,72153,"Philadelphia Ukrainian Nationals ECNL G08",1,16,11,11],[5,72153,"Philadelphia Ukrainian Nationals ECNL G08/07",1,21,9,10]]}
 ,{"b":[2012],"c":23,"m":[1667,1668],"s":[[4,74902,"PDA White ECNL G12",1,37,9,11],[5,74902,"PDA White ECNL G12",1,38,8,10]]}
@@ -1352,17 +1352,17 @@
 ,{"b":[2012],"c":36,"e":[[5,12,11,""]],"s":[[4,79684,"FC Wisconsin ECNL G12",8,37,15,16],[5,79684,"FC Wisconsin ECNL G12",8,38,14,16],[6,79684,"FC Wisconsin ECNL G2011/12",8,39,16,16]]}
 ,{"b":[2012],"c":39,"e":[[5,12,11,""]],"m":[1850,1852],"s":[[4,79690,"Michigan Hawks Magic ECNL G12",8,37,13,16],[5,79690,"Michigan Hawks Magic ECNL G12",8,38,15,16]]}
 ,{"b":[2012],"c":10,"s":[[4,79871,"Atlanta Fire United ECNL G12",4,37,8,16],[5,79871,"Atlanta Fire United ECNL G12",4,38,12,16],[6,79871,"Atlanta Fire United ECNL G2011/12",4,39,13,16]]}
-,{"b":[2012],"c":68,"e":[[5,11,13,""],[5,12,11,""]],"s":[[4,80480,"Eastside FC ECNL G12",5,37,4,10],[5,80480,"Eastside FC ECNL G12",5,38,3,10],[6,80480,"Eastside FC ECNL G2011/12",5,39,3,10]]}
-,{"b":[2012],"best":0,"c":114,"e":[[4,8,0,"Group 4/4"],[5,12,11,""]],"s":[[4,81105,"DKSC ECNL G12",6,37,2,16],[5,81105,"DKSC ECNL G12",6,38,5,16],[6,81105,"DKSC ECNL G2011/12",6,39,8,16]]}
+,{"b":[2012],"c":68,"e":[[5,11,13,""],[5,12,11,""]],"s":[[4,80480,"Eastside FC ECNL G12",5,37,4,10],[5,80480,"Eastside FC ECNL G12",5,38,3,10],[6,80480,"Eastside FC ECNL G2011/12",5,39,5,10]]}
+,{"b":[2012],"best":0,"c":114,"e":[[4,8,0,"Group 4/4"],[5,12,11,""]],"s":[[4,81105,"DKSC ECNL G12",6,37,2,16],[5,81105,"DKSC ECNL G12",6,38,5,16],[6,81105,"DKSC ECNL G2011/12",6,39,6,16]]}
 ,{"b":[2012],"best":0,"c":92,"e":[[5,10,0,"Round of 32"],[5,11,13,""],[5,12,11,""]],"s":[[4,81125,"Phoenix Rising ECNL G12",0,37,15,17],[5,81125,"Phoenix Rising ECNL G12",0,38,5,17],[6,81125,"Phoenix Rising FC ECNL G2011/12",0,39,8,17]]}
 ,{"b":[2012],"best":0,"c":62,"e":[[4,8,0,"Group 3/4"],[5,12,11,""]],"m":[1941,1942],"s":[[4,81252,"Penn Fusion SA ECNL G12",1,37,3,11],[5,81252,"Penn Fusion SA ECNL G12",1,38,4,10]]}
-,{"b":[2012],"c":17,"e":[[5,12,11,""]],"s":[[4,81552,"Scorpions SC ECNL G12",3,37,7,9],[5,81552,"Scorpions SC ECNL G12",3,38,6,9],[6,81552,"Scorpions SC ECNL G2011/12",3,39,9,9]]}
-,{"b":[2012],"c":54,"e":[[5,12,11,""]],"s":[[4,81565,"Utah Avalanche ECNL G12",5,37,5,10],[5,81565,"Utah Avalanche ECNL G12",5,38,5,10],[6,81565,"Avalanche ECNL G2011/12",5,39,1,10]]}
+,{"b":[2012],"c":17,"e":[[5,12,11,""]],"s":[[4,81552,"Scorpions SC ECNL G12",3,37,7,9],[5,81552,"Scorpions SC ECNL G12",3,38,6,9],[6,81552,"Scorpions SC ECNL G2011/12",3,39,4,9]]}
+,{"b":[2012],"c":54,"e":[[5,12,11,""]],"s":[[4,81565,"Utah Avalanche ECNL G12",5,37,5,10],[5,81565,"Utah Avalanche ECNL G12",5,38,5,10],[6,81565,"Avalanche ECNL G2011/12",5,39,10,10]]}
 ,{"b":[2012],"c":98,"s":[[4,81903,"United Futbol Academy ECNL G12",4,37,12,16],[5,81903,"United Futbol Academy ECNL G12",4,38,13,16],[6,81903,"United Futbol Academy ECNL G2011/12",4,39,14,16]]}
 ,{"b":[2012],"c":4,"m":[1552,1582],"s":[[4,81913,"FC Stars White ECNL G12",3,37,6,9],[5,81913,"FC Stars White ECNL G12",3,38,4,9]]}
 ,{"b":[2012],"c":2,"m":[1929,1933],"s":[[4,82193,"Bethesda SC ECNL G12",1,37,6,11],[5,82193,"Bethesda SC ECNL G12",1,38,5,10]]}
-,{"b":[2012],"c":34,"e":[[5,12,11,""]],"s":[[4,82285,"Boise Thorns FC ECNL G12",5,37,10,10],[5,82285,"Boise Thorns FC ECNL G12",5,38,9,10],[6,82285,"Boise Thorns ECNL G2011/12",5,39,2,10]]}
-,{"b":[2012],"c":30,"e":[[5,12,11,""]],"s":[[4,82332,"Connecticut FC ECNL G12",3,37,9,9],[5,82332,"Connecticut FC United ECNL G12",3,38,8,9],[6,82332,"Connecticut FC United ECNL G2011/12",3,39,2,9]]}
+,{"b":[2012],"c":34,"e":[[5,12,11,""]],"s":[[4,82285,"Boise Thorns FC ECNL G12",5,37,10,10],[5,82285,"Boise Thorns FC ECNL G12",5,38,9,10],[6,82285,"Boise Thorns ECNL G2011/12",5,39,4,10]]}
+,{"b":[2012],"c":30,"e":[[5,12,11,""]],"s":[[4,82332,"Connecticut FC ECNL G12",3,37,9,9],[5,82332,"Connecticut FC United ECNL G12",3,38,8,9],[6,82332,"Connecticut FC United ECNL G2011/12",3,39,8,9]]}
 ,{"b":[2012],"c":47,"m":[1644],"s":[[4,82349,"Maryland United FC ECNL G12",1,37,7,11],[5,82349,"Maryland United FC ECNL G12",1,38,6,10]]}
 ,{"b":[2012],"best":1,"c":16,"e":[[4,8,0,"Group 1/4"],[4,9,0,"Quarterfinals"],[5,10,0,"Round of 32"],[5,11,13,""],[5,12,11,""]],"m":[1594,1891],"s":[[4,83471,"Washington Premier ECNL G12",5,37,2,10],[5,83471,"Washington Premier ECNL G12",5,38,2,10]]}
 ,{"b":[2012],"c":22,"e":[[5,12,11,""]],"s":[[4,84197,"LV Heat Surf ECNL G12",0,37,10,17],[5,84197,"LV Heat Surf ECNL G12",0,38,15,17],[6,84197,"LV Heat Surf ECNL G2011/12",0,39,13,17]]}
@@ -1386,7 +1386,7 @@
 ,{"b":[2012],"best":0,"c":63,"e":[[4,8,0,"Group 4/4"]],"s":[[4,89659,"Jacksonville FC ECNL G12",4,37,5,16],[5,89659,"Jacksonville FC ECNL G12",4,38,7,16],[6,89659,"Jacksonville FC ECNL G2011/12",4,39,9,16]]}
 ,{"b":[2012],"c":122,"s":[[4,89660,"Florida West FC ECNL G12",4,37,13,16],[5,89660,"Florida West FC ECNL G12",4,38,11,16]]}
 ,{"b":[2012],"best":0,"c":127,"e":[[4,8,0,"Group 4/4"]],"s":[[4,89665,"FL Premier FC ECNL G12",4,37,1,16],[5,89665,"FL Premier FC ECNL G12",4,38,8,16],[6,89665,"Florida Premier FC ECNL G2011/12",4,39,5,16]]}
-,{"b":[2012],"best":0,"c":12,"e":[[5,10,0,"Round of 16"]],"s":[[4,89720,"Concorde Fire Premier ECNL G12",4,37,6,16],[5,89720,"Concorde Fire Premier ECNL G12",4,38,2,16],[6,89720,"Concorde Fire Premier ECNL G2011/12",4,39,4,16]]}
+,{"b":[2012],"best":0,"c":12,"e":[[5,10,0,"Round of 16"]],"s":[[4,89720,"Concorde Fire Premier ECNL G12",4,37,6,16],[5,89720,"Concorde Fire Premier ECNL G12",4,38,2,16],[6,89720,"Concorde Fire Premier ECNL G2011/12",4,39,3,16]]}
 ,{"b":[2012],"best":0,"c":12,"e":[[4,8,0,"Group 4/4"]],"s":[[4,89731,"Concorde Fire Platinum ECNL G12",4,37,3,16],[5,89731,"Concorde Fire Platinum ECNL G12",4,38,6,16],[6,89731,"Concorde Fire Platinum ECNL G2011/12",4,39,2,16]]}
 ,{"b":[2012],"c":79,"m":[1893,1894],"s":[[4,89809,"FC Alliance ECNL G12",9,37,4,6],[5,89809,"FC Alliance ECNL G12",9,38,7,12]]}
 ,{"b":[2012],"c":67,"e":[[5,11,13,""],[5,12,11,""]],"m":[1741,1742],"s":[[4,90127,"Legends FC San Diego ECNL G12",0,37,8,17],[5,90127,"Legends FC San Diego ECNL G12",0,38,16,17]]}
@@ -1410,7 +1410,7 @@
 ,{"b":[2012],"c":64,"e":[[5,12,11,""]],"s":[[4,94418,"Classics Elite ECNL G12",6,37,11,16],[5,94418,"Classics Elite ECNL G12",6,38,16,16]]}
 ,{"b":[2012],"c":77,"m":[1747,1749],"s":[[4,94420,"Gretna Elite Academy ECNL G12",8,37,16,16],[5,94420,"Gretna Elite Academy ECNL G12",8,38,13,16]]}
 ,{"b":[2012],"best":0,"c":100,"e":[[4,8,0,"Group 4/4"],[5,11,13,""]],"m":[1843,1845],"s":[[4,94433,"La Roca FC ECNL G12",5,37,3,10],[5,94433,"La Roca FC ECNL G12",5,38,4,10]]}
-,{"b":[2012],"c":118,"e":[[5,12,11,""]],"s":[[4,94440,"OK Energy FC ECNL G12",6,37,8,16],[5,94440,"OK Energy FC ECNL G12",6,38,7,16],[6,94440,"OK Energy FC ECNL G2011/12",6,39,7,16]]}
+,{"b":[2012],"c":118,"e":[[5,12,11,""]],"s":[[4,94440,"OK Energy FC ECNL G12",6,37,8,16],[5,94440,"OK Energy FC ECNL G12",6,38,7,16],[6,94440,"OK Energy FC ECNL G2011/12",6,39,8,16]]}
 ,{"b":[2012],"c":116,"e":[[5,12,11,""]],"s":[[4,94483,"Liverpool FC IA Michigan ECNL G12",8,37,11,16],[5,94483,"Liverpool FC IA Michigan ECNL G12",8,38,5,16],[6,94483,"Liverpool FC MI ECNL G2011/12",8,39,14,16]]}
 ,{"b":[2012],"best":0,"c":131,"e":[[4,8,0,"Group 3/4"],[5,12,11,""]],"m":[1870,1871],"s":[[4,94581,"South Shore Select ECNL G12",3,37,3,9],[5,94581,"Select ECNL G12",3,38,5,9]]}
 ,{"b":[2012],"best":0,"c":90,"e":[[4,8,0,"Group 3/4"]],"s":[[4,94585,"NVA ECNL G12",2,37,4,12]]}
@@ -1421,13 +1421,13 @@
 ,{"b":[2012],"best":0,"c":107,"e":[[4,8,0,"Group 3/4"]],"s":[[4,94652,"FC Dallas ECNL G12",6,37,6,16],[5,94652,"FC Dallas ECNL G12",6,38,6,16],[6,94652,"FC Dallas Youth ECNL G2011/12",6,39,5,16]]}
 ,{"b":[2012],"best":1,"c":110,"e":[[4,8,0,"Group 2/4"],[4,9,0,"Semifinals"],[5,10,0,"Round of 32"],[5,11,13,""]],"m":[1756,1757],"s":[[4,94657,"Beach FC ECNL G12",0,37,5,17],[5,94657,"Beach FC (CA) ECNL G12",0,38,4,17]]}
 ,{"b":[2012],"best":1,"c":76,"e":[[4,8,0,"Group 2/4"],[5,10,0,"Round of 16"],[5,12,11,""]],"s":[[4,94677,"Sting Austin ECNL G12",6,37,4,16],[5,94677,"Sting Austin ECNL G12",6,38,3,16]]}
-,{"b":[2012],"c":31,"e":[[5,12,11,""]],"s":[[4,94686,"Sting Royal ECNL G12",6,37,7,16],[5,116000,"Sting Black ECNL G12",6,38,10,16],[6,116000,"Sting Black ECNL G2011/12",6,39,12,16]]}
+,{"b":[2012],"c":31,"e":[[5,12,11,""]],"s":[[4,94686,"Sting Royal ECNL G12",6,37,7,16],[5,116000,"Sting Black ECNL G12",6,38,10,16],[6,116000,"Sting Black ECNL G2011/12",6,39,10,16]]}
 ,{"b":[2012],"c":111,"e":[[5,12,11,""]],"m":[1729,1730],"s":[[4,94797,"Sporting Blue Valley ECNL G12",8,37,9,16],[5,94797,"Sporting Blue Valley ECNL G12",8,38,10,16]]}
 ,{"b":[2012],"c":13,"e":[[5,11,13,""]],"m":[1888,1889],"s":[[4,94836,"Dallas Texans ECNL G12",6,37,14,16],[5,94836,"Dallas Texans ECNL G12",6,38,13,16]]}
 ,{"b":[2012],"c":81,"s":[[4,94863,"VDA ECNL G12",2,37,7,12],[5,94863,"VDA ECNL G12",2,38,6,10],[6,94863,"VDA ECNL G2011/12",2,39,1,11]]}
 ,{"b":[2012],"c":70,"s":[[4,94899,"Charlotte Independence ECNL G12",2,37,11,12]]}
 ,{"b":[2012],"c":0,"m":[1947,1948],"s":[[4,94924,"Beach FC (VA) ECNL G12",2,37,10,12],[5,94924,"Beach FC (VA) ECNL G12",2,38,9,10]]}
-,{"b":[2012],"best":1,"c":58,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[4,94927,"XF Academy ECNL G12",5,37,1,10],[5,94927,"XF Academy ECNL G12",5,38,1,10],[6,94927,"XF ECNL G2011/12",5,39,10,10]]}
+,{"b":[2012],"best":1,"c":58,"e":[[4,8,0,"Group 1/4"],[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[4,94927,"XF Academy ECNL G12",5,37,1,10],[5,94927,"XF Academy ECNL G12",5,38,1,10],[6,94927,"XF ECNL G2011/12",5,39,7,10]]}
 ,{"b":[2012],"c":9,"e":[[5,11,13,""]],"s":[[4,94955,"Rebels SC ECNL G12",0,37,7,17],[5,94955,"Rebels SC ECNL G12",0,38,8,17],[6,94955,"Rebels SC ECNL G2011/12",0,39,9,17]]}
 ,{"b":[2006,2007],"c":132,"s":[[4,94978,"Colorado Rush ECNL G07/06",6,4,4,16]]}
 ,{"b":[2008],"best":0,"c":132,"e":[[4,8,0,"Group 3/4"]],"s":[[4,94980,"Colorado Rush ECNL G08",6,16,6,16],[5,94980,"Colorado Rush Academy Blue ECNL G08/07",6,21,5,16]]}
@@ -1495,11 +1495,11 @@
 ,{"b":[2013],"best":0,"c":56,"e":[[5,10,0,"Round of 16"],[5,11,13,""],[5,12,11,""]],"s":[[5,84876,"MVLA ECNL G13",7,40,2,11],[6,84876,"MVLA ECNL G2012/13",7,41,4,12]]}
 ,{"b":[2013],"c":106,"e":[[5,12,11,""]],"m":[1879,1880],"s":[[5,87978,"Minnesota Thunder ECNL G13",8,40,11,16]]}
 ,{"b":[2011],"c":133,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,88375,"COSC ECNL G11",7,35,11,11],[6,88375,"COSC ECNL G2010/11",7,36,12,12]]}
-,{"b":[2013],"c":115,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,90258,"Utah Royals FC-AZ ECNL G13",0,40,9,17],[6,90258,"Utah Royals FC-AZ ECNL G2012/13",0,41,12,17]]}
+,{"b":[2013],"c":115,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,90258,"Utah Royals FC-AZ ECNL G13",0,40,9,17],[6,90258,"Utah Royals FC-AZ ECNL G2012/13",0,41,11,17]]}
 ,{"b":[2013],"c":9,"e":[[5,11,13,""]],"s":[[5,90410,"Rebels SC ECNL G13",0,40,11,17],[6,90410,"Rebels SC ECNL G2012/13",0,41,13,17]]}
 ,{"b":[2013],"c":132,"e":[[5,11,13,""]],"s":[[5,90652,"Colorado Rush Academy Blue ECNL G13",6,40,10,16],[6,90652,"Colorado Rush ECNL G2012/13",6,41,10,16]]}
 ,{"b":[2013],"best":0,"c":6,"e":[[5,10,0,"Round of 32"]],"m":[1660,1661],"s":[[5,90682,"PDA Blue ECNL G13",1,40,1,10]]}
-,{"b":[2013],"c":68,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,90882,"Eastside FC ECNL G13",5,40,3,10],[6,90882,"Eastside FC ECNL G2012/13",5,41,3,10]]}
+,{"b":[2013],"c":68,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,90882,"Eastside FC ECNL G13",5,40,3,10],[6,90882,"Eastside FC ECNL G2012/13",5,41,1,10]]}
 ,{"b":[2013],"c":53,"e":[[5,12,11,""]],"m":[1602,1695],"s":[[5,90916,"Oregon Surf ECNL G13",5,40,6,10]]}
 ,{"b":[2013],"c":33,"m":[1734,1735],"s":[[5,92364,"HEX FC Bucks ECNL G13",1,40,9,10]]}
 ,{"b":[2013],"c":19,"s":[[5,94408,"FC DELCO ECNL G13",1,40,3,10],[6,94408,"FC DELCO ECNL G2012/13",1,41,1,10]]}
@@ -1534,9 +1534,9 @@
 ,{"b":[2013],"c":126,"e":[[5,12,11,""]],"m":[1648,1650],"s":[[5,103095,"Pateadores ECNL G13",0,40,10,17]]}
 ,{"b":[2013],"c":69,"e":[[5,12,11,""]],"m":[1598,1615],"s":[[5,103559,"Seattle United ECNL G13",5,40,7,10]]}
 ,{"b":[2013],"best":0,"c":42,"e":[[5,10,0,"Quarterfinals"],[5,12,11,""]],"s":[[5,103791,"San Juan SC ECNL G13",7,40,1,11],[6,103791,"San Juan SC ECNL G2012/13",7,41,1,12]]}
-,{"b":[2013],"c":54,"e":[[5,12,11,""]],"s":[[5,103936,"Utah Avalanche ECNL G13",5,40,4,10],[6,103936,"Avalanche ECNL G2012/13",5,41,1,10]]}
-,{"b":[2013],"best":0,"c":58,"e":[[5,10,0,"Round of 16"],[5,12,11,""]],"s":[[5,104549,"XF Academy ECNL G13",5,40,2,10],[6,104549,"XF ECNL G2012/13",5,41,9,10]]}
-,{"b":[2013],"c":86,"e":[[5,12,11,""]],"s":[[5,104642,"PacNW SC ECNL G13",5,40,10,10],[6,104642,"PacNW SC ECNL G2012/13",5,41,6,10]]}
+,{"b":[2013],"c":54,"e":[[5,12,11,""]],"s":[[5,103936,"Utah Avalanche ECNL G13",5,40,4,10],[6,103936,"Avalanche ECNL G2012/13",5,41,3,10]]}
+,{"b":[2013],"best":0,"c":58,"e":[[5,10,0,"Round of 16"],[5,12,11,""]],"s":[[5,104549,"XF Academy ECNL G13",5,40,2,10],[6,104549,"XF ECNL G2012/13",5,41,7,10]]}
+,{"b":[2013],"c":86,"e":[[5,12,11,""]],"s":[[5,104642,"PacNW SC ECNL G13",5,40,10,10],[6,104642,"PacNW SC ECNL G2012/13",5,41,10,10]]}
 ,{"b":[2013],"c":111,"e":[[5,12,11,""]],"m":[1728,1729],"s":[[5,104648,"Sporting Blue Valley ECNL G13",8,40,10,16]]}
 ,{"b":[2013],"c":116,"e":[[5,12,11,""]],"s":[[5,104671,"Liverpool FC IA Michigan ECNL G13",8,40,14,16],[6,104671,"Liverpool FC MI ECNL G2012/13",8,41,6,8]]}
 ,{"b":[2013],"c":20,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,104961,"Mustang SC ECNL G13",7,40,5,11],[6,104961,"Mustang SC ECNL G2012/13",7,41,2,12]]}
@@ -1582,13 +1582,13 @@
 ,{"b":[2012],"c":133,"s":[[5,113580,"COSC ECNL G12",7,38,6,11],[6,113580,"COSC ECNL G2011/12",7,39,4,12]]}
 ,{"b":[2013],"c":72,"m":[1603,1636],"s":[[5,113642,"Sporting Jax ECNL G13",4,40,5,16]]}
 ,{"b":[2013],"best":0,"c":127,"e":[[5,10,0,"Round of 16"]],"s":[[5,113726,"Florida Premier FC ECNL G13",4,40,3,16],[6,113726,"Florida Premier FC ECNL G2012/13",4,41,2,16]]}
-,{"b":[2013],"c":114,"e":[[5,12,11,""]],"s":[[5,114045,"DKSC ECNL G13",6,40,7,16],[6,114045,"DKSC ECNL G2012/13",6,41,5,16]]}
+,{"b":[2013],"c":114,"e":[[5,12,11,""]],"s":[[5,114045,"DKSC ECNL G13",6,40,7,16],[6,114045,"DKSC ECNL G2012/13",6,41,7,16]]}
 ,{"b":[2013],"c":30,"s":[[5,114091,"Connecticut FC United ECNL G13",3,40,9,9],[6,114091,"Connecticut FC United ECNL G2012/13",3,41,6,9]]}
 ,{"b":[2007,2008],"c":136,"s":[[5,114376,"Missouri Rush ECNL G08/07",8,21,15,16]]}
 ,{"b":[2009],"c":136,"e":[[5,10,3,"Group 5/14"]],"s":[[5,114377,"Missouri Rush ECNL G09",8,26,11,16],[6,114377,"Missouri Rush ECNL G2008/09",8,27,10,16]]}
 ,{"b":[2010],"c":136,"s":[[5,114378,"Missouri Rush ECNL G10",8,31,9,16],[6,114378,"Missouri Rush ECNL G2009/10",8,32,13,16]]}
 ,{"b":[2011],"c":136,"s":[[5,114379,"Missouri Rush ECNL G11",8,35,15,16],[6,114379,"Missouri Rush ECNL G2010/11",8,36,9,16]]}
-,{"b":[2012],"c":136,"s":[[5,114380,"Missouri Rush ECNL G12",8,38,12,16],[6,114380,"Missouri Rush ECNL G2011/12",8,39,8,16]]}
+,{"b":[2012],"c":136,"s":[[5,114380,"Missouri Rush ECNL G12",8,38,12,16],[6,114380,"Missouri Rush ECNL G2011/12",8,39,9,16]]}
 ,{"b":[2013],"c":136,"s":[[5,114381,"Missouri Rush ECNL G13",8,40,12,16],[6,114381,"Missouri Rush ECNL G2012/13",8,41,5,8]]}
 ,{"b":[2013],"c":13,"e":[[5,11,13,""]],"m":[1889,1890],"s":[[5,114455,"Dallas Texans ECNL G13",6,40,11,16]]}
 ,{"b":[2013],"c":133,"s":[[5,114556,"COSC ECNL G13",7,40,8,11],[6,114556,"COSC ECNL G2012/13",7,41,9,12]]}
@@ -1596,7 +1596,7 @@
 ,{"b":[2013],"best":0,"c":130,"e":[[5,10,0,"Round of 32"]],"s":[[5,115103,"Nationals Soccer Club ECNL G13",8,40,4,16],[6,115103,"Nationals SC ECNL G2012/13",8,41,3,8]]}
 ,{"b":[2013],"c":123,"e":[[5,11,13,""],[5,12,11,""]],"s":[[5,115151,"Bay Area Surf ECNL G13",7,40,4,11],[6,115151,"Bay Area Surf - ECNL G2012/13",7,41,3,12]]}
 ,{"b":[2013],"best":0,"c":120,"e":[[5,10,0,"Round of 32"]],"m":[1859,1860],"s":[[5,115423,"Arlington Soccer ECNL G13",2,40,3,10]]}
-,{"b":[2013],"c":34,"e":[[5,12,11,""]],"s":[[5,115480,"Boise Thorns FC ECNL G13",5,40,8,10],[6,115480,"Boise Thorns ECNL G2012/13",5,41,2,10]]}
+,{"b":[2013],"c":34,"e":[[5,12,11,""]],"s":[[5,115480,"Boise Thorns FC ECNL G13",5,40,8,10],[6,115480,"Boise Thorns ECNL G2012/13",5,41,4,10]]}
 ,{"b":[2013],"best":0,"c":107,"e":[[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[5,115991,"FC Dallas ECNL G13",6,40,4,16],[6,115991,"FC Dallas Youth ECNL G2012/13",6,41,2,16]]}
 ,{"b":[2013],"c":85,"e":[[5,12,11,""]],"s":[[5,116235,"Kansas City Athletics ECNL G13",8,40,7,16],[6,116235,"Kansas City Athletics ECNL G2012/13",8,41,3,8]]}
 ,{"b":[2013],"c":48,"e":[[5,12,11,""]],"m":[1910,1911,1912,1913],"s":[[5,117330,"SLSG Green ECNL G13",8,40,6,16]]}
@@ -1611,10 +1611,10 @@
 ,{"b":[2011,2012],"c":21,"mp":[1084,1235],"s":[[6,25917,"Eagles SC ECNL G2011/12",0,39,11,17]]}
 ,{"b":[2008,2009],"c":45,"mp":[783],"s":[[6,27972,"CESA Liberty ECNL G2008/09",4,27,5,16]]}
 ,{"b":[2013,2014],"c":73,"s":[[6,34961,"Florida Kraze Krush ECNL G2013/14",4,42,6,16]]}
-,{"b":[2008,2009],"c":4,"mp":[748],"s":[[6,35278,"FC Stars Blue ECNL G2008/09",3,27,4,9]]}
+,{"b":[2008,2009],"c":4,"mp":[748],"s":[[6,35278,"FC Stars Blue ECNL G2008/09",3,27,1,9]]}
 ,{"b":[2008,2009],"c":61,"mp":[815],"s":[[6,36328,"Tampa Bay United ECNL G2008/09",4,27,16,16]]}
-,{"b":[2009,2010],"c":4,"mp":[747,937],"s":[[6,36635,"FC Stars White ECNL G2009/10",3,32,5,9]]}
-,{"b":[2009,2010],"c":4,"mp":[748,938],"s":[[6,36636,"FC Stars Blue ECNL G2009/10",3,32,4,9]]}
+,{"b":[2009,2010],"c":4,"mp":[747,937],"s":[[6,36635,"FC Stars White ECNL G2009/10",3,32,8,9]]}
+,{"b":[2009,2010],"c":4,"mp":[748,938],"s":[[6,36636,"FC Stars Blue ECNL G2009/10",3,32,2,9]]}
 ,{"b":[2008,2009],"c":84,"mp":[934],"s":[[6,38492,"Athletic Club Florida ECNL G2008/09",4,27,3,16]]}
 ,{"b":[2008,2009],"c":69,"mp":[840],"s":[[6,39162,"Seattle United ECNL G2008/09",5,27,8,10]]}
 ,{"b":[2008,2009],"c":24,"mp":[861],"s":[[6,39582,"Albion Hurricanes FC ECNL G2008/09",6,27,12,16]]}
@@ -1623,41 +1623,41 @@
 ,{"b":[2008,2009],"c":97,"mp":[790],"s":[[6,45827,"Pipeline SC ECNL G2008/09",1,27,10,10]]}
 ,{"b":[2008,2009],"c":98,"mp":[960],"s":[[6,45834,"United Futbol Academy ECNL G2008/09",4,27,9,16]]}
 ,{"b":[2008,2009],"c":99,"mp":[904],"s":[[6,45841,"Force (CA) ECNL G2008/09",7,27,4,12]]}
-,{"b":[2010,2011],"c":84,"mp":[933,1213],"s":[[6,46727,"Athletic Club Florida ECNL G2010/11",4,36,9,16]]}
+,{"b":[2010,2011],"c":84,"mp":[933,1213],"s":[[6,46727,"Athletic Club Florida ECNL G2010/11",4,36,8,16]]}
 ,{"b":[2009,2010],"c":84,"mp":[933,934],"s":[[6,46728,"Athletic Club Florida ECNL G2009/10",4,32,5,16]]}
-,{"b":[2008,2009],"c":77,"mp":[830],"s":[[6,46765,"Gretna Elite Academy ECNL G2008/09",8,27,8,16]]}
+,{"b":[2008,2009],"c":77,"mp":[830],"s":[[6,46765,"Gretna Elite Academy ECNL G2008/09",8,27,9,16]]}
 ,{"b":[2009,2010],"c":45,"mp":[783,998],"s":[[6,46817,"CESA Liberty ECNL G2009/10",4,32,9,16]]}
 ,{"b":[2008,2009],"c":72,"mp":[754],"s":[[6,46901,"Sporting SA JAX ECNL G2008/09",4,27,14,16]]}
 ,{"b":[2009,2010],"c":97,"mp":[790,951],"s":[[6,46948,"Pipeline SC ECNL G2009/10",1,32,10,10]]}
-,{"b":[2010,2011],"c":4,"mp":[937,1112],"s":[[6,46951,"FC Stars White ECNL G2010/11",3,36,5,9]]}
-,{"b":[2010,2011],"c":4,"mp":[938,1114],"s":[[6,46955,"FC Stars Blue ECNL G2010/11",3,36,4,9]]}
+,{"b":[2010,2011],"c":4,"mp":[937,1112],"s":[[6,46951,"FC Stars White ECNL G2010/11",3,36,8,9]]}
+,{"b":[2010,2011],"c":4,"mp":[938,1114],"s":[[6,46955,"FC Stars Blue ECNL G2010/11",3,36,1,9]]}
 ,{"b":[2009,2010],"c":40,"mp":[817,1053],"s":[[6,50566,"NC Fusion ECNL G2009/10",2,32,9,11]]}
 ,{"b":[2010,2011],"c":97,"mp":[951,1102],"s":[[6,53320,"Pipeline SC ECNL G2010/11",1,36,10,10]]}
 ,{"b":[2013,2014],"c":37,"s":[[6,55311,"Pleasanton RAGE ECNL G2013/14",7,42,9,12]]}
 ,{"b":[2011,2012],"c":97,"mp":[1102,1258],"s":[[6,55341,"Pipeline SC ECNL G2011/12",1,39,10,10]]}
-,{"b":[2009,2010],"c":69,"mp":[840,982],"s":[[6,56728,"Seattle United ECNL G2009/10",5,32,8,10]]}
+,{"b":[2009,2010],"c":69,"mp":[840,982],"s":[[6,56728,"Seattle United ECNL G2009/10",5,32,7,10]]}
 ,{"b":[2009,2010],"c":24,"mp":[861,926],"s":[[6,59340,"AHFC ECNL G2009/10",6,32,7,16]]}
 ,{"b":[2009,2010],"c":98,"mp":[960,1000],"s":[[6,59536,"United Futbol Academy ECNL G2009/10",4,32,7,16]]}
 ,{"b":[2009,2010],"c":119,"mp":[878,1071],"s":[[6,59750,"Sporting Iowa ECNL G2009/10",8,32,9,16]]}
 ,{"b":[2008,2009],"c":119,"mp":[878],"s":[[6,59751,"Sporting Iowa ECNL G2008/09",8,27,13,16]]}
 ,{"b":[2009,2010],"c":99,"mp":[904,983],"s":[[6,60044,"Force (CA) ECNL G2009/10",7,32,2,12]]}
-,{"b":[2011,2012],"c":4,"mp":[1112,1270],"s":[[6,61270,"FC Stars White ECNL G2011/12",3,39,5,9]]}
-,{"b":[2011,2012],"c":4,"mp":[1114,1248],"s":[[6,61500,"FC Stars Blue ECNL G2011/12",3,39,4,9]]}
+,{"b":[2011,2012],"c":4,"mp":[1112,1270],"s":[[6,61270,"FC Stars White ECNL G2011/12",3,39,7,9]]}
+,{"b":[2011,2012],"c":4,"mp":[1114,1248],"s":[[6,61500,"FC Stars Blue ECNL G2011/12",3,39,1,9]]}
 ,{"b":[2010,2011],"c":21,"mp":[978,1084],"s":[[6,62045,"Eagles SC ECNL G2010/11",0,36,9,17]]}
-,{"b":[2010,2011],"c":69,"mp":[982,1150],"s":[[6,62229,"Seattle United ECNL G2010/11",5,36,8,10]]}
+,{"b":[2010,2011],"c":69,"mp":[982,1150],"s":[[6,62229,"Seattle United ECNL G2010/11",5,36,4,10]]}
 ,{"b":[2010,2011],"c":99,"mp":[983,1127],"s":[[6,62271,"Force (CA) ECNL G2010/11",7,36,5,12]]}
 ,{"b":[2008,2009],"c":137,"s":[[6,62306,"Stanislaus Surf - ECNL G2008/09",7,27,8,12]]}
 ,{"b":[2013,2014],"c":21,"mp":[1373],"s":[[6,63947,"Eagles SC ECNL G2013/14",0,42,11,17]]}
 ,{"b":[2012,2013],"c":21,"mp":[1235,1373],"s":[[6,64010,"Eagles SC ECNL G2012/13",0,41,7,17]]}
 ,{"b":[2013,2014],"c":44,"s":[[6,64208,"World Class FC ECNL G2013/14",3,42,2,9]]}
 ,{"b":[2010,2011],"c":45,"mp":[998,1158],"s":[[6,65585,"CESA Liberty ECNL G2010/11",4,36,11,16]]}
-,{"b":[2010,2011],"c":72,"mp":[999,1130],"s":[[6,65960,"Sporting SA JAX ECNL G2010/11",4,36,8,16]]}
+,{"b":[2010,2011],"c":72,"mp":[999,1130],"s":[[6,65960,"Sporting SA JAX ECNL G2010/11",4,36,7,16]]}
 ,{"b":[2009,2010],"c":137,"s":[[6,68540,"Stanislaus Surf - ECNL G2009/10",7,32,11,12]]}
 ,{"b":[2011,2012],"c":99,"mp":[1127,1327],"s":[[6,69022,"Force (CA) ECNL G2011/12",7,39,8,12]]}
 ,{"b":[2010,2011],"c":40,"mp":[1053,1203],"s":[[6,69224,"NC Fusion ECNL G2010/11",2,36,6,11]]}
 ,{"b":[2011,2012],"c":72,"mp":[1130,1317],"s":[[6,69334,"Sporting SA JAX ECNL G2011/12",4,39,16,16]]}
-,{"b":[2010,2011],"c":119,"mp":[1071,1173],"s":[[6,69510,"Sporting Iowa ECNL G2010/11",8,36,11,16]]}
-,{"b":[2013,2014],"c":24,"mp":[1386],"s":[[6,69768,"Albion Hurricanes FC ECNL G2013/14",6,42,9,16]]}
+,{"b":[2010,2011],"c":119,"mp":[1071,1173],"s":[[6,69510,"Sporting Iowa ECNL G2010/11",8,36,13,16]]}
+,{"b":[2013,2014],"c":24,"mp":[1386],"s":[[6,69768,"Albion Hurricanes FC ECNL G2013/14",6,42,10,16]]}
 ,{"b":[2013,2014],"c":41,"s":[[6,69943,"Ohio Elite SA ECNL G2013/14",9,42,10,12]]}
 ,{"b":[2013,2014],"c":15,"s":[[6,69973,"SOLAR SC ECNL G2013/14",6,42,4,16]]}
 ,{"b":[2012,2013],"c":4,"mp":[1248,1414],"s":[[6,70655,"FC Stars Blue ECNL G2012/13",3,41,3,9]]}
@@ -1672,7 +1672,7 @@
 ,{"b":[2013,2014],"c":51,"s":[[6,81322,"Ohio Premier ECNL G2013/14",9,42,1,12]]}
 ,{"b":[2013,2014],"c":112,"s":[[6,81549,"Cleveland Force SC ECNL G2013/14",9,42,7,12]]}
 ,{"b":[2012,2013],"c":4,"mp":[1270,1400],"s":[[6,81913,"FC Stars White ECNL G2012/13",3,41,9,9]]}
-,{"b":[2011,2012],"c":24,"mp":[1200,1250],"s":[[6,81918,"Albion Hurricanes FC ECNL G2011/12",6,39,11,16]]}
+,{"b":[2011,2012],"c":24,"mp":[1200,1250],"s":[[6,81918,"Albion Hurricanes FC ECNL G2011/12",6,39,12,16]]}
 ,{"b":[2011,2012],"c":40,"mp":[1203,1351],"s":[[6,82112,"NC Fusion ECNL G2011/12",2,39,8,11]]}
 ,{"b":[2013,2014],"c":4,"mp":[1400],"s":[[6,82242,"FC Stars White ECNL G2013/14",3,42,6,9]]}
 ,{"b":[2013,2014],"c":50,"s":[[6,82333,"Indy Eleven ECNL G2013/14",9,42,11,12]]}
@@ -1683,17 +1683,17 @@
 ,{"b":[2012,2013],"c":137,"s":[[6,82859,"Stanislaus Surf - ECNL G2012/13",7,41,8,12]]}
 ,{"b":[2013,2014],"c":137,"s":[[6,82861,"Stanislaus Surf - ECNL G2013/14",7,42,12,12]]}
 ,{"b":[2011,2012],"c":84,"mp":[1213,1244],"s":[[6,83371,"Athletic Club Florida ECNL G2011/12",4,39,6,16]]}
-,{"b":[2012,2013],"c":16,"mp":[1275,1434],"s":[[6,83471,"Washington Premier ECNL G2012/13",5,41,10,10]]}
+,{"b":[2012,2013],"c":16,"mp":[1275,1434],"s":[[6,83471,"Washington Premier ECNL G2012/13",5,41,8,10]]}
 ,{"b":[2009,2010],"c":20,"mp":[917],"s":[[6,83526,"Mustang SC ECNL G2009/10",7,32,4,12]]}
 ,{"b":[2013,2014],"c":36,"s":[[6,84109,"FC Wisconsin ECNL G2013/14",8,42,5,8]]}
 ,{"b":[2012,2013],"c":45,"mp":[1285,1458],"s":[[6,87758,"CESA Liberty ECNL G2012/13",4,41,5,16]]}
-,{"b":[2012,2013],"c":69,"mp":[1288,1443],"s":[[6,88412,"Seattle United ECNL G2012/13",5,41,8,10]]}
+,{"b":[2012,2013],"c":69,"mp":[1288,1443],"s":[[6,88412,"Seattle United ECNL G2012/13",5,41,6,10]]}
 ,{"b":[2013,2014],"c":9,"s":[[6,90147,"Rebels SC ECNL G2013/14",0,42,12,17]]}
-,{"b":[2013,2014],"c":115,"s":[[6,90259,"Utah Royals FC-AZ ECNL G2013/14",0,42,10,17]]}
-,{"b":[2013,2014],"c":68,"s":[[6,90863,"Eastside FC ECNL G2013/14",5,42,3,10]]}
-,{"b":[2013,2014],"c":53,"mp":[1411],"s":[[6,90917,"Oregon Surf ECNL G2013/14",5,42,5,10]]}
+,{"b":[2013,2014],"c":115,"s":[[6,90259,"Utah Royals FC-AZ ECNL G2013/14",0,42,9,17]]}
+,{"b":[2013,2014],"c":68,"s":[[6,90863,"Eastside FC ECNL G2013/14",5,42,2,10]]}
+,{"b":[2013,2014],"c":53,"mp":[1411],"s":[[6,90917,"Oregon Surf ECNL G2013/14",5,42,10,10]]}
 ,{"b":[2012,2013],"c":72,"mp":[1317,1491],"s":[[6,94389,"Sporting SA JAX ECNL G2012/13",4,41,7,16]]}
-,{"b":[2013,2014],"c":118,"s":[[6,94445,"OK Energy FC ECNL G2013/14",6,42,6,16]]}
+,{"b":[2013,2014],"c":118,"s":[[6,94445,"OK Energy FC ECNL G2013/14",6,42,7,16]]}
 ,{"b":[2013,2014],"c":4,"mp":[1414],"s":[[6,94540,"FC Stars Blue ECNL G2013/14",3,42,1,9]]}
 ,{"b":[2012,2013],"c":99,"mp":[1327,1484],"s":[[6,94620,"Force (CA) ECNL G2012/13",7,41,12,12]]}
 ,{"b":[2013,2014],"c":17,"s":[[6,94747,"Scorpions SC ECNL G2013/14",3,42,4,9]]}
@@ -1702,15 +1702,15 @@
 ,{"b":[2013,2014],"c":107,"s":[[6,96490,"FC Dallas Youth ECNL G2013/14",6,42,1,16]]}
 ,{"b":[2013,2014],"c":56,"s":[[6,97182,"MVLA ECNL G2013/14",7,42,3,12]]}
 ,{"b":[2013,2014],"c":119,"mp":[1426],"s":[[6,97576,"Sporting Iowa ECNL G2013/14",8,42,6,8]]}
-,{"b":[2013,2014],"c":16,"mp":[1434],"s":[[6,99088,"Washington Premier ECNL G2013/14",5,42,10,10]]}
-,{"b":[2013,2014],"c":58,"s":[[6,99660,"XF ECNL G2013/14",5,42,9,10]]}
-,{"b":[2013,2014],"c":69,"mp":[1443],"s":[[6,103559,"Seattle United ECNL G2013/14",5,42,8,10]]}
+,{"b":[2013,2014],"c":16,"mp":[1434],"s":[[6,99088,"Washington Premier ECNL G2013/14",5,42,7,10]]}
+,{"b":[2013,2014],"c":58,"s":[[6,99660,"XF ECNL G2013/14",5,42,6,10]]}
+,{"b":[2013,2014],"c":69,"mp":[1443],"s":[[6,103559,"Seattle United ECNL G2013/14",5,42,3,10]]}
 ,{"b":[2013,2014],"c":20,"s":[[6,103790,"Mustang SC ECNL G2013/14",7,42,1,12]]}
 ,{"b":[2013,2014],"c":82,"s":[[6,104044,"SUSA FC ECNL G2013/14",3,42,7,9]]}
 ,{"b":[2013,2014],"c":45,"mp":[1458],"s":[[6,106034,"CESA Liberty ECNL G2013/14",4,42,8,16]]}
 ,{"b":[2013,2014],"c":125,"s":[[6,106267,"Placer United ECNL G2013/14",7,42,6,12]]}
-,{"b":[2013,2014],"c":1,"s":[[6,107988,"SLAMMERS FC ECNL G2013/14",0,42,4,17]]}
-,{"b":[2008,2009],"c":135,"mp":[1462],"s":[[6,108207,"GTFC Impact ECNL G2008/09",9,27,11,12]]}
+,{"b":[2013,2014],"c":1,"s":[[6,107988,"SLAMMERS FC ECNL G2013/14",0,42,3,17]]}
+,{"b":[2008,2009],"c":135,"mp":[1462],"s":[[6,108207,"GTFC Impact ECNL G2008/09",9,27,5,12]]}
 ,{"b":[2009,2010],"c":135,"mp":[1462,1463],"s":[[6,108209,"GTFC Impact ECNL G2009/10",9,32,6,6]]}
 ,{"b":[2010,2011],"c":135,"mp":[1463,1464],"s":[[6,108210,"GTFC Impact ECNL G2010/11",9,36,6,6]]}
 ,{"b":[2011,2012],"c":135,"mp":[1464,1465],"s":[[6,108211,"GTFC Impact ECNL G2011/12",9,39,6,6]]}
@@ -1718,12 +1718,12 @@
 ,{"b":[2013,2014],"c":135,"mp":[1466],"s":[[6,108214,"GTFC Impact ECNL G2013/14",9,42,8,12]]}
 ,{"b":[2013,2014],"c":101,"s":[[6,108897,"Real Colorado National ECNL G2013/14",6,42,2,16]]}
 ,{"b":[2013,2014],"c":97,"mp":[1469],"s":[[6,110326,"Pipeline SC ECNL G2013/14",1,42,9,10]]}
-,{"b":[2013,2014],"c":31,"s":[[6,111690,"Sting Black ECNL G2013/14",6,42,10,16]]}
+,{"b":[2013,2014],"c":31,"s":[[6,111690,"Sting Black ECNL G2013/14",6,42,8,16]]}
 ,{"b":[2013,2014],"c":42,"s":[[6,111781,"San Juan SC ECNL G2013/14",7,42,2,12]]}
 ,{"b":[2013,2014],"c":60,"s":[[6,111880,"WNY Flash ECNL G2013/14",9,42,9,12]]}
 ,{"b":[2013,2014],"c":61,"s":[[6,112272,"Tampa Bay United ECNL G2013/14",4,42,15,16]]}
 ,{"b":[2013,2014],"c":99,"mp":[1484],"s":[[6,112400,"Force (CA) ECNL G2013/14",7,42,10,12]]}
-,{"b":[2013,2014],"c":1,"mp":[1377],"s":[[6,112900,"Slammers FC HB Koge ECNL G2013/14",0,42,5,17]]}
+,{"b":[2013,2014],"c":1,"mp":[1377],"s":[[6,112900,"Slammers FC HB Koge ECNL G2013/14",0,42,4,17]]}
 ,{"b":[2013,2014],"c":40,"mp":[1487],"s":[[6,112976,"NC Fusion ECNL G2013/14",2,42,11,11]]}
 ,{"b":[2013,2014],"c":72,"mp":[1491],"s":[[6,113642,"Sporting SA JAX ECNL G2013/14",4,42,13,16]]}
 ,{"b":[2013,2014],"c":127,"s":[[6,113740,"Florida Premier FC ECNL G2013/14",4,42,4,16]]}
@@ -1737,10 +1737,10 @@
 ,{"b":[2013,2014],"c":98,"s":[[6,120529,"United Futbol Academy ECNL G2013/14",4,42,1,16]]}
 ,{"b":[2013,2014],"c":92,"s":[[6,121185,"Phoenix Rising FC ECNL G2013/14",0,42,17,17]]}
 ,{"b":[2013,2014],"c":71,"s":[[6,126188,"Davis Legacy ECNL G2013/14",7,42,5,12]]}
-,{"b":[2013,2014],"c":126,"mp":[1442],"s":[[6,126631,"Pateadores ECNL G2013/14",0,42,9,17]]}
-,{"b":[2013,2014],"c":22,"s":[[6,126712,"LV Heat Surf ECNL G2013/14",0,42,3,17]]}
+,{"b":[2013,2014],"c":126,"mp":[1442],"s":[[6,126631,"Pateadores ECNL G2013/14",0,42,10,17]]}
+,{"b":[2013,2014],"c":22,"s":[[6,126712,"LV Heat Surf ECNL G2013/14",0,42,2,17]]}
 ,{"b":[2012,2013],"c":126,"mp":[1220,1442],"s":[[6,126748,"Pateadores ECNL G2012/13",0,41,10,17]]}
-,{"b":[2013,2014],"c":54,"s":[[6,127576,"Avalanche ECNL G2013/14",5,42,1,10]]}
+,{"b":[2013,2014],"c":54,"s":[[6,127576,"Avalanche ECNL G2013/14",5,42,4,10]]}
 ,{"b":[2013,2014],"c":101,"s":[[6,127617,"Real Colorado Athletico ECNL G2013/14",6,42,13,16]]}
 ,{"b":[2013,2014],"c":10,"s":[[6,127664,"Atlanta Fire United ECNL G2013/14",4,42,10,16]]}
 ,{"b":[2008,2009],"c":128,"mp":[1136],"s":[[6,127909,"Chicago Inter ECNL G2008/09",8,27,3,16]]}
@@ -1772,19 +1772,19 @@
 ,{"b":[2009,2010],"c":28,"mp":[832,1005],"s":[[6,129339,"Challenge SC ECNL G2009/10",6,32,9,16]]}
 ,{"b":[2010,2011],"c":28,"mp":[1005,1166],"s":[[6,129340,"Challenge SC ECNL G2010/11",6,36,10,16]]}
 ,{"b":[2011,2012],"c":28,"mp":[1166,1303],"s":[[6,129341,"Challenge SC ECNL G2011/12",6,39,9,16]]}
-,{"b":[2012,2013],"c":28,"mp":[1303,1467],"s":[[6,129342,"Challenge SC ECNL G2012/13",6,41,6,16]]}
-,{"b":[2013,2014],"c":28,"mp":[1467],"s":[[6,129343,"Challenge SC ECNL G2013/14",6,42,8,16]]}
-,{"b":[2012,2013],"c":102,"mp":[1257,1468],"s":[[6,129673,"Portland Thorns ECNL G2012/13",5,41,7,10]]}
-,{"b":[2013,2014],"c":102,"mp":[1468],"s":[[6,129674,"Portland Thorns ECNL G2013/14",5,42,7,10]]}
+,{"b":[2012,2013],"c":28,"mp":[1303,1467],"s":[[6,129342,"Challenge SC ECNL G2012/13",6,41,5,16]]}
+,{"b":[2013,2014],"c":28,"mp":[1467],"s":[[6,129343,"Challenge SC ECNL G2013/14",6,42,9,16]]}
+,{"b":[2012,2013],"c":102,"mp":[1257,1468],"s":[[6,129673,"Portland Thorns ECNL G2012/13",5,41,2,10]]}
+,{"b":[2013,2014],"c":102,"mp":[1468],"s":[[6,129674,"Portland Thorns ECNL G2013/14",5,42,1,10]]}
 ,{"b":[2010,2011],"c":102,"mp":[1076,1164],"s":[[6,129740,"Portland Thorns ECNL G2010/11",5,36,7,10]]}
-,{"b":[2011,2012],"c":102,"mp":[1164,1257],"s":[[6,129741,"Portland Thorns ECNL G2011/12",5,39,7,10]]}
+,{"b":[2011,2012],"c":102,"mp":[1164,1257],"s":[[6,129741,"Portland Thorns ECNL G2011/12",5,39,2,10]]}
 ,{"b":[2008,2009],"c":102,"mp":[876],"s":[[6,129742,"Portland Thorns ECNL G2008/09",5,27,7,10]]}
-,{"b":[2009,2010],"c":102,"mp":[876,1076],"s":[[6,129743,"Portland Thorns ECNL G2009/10",5,32,7,10]]}
+,{"b":[2009,2010],"c":102,"mp":[876,1076],"s":[[6,129743,"Portland Thorns ECNL G2009/10",5,32,6,10]]}
 ,{"b":[2008,2009],"c":53,"mp":[753],"s":[[6,130026,"Oregon Surf ECNL G2008/09",5,27,5,10]]}
 ,{"b":[2009,2010],"c":53,"mp":[753,1004],"s":[[6,130031,"Oregon Surf ECNL G2009/10",5,32,5,10]]}
-,{"b":[2010,2011],"c":53,"mp":[1004,1165],"s":[[6,130035,"Oregon Surf ECNL G2010/11",5,36,5,10]]}
-,{"b":[2011,2012],"c":53,"mp":[1165,1302],"s":[[6,130041,"Oregon Surf ECNL G2011/12",5,39,5,10]]}
-,{"b":[2012,2013],"c":53,"mp":[1302,1411],"s":[[6,130048,"Oregon Surf ECNL G2012/13",5,41,5,10]]}
+,{"b":[2010,2011],"c":53,"mp":[1004,1165],"s":[[6,130035,"Oregon Surf ECNL G2010/11",5,36,6,10]]}
+,{"b":[2011,2012],"c":53,"mp":[1165,1302],"s":[[6,130041,"Oregon Surf ECNL G2011/12",5,39,9,10]]}
+,{"b":[2012,2013],"c":53,"mp":[1302,1411],"s":[[6,130048,"Oregon Surf ECNL G2012/13",5,41,9,10]]}
 ,{"b":[2008,2009],"c":27,"s":[[6,130284,"NCFC Youth NC Courage ECNL G2008/09",2,27,2,11]]}
 ,{"b":[2009,2010],"c":27,"s":[[6,130285,"NCFC Youth NC Courage ECNL G2009/10",2,32,6,11]]}
 ,{"b":[2010,2011],"c":27,"s":[[6,130286,"NCFC Youth NC Courage ECNL G2010/11",2,36,3,11]]}
@@ -1794,14 +1794,14 @@
 ,{"b":[2011,2012],"c":126,"mp":[1147,1220],"s":[[6,130972,"Pateadores ECNL G2011/12",0,39,10,17]]}
 ,{"b":[2010,2011],"c":126,"mp":[1033,1147],"s":[[6,130974,"Pateadores ECNL G2010/11",0,36,12,17]]}
 ,{"b":[2009,2010],"c":126,"mp":[1033,1034],"s":[[6,130975,"Pateadores ECNL G2009/10",0,32,15,17]]}
-,{"b":[2013,2014],"c":31,"s":[[6,131001,"Sting Royal ECNL G2013/14",6,42,5,16]]}
+,{"b":[2013,2014],"c":31,"s":[[6,131001,"Sting Royal ECNL G2013/14",6,42,6,16]]}
 ,{"b":[2013,2014],"c":139,"s":[[6,131271,"FC Westlake ECNL G2013/14",6,42,3,16]]}
-,{"b":[2012,2013],"c":139,"s":[[6,131272,"FC Westlake ECNL G2012/13",6,41,7,16]]}
+,{"b":[2012,2013],"c":139,"s":[[6,131272,"FC Westlake ECNL G2012/13",6,41,6,16]]}
 ,{"b":[2011,2012],"c":139,"s":[[6,131273,"FC Westlake ECNL G2011/12",6,39,3,16]]}
 ,{"b":[2010,2011],"c":139,"s":[[6,131274,"FC Westlake ECNL G2010/11",6,36,2,16]]}
 ,{"b":[2009,2010],"c":139,"s":[[6,131276,"FC Westlake ECNL G2009/10",6,32,6,16]]}
 ,{"b":[2008,2009],"c":139,"s":[[6,131277,"FC Westlake ECNL G2008/09",6,27,4,16]]}
-,{"b":[2013,2014],"c":86,"s":[[6,131336,"PacNW SC ECNL G2013/14",5,42,6,10]]}
+,{"b":[2013,2014],"c":86,"s":[[6,131336,"PacNW SC ECNL G2013/14",5,42,9,10]]}
 ,{"b":[2013,2014],"c":85,"s":[[6,131343,"Kansas City Athletics ECNL G2013/14",8,42,3,8]]}
 ,{"b":[2013,2014],"c":116,"s":[[6,131346,"Liverpool FC MI ECNL G2013/14",8,42,7,8]]}
 ,{"b":[2013,2014],"c":26,"s":[[6,131379,"Alabama FC ECNL G2013/14",4,42,3,16]]}
@@ -1812,8 +1812,8 @@
 ,{"b":[2009,2010],"c":95,"mp":[890,986],"s":[[6,131441,"Charlotte SA ECNL G2009/10",2,32,1,11]]}
 ,{"b":[2008,2009],"c":95,"mp":[890],"s":[[6,131443,"Charlotte SA ECNL G2008/09",2,27,5,11]]}
 ,{"b":[2008,2009],"c":14,"mp":[854],"s":[[6,131496,"GSA ECNL G2008/09",4,27,8,16]]}
-,{"b":[2009,2010],"c":14,"mp":[854,1040],"s":[[6,131497,"GSA ECNL G2009/10",4,32,3,16]]}
-,{"b":[2010,2011],"c":14,"mp":[1040,1163],"s":[[6,131498,"GSA ECNL G2010/11",4,36,2,16]]}
+,{"b":[2009,2010],"c":14,"s":[[6,131497,"Gwinnett Soccer Academy GSA ECNL G2009/10",4,32,3,16]]}
+,{"b":[2010,2011],"c":14,"mp":[1040,1163],"s":[[6,131498,"GSA ECNL G2010/11",4,36,3,16]]}
 ,{"b":[2011,2012],"c":14,"mp":[1163,1291],"s":[[6,131499,"GSA ECNL G2011/12",4,39,10,16]]}
 ,{"b":[2012,2013],"c":14,"mp":[1291,1432],"s":[[6,131500,"GSA ECNL G2012/13",4,41,6,16]]}
 ,{"b":[2013,2014],"c":14,"mp":[1432],"s":[[6,131501,"GSA ECNL G2013/14",4,42,5,16]]}
@@ -1841,7 +1841,7 @@
 ,{"b":[2011,2012],"c":77,"mp":[1110,1319],"s":[[6,131831,"Gretna Elite Academy ECNL G2011/12",8,39,6,16]]}
 ,{"b":[2010,2011],"c":77,"mp":[973,1110],"s":[[6,131832,"Gretna Elite Academy ECNL G2010/11",8,36,8,16]]}
 ,{"b":[2009,2010],"c":77,"mp":[830,973],"s":[[6,131833,"Gretna Elite Academy ECNL G2009/10",8,32,4,16]]}
-,{"b":[2013,2014],"c":114,"s":[[6,131839,"DKSC ECNL G2013/14",6,42,7,16]]}
+,{"b":[2013,2014],"c":114,"s":[[6,131839,"DKSC ECNL G2013/14",6,42,5,16]]}
 ,{"b":[2008,2009],"c":110,"mp":[906],"s":[[6,131920,"Beach Futbol Club (CA) ECNL G2008/09",0,27,2,17]]}
 ,{"b":[2009,2010],"c":110,"mp":[906,916],"s":[[6,131921,"Beach Futbol Club (CA) ECNL G2009/10",0,32,1,17]]}
 ,{"b":[2010,2011],"c":110,"mp":[916,1155],"s":[[6,131922,"Beach Futbol Club (CA) ECNL G2010/11",0,36,6,17]]}
@@ -1852,7 +1852,7 @@
 ,{"b":[2008,2009],"c":140,"s":[[6,131994,"Team Boca ECNL G2008/09",4,27,7,16]]}
 ,{"b":[2009,2010],"c":140,"s":[[6,131996,"Team Boca ECNL G2009/10",4,32,13,16]]}
 ,{"b":[2010,2011],"c":140,"s":[[6,131997,"Team Boca ECNL G2010/11",4,36,4,16]]}
-,{"b":[2011,2012],"c":140,"s":[[6,131998,"Team Boca ECNL G2011/12",4,39,3,16]]}
+,{"b":[2011,2012],"c":140,"s":[[6,131998,"Team Boca ECNL G2011/12",4,39,4,16]]}
 ,{"b":[2012,2013],"c":140,"s":[[6,131999,"Team Boca ECNL G2012/13",4,41,15,16]]}
 ,{"b":[2013,2014],"c":140,"s":[[6,132000,"Team Boca ECNL G2013/14",4,42,14,16]]}
 ,{"b":[2013,2014],"c":27,"s":[[6,132023,"NCFC Youth ECNL G2013/14",2,42,6,11]]}
@@ -1872,11 +1872,11 @@
 ,{"b":[2011,2012],"c":103,"mp":[1152,1280],"s":[[6,132461,"San Diego Surf ECNL G2011/12",0,39,2,17]]}
 ,{"b":[2012,2013],"c":103,"mp":[1280,1451],"s":[[6,132462,"San Diego Surf ECNL G2012/13",0,41,2,17]]}
 ,{"b":[2013,2014],"c":103,"mp":[1451],"s":[[6,132463,"San Diego Surf ECNL G2013/14",0,42,1,17]]}
-,{"b":[2013,2014],"c":34,"s":[[6,132621,"Boise Thorns ECNL G2013/14",5,42,2,10]]}
+,{"b":[2013,2014],"c":34,"s":[[6,132621,"Boise Thorns ECNL G2013/14",5,42,5,10]]}
 ,{"b":[2008,2009],"c":141,"s":[[6,132696,"Lonestar ATX Red ECNL G2008/09",6,27,14,16]]}
 ,{"b":[2009,2010],"c":141,"s":[[6,132697,"Lonestar ATX Red ECNL G2009/10",6,32,10,16]]}
 ,{"b":[2010,2011],"c":141,"s":[[6,132699,"Lonestar ATX Red ECNL G2010/11",6,36,12,16]]}
-,{"b":[2011,2012],"c":141,"s":[[6,132702,"Lonestar ATX Red ECNL G2011/12",6,39,6,16]]}
+,{"b":[2011,2012],"c":141,"s":[[6,132702,"Lonestar ATX Red ECNL G2011/12",6,39,7,16]]}
 ,{"b":[2012,2013],"c":141,"s":[[6,132703,"Lonestar ATX Red ECNL G2012/13",6,41,15,16]]}
 ,{"b":[2013,2014],"c":141,"s":[[6,132704,"Lonestar ATX Red ECNL G2013/14",6,42,11,16]]}
 ,{"b":[2013,2014],"c":19,"s":[[6,132885,"FC DELCO ECNL G2013/14",1,42,3,10]]}
@@ -1891,14 +1891,14 @@
 ,{"b":[2009,2010],"c":108,"mp":[734,992],"s":[[6,133022,"Legends FC (CA) ECNL G2009/10",0,32,3,17]]}
 ,{"b":[2010,2011],"c":108,"mp":[992,1083],"s":[[6,133024,"Legends FC (CA) ECNL G2010/11",0,36,3,17]]}
 ,{"b":[2011,2012],"c":108,"mp":[1083,1287],"s":[[6,133027,"Legends FC (CA) ECNL G2011/12",0,39,6,17]]}
-,{"b":[2012,2013],"c":108,"mp":[1287,1480],"s":[[6,133029,"Legends FC (CA) ECNL G2012/13",0,41,5,17]]}
-,{"b":[2013,2014],"c":108,"mp":[1480],"s":[[6,133032,"Legends FC (CA) ECNL G2013/14",0,42,2,17]]}
+,{"b":[2012,2013],"c":108,"mp":[1287,1480],"s":[[6,133029,"Legends FC (CA) ECNL G2012/13",0,41,6,17]]}
+,{"b":[2013,2014],"c":108,"mp":[1480],"s":[[6,133032,"Legends FC (CA) ECNL G2013/14",0,42,5,17]]}
 ,{"b":[2013,2014],"c":81,"s":[[6,133050,"VDA ECNL G2013/14",2,42,2,11]]}
 ,{"b":[2013,2014],"c":12,"s":[[6,133392,"Concorde Fire Platinum ECNL G2013/14",4,42,2,16]]}
 ,{"b":[2013,2014],"c":12,"s":[[6,133400,"Concorde Fire Premier ECNL G2013/14",4,42,11,16]]}
 ,{"b":[2013,2014],"c":65,"mp":[1514],"s":[[6,133462,"Tennessee SC ECNL G2013/14",9,42,4,12]]}
 ,{"b":[2012,2013],"c":65,"mp":[1360,1514],"s":[[6,133463,"Tennessee SC ECNL G2012/13",9,41,11,12]]}
-,{"b":[2011,2012],"c":65,"mp":[1212,1360],"s":[[6,133464,"Tennessee SC ECNL G2011/12",9,39,3,6]]}
+,{"b":[2011,2012],"c":65,"mp":[1212,1360],"s":[[6,133464,"Tennessee SC ECNL G2011/12",9,39,1,6]]}
 ,{"b":[2010,2011],"c":65,"mp":[1075,1212],"s":[[6,133465,"Tennessee SC ECNL G2010/11",9,36,3,6]]}
 ,{"b":[2009,2010],"c":65,"mp":[812,1075],"s":[[6,133466,"Tennessee SC ECNL G2009/10",9,32,3,6]]}
 ,{"b":[2008,2009],"c":65,"mp":[812],"s":[[6,133467,"Tennessee SC ECNL G2008/09",9,27,1,12]]}
@@ -1911,7 +1911,7 @@
 ,{"b":[2009,2010],"c":104,"mp":[888,997],"s":[[6,133709,"LAFC So Cal ECNL G2009/10",0,32,10,17]]}
 ,{"b":[2010,2011],"c":104,"mp":[997,1206],"s":[[6,133711,"LAFC So Cal ECNL G2010/11",0,36,14,17]]}
 ,{"b":[2011,2012],"c":104,"mp":[1206,1325],"s":[[6,133713,"LAFC So Cal ECNL G2011/12",0,39,16,17]]}
-,{"b":[2012,2013],"c":104,"mp":[1325,1392],"s":[[6,133714,"LAFC So Cal ECNL G2012/13",0,41,6,17]]}
+,{"b":[2012,2013],"c":104,"mp":[1325,1392],"s":[[6,133714,"LAFC So Cal ECNL G2012/13",0,41,5,17]]}
 ,{"b":[2013,2014],"c":104,"mp":[1392],"s":[[6,133715,"LAFC So Cal ECNL G2013/14",0,42,6,17]]}
 ,{"b":[2008,2009],"c":46,"mp":[863],"s":[[6,133819,"Richmond United ECNL G2008/09",2,27,3,11]]}
 ,{"b":[2009,2010],"c":46,"mp":[863,981],"s":[[6,133820,"Richmond United ECNL G2009/10",2,32,4,11]]}
@@ -1930,13 +1930,13 @@
 ,{"b":[2008,2009],"c":100,"mp":[761],"s":[[6,134116,"La Roca FC ECNL G2008/09",5,27,4,10]]}
 ,{"b":[2008,2009],"c":39,"mp":[827],"s":[[6,134120,"Michigan Hawks Magic ECNL G2008/09",8,27,12,16]]}
 ,{"b":[2009,2010],"c":100,"s":[[6,134122,"La Roca FC ECNL G 2009/10",5,32,4,10]]}
-,{"b":[2010,2011],"c":100,"mp":[1044,1095],"s":[[6,134130,"La Roca FC ECNL G2010/11",5,36,4,10]]}
+,{"b":[2010,2011],"c":100,"mp":[1044,1095],"s":[[6,134130,"La Roca FC ECNL G2010/11",5,36,3,10]]}
 ,{"b":[2009,2010],"c":39,"mp":[819,1049],"s":[[6,134136,"Michigan Hawks ECNL G2009/10",8,32,1,16]]}
-,{"b":[2011,2012],"c":100,"mp":[1095,1320],"s":[[6,134137,"La Roca FC ECNL G2011/12",5,39,4,10]]}
+,{"b":[2011,2012],"c":100,"mp":[1095,1320],"s":[[6,134137,"La Roca FC ECNL G2011/12",5,39,3,10]]}
 ,{"b":[2009,2010],"c":39,"mp":[827,1048],"s":[[6,134142,"Michigan Hawks Magic ECNL G2009/10",8,32,5,16]]}
-,{"b":[2012,2013],"c":100,"mp":[1320,1512],"s":[[6,134144,"La Roca FC ECNL G2012/13",5,41,4,10]]}
+,{"b":[2012,2013],"c":100,"mp":[1320,1512],"s":[[6,134144,"La Roca FC ECNL G2012/13",5,41,5,10]]}
 ,{"b":[2010,2011],"c":39,"mp":[1049,1100],"s":[[6,134153,"Michigan Hawks ECNL G2010/11",8,36,1,16]]}
-,{"b":[2013,2014],"c":100,"mp":[1512],"s":[[6,134157,"La Roca FC ECNL G2013/14",5,42,4,10]]}
+,{"b":[2013,2014],"c":100,"mp":[1512],"s":[[6,134157,"La Roca FC ECNL G2013/14",5,42,8,10]]}
 ,{"b":[2010,2011],"c":39,"mp":[1048,1170],"s":[[6,134158,"Michigan Hawks Magic ECNL G2010/11",8,36,12,16]]}
 ,{"b":[2011,2012],"c":39,"mp":[1100,1236],"s":[[6,134166,"Michigan Hawks ECNL G2011/12",8,39,1,16]]}
 ,{"b":[2011,2012],"c":39,"mp":[1170,1261],"s":[[6,134170,"Michigan Hawks Magic ECNL G2011/12",8,39,13,16]]}
@@ -1960,43 +1960,43 @@
 ,{"b":[2008,2009],"c":121,"mp":[968],"s":[[6,134307,"Rockford Raptors FC ECNL G2008/09",8,27,4,16]]}
 ,{"b":[2013,2014],"c":131,"mp":[1418],"s":[[6,134369,"Select ECNL G2013/14",3,42,5,9]]}
 ,{"b":[2012,2013],"c":131,"mp":[1323,1418],"s":[[6,134371,"Select ECNL G2012/13",3,41,1,9]]}
-,{"b":[2011,2012],"c":131,"mp":[1323,1344],"s":[[6,134372,"Select ECNL G2011/12",3,39,1,9]]}
-,{"b":[2010,2011],"c":131,"mp":[1344,1345],"s":[[6,134373,"Select ECNL G2010/11",3,36,1,9]]}
+,{"b":[2011,2012],"c":131,"mp":[1323,1344],"s":[[6,134372,"Select ECNL G2011/12",3,39,3,9]]}
+,{"b":[2010,2011],"c":131,"mp":[1344,1345],"s":[[6,134373,"Select ECNL G2010/11",3,36,2,9]]}
 ,{"b":[2009,2010],"c":131,"mp":[1345,1346],"s":[[6,134374,"Select ECNL G2009/10",3,32,1,9]]}
-,{"b":[2008,2009],"c":131,"mp":[1346],"s":[[6,134375,"Select ECNL G2008/09",3,27,9,9]]}
+,{"b":[2008,2009],"c":131,"mp":[1346],"s":[[6,134375,"Select ECNL G2008/09",3,27,8,9]]}
 ,{"b":[2010,2011],"c":83,"mp":[991,1153],"s":[[6,134383,"Arizona Arsenal ECNL G2010/11",0,36,15,17]]}
 ,{"b":[2011,2012],"c":83,"mp":[1153,1286],"s":[[6,134384,"Arizona Arsenal ECNL G2011/12",0,39,14,17]]}
-,{"b":[2012,2013],"c":83,"mp":[1286,1425],"s":[[6,134386,"Arizona Arsenal ECNL G2012/13",0,41,11,17]]}
+,{"b":[2012,2013],"c":83,"mp":[1286,1425],"s":[[6,134386,"Arizona Arsenal ECNL G2012/13",0,41,12,17]]}
 ,{"b":[2013,2014],"c":83,"mp":[1425],"s":[[6,134387,"Arizona Arsenal ECNL G2013/14",0,42,15,17]]}
 ,{"b":[2013,2014],"c":106,"mp":[1404],"s":[[6,134409,"MN Thunder Academy ECNL G2013/14",8,42,7,8]]}
 ,{"b":[2012,2013],"c":106,"mp":[1253,1404],"s":[[6,134411,"MN Thunder Academy ECNL G2012/13",8,41,4,8]]}
-,{"b":[2011,2012],"c":106,"mp":[1143,1253],"s":[[6,134412,"MN Thunder Academy ECNL G2011/12",8,39,9,16]]}
-,{"b":[2010,2011],"c":106,"mp":[1074,1143],"s":[[6,134413,"MN Thunder Academy ECNL G2010/11",8,36,14,16]]}
+,{"b":[2011,2012],"c":106,"mp":[1143,1253],"s":[[6,134412,"MN Thunder Academy ECNL G2011/12",8,39,8,16]]}
+,{"b":[2010,2011],"c":106,"mp":[1074,1143],"s":[[6,134413,"MN Thunder Academy ECNL G2010/11",8,36,11,16]]}
 ,{"b":[2009,2010],"c":106,"mp":[821,1074],"s":[[6,134414,"MN Thunder Academy ECNL G2009/10",8,32,6,16]]}
-,{"b":[2008,2009],"c":106,"mp":[821],"s":[[6,134415,"MN Thunder Academy ECNL G2008/09",8,27,9,16]]}
-,{"b":[2008,2009],"c":13,"mp":[901],"s":[[6,134483,"Dallas Texans ECNL G2008/09",6,27,9,16]]}
+,{"b":[2008,2009],"c":106,"mp":[821],"s":[[6,134415,"MN Thunder Academy ECNL G2008/09",8,27,7,16]]}
+,{"b":[2008,2009],"c":13,"mp":[901],"s":[[6,134483,"Dallas Texans ECNL G2008/09",6,27,10,16]]}
 ,{"b":[2009,2010],"c":13,"mp":[901,1056],"s":[[6,134485,"Dallas Texans ECNL G2009/10",6,32,11,16]]}
 ,{"b":[2010,2011],"c":13,"mp":[1056,1194],"s":[[6,134487,"Dallas Texans ECNL G2010/11",6,36,6,16]]}
 ,{"b":[2011,2012],"c":13,"mp":[1194,1334],"s":[[6,134488,"Dallas Texans ECNL G2011/12",6,39,13,16]]}
 ,{"b":[2012,2013],"c":13,"mp":[1334,1501],"s":[[6,134489,"Dallas Texans ECNL G2012/13",6,41,11,16]]}
 ,{"b":[2013,2014],"c":13,"mp":[1501],"s":[[6,134490,"Dallas Texans ECNL G2013/14",6,42,15,16]]}
-,{"b":[2011,2012],"c":16,"mp":[1275],"s":[[6,134546,"Washington Premier ECNL G2011/12",5,39,9,10]]}
+,{"b":[2011,2012],"c":16,"mp":[1275],"s":[[6,134546,"Washington Premier ECNL G2011/12",5,39,1,10]]}
 ,{"b":[2013,2014],"c":79,"mp":[1488],"s":[[6,134638,"FC Alliance TN ECNL G2013/14",9,42,12,12]]}
 ,{"b":[2012,2013],"c":79,"mp":[1299,1488],"s":[[6,134639,"FC Alliance TN ECNL G2012/13",9,41,9,12]]}
-,{"b":[2011,2012],"c":79,"mp":[1105,1299],"s":[[6,134640,"FC Alliance TN ECNL G2011/12",9,39,4,6]]}
+,{"b":[2011,2012],"c":79,"mp":[1105,1299],"s":[[6,134640,"FC Alliance TN ECNL G2011/12",9,39,3,6]]}
 ,{"b":[2010,2011],"c":79,"mp":[959,1105],"s":[[6,134641,"FC Alliance TN ECNL G2010/11",9,36,4,6]]}
 ,{"b":[2009,2010],"c":79,"mp":[862,959],"s":[[6,134642,"FC Alliance TN ECNL G2009/10",9,32,4,6]]}
-,{"b":[2008,2009],"c":79,"mp":[862],"s":[[6,134643,"FC Alliance TN ECNL G2008/09",9,27,6,12]]}
+,{"b":[2008,2009],"c":79,"mp":[862],"s":[[6,134643,"FC Alliance TN ECNL G2008/09",9,27,8,12]]}
 ,{"b":[2013,2014],"c":89,"mp":[1439],"s":[[6,134657,"Wilmington Hammerheads ECNL G2013/14",2,42,8,11]]}
 ,{"b":[2012,2013],"c":89,"mp":[1293,1439],"s":[[6,134658,"Wilmington Hammerheads ECNL G2012/13",2,41,10,11]]}
 ,{"b":[2011,2012],"c":89,"mp":[1157,1293],"s":[[6,134659,"Wilmington Hammerheads ECNL G2011/12",2,39,7,11]]}
 ,{"b":[2010,2011],"c":89,"mp":[1066,1157],"s":[[6,134660,"Wilmington Hammerheads ECNL G2010/11",2,36,8,11]]}
 ,{"b":[2009,2010],"c":89,"mp":[891,1066],"s":[[6,134661,"Wilmington Hammerheads ECNL G2009/10",2,32,10,11]]}
 ,{"b":[2008,2009],"c":89,"mp":[891],"s":[[6,134662,"Wilmington Hammerheads ECNL G2008/09",2,27,7,11]]}
-,{"b":[2008,2009],"c":29,"mp":[792],"s":[[6,134804,"East Meadow Soccer Club ECNL G2008/09",3,27,3,9]]}
-,{"b":[2009,2010],"c":29,"mp":[792,967],"s":[[6,134805,"East Meadow Soccer Club ECNL G2009/10",3,32,3,9]]}
-,{"b":[2010,2011],"c":29,"mp":[967,1108],"s":[[6,134807,"East Meadow Soccer Club ECNL G2010/11",3,36,3,9]]}
-,{"b":[2011,2012],"c":29,"mp":[1108,1237],"s":[[6,134811,"East Meadow Soccer Club ECNL G2011/12",3,39,3,9]]}
+,{"b":[2008,2009],"c":29,"mp":[792],"s":[[6,134804,"East Meadow Soccer Club ECNL G2008/09",3,27,4,9]]}
+,{"b":[2009,2010],"c":29,"mp":[792,967],"s":[[6,134805,"East Meadow Soccer Club ECNL G2009/10",3,32,5,9]]}
+,{"b":[2010,2011],"c":29,"mp":[967,1108],"s":[[6,134807,"East Meadow Soccer Club ECNL G2010/11",3,36,6,9]]}
+,{"b":[2011,2012],"c":29,"mp":[1108,1237],"s":[[6,134811,"East Meadow Soccer Club ECNL G2011/12",3,39,5,9]]}
 ,{"b":[2012,2013],"c":29,"mp":[1237,1423],"s":[[6,134816,"East Meadow Soccer Club ECNL G2012/13",3,41,7,9]]}
 ,{"b":[2013,2014],"c":29,"mp":[1423],"s":[[6,134818,"East Meadow Soccer Club ECNL G2013/14",3,42,8,9]]}
 ,{"b":[2013,2014],"c":48,"mp":[1510,1511],"s":[[6,134824,"St. Louis Scott Gallagher Navy ECNL G2013/14",8,42,1,8]]}
@@ -2008,7 +2008,7 @@
 ,{"b":[2010,2011],"c":48,"mp":[1022,1023,1167,1168],"s":[[6,134854,"St. Louis Scott Gallagher Navy ECNL G2010/11",8,36,7,16]]}
 ,{"b":[2010,2011],"c":48,"mp":[1022,1023,1167,1168],"s":[[6,134855,"St. Louis Scott Gallagher Green ECNL G2010/11",8,36,10,16]]}
 ,{"b":[2009,2010],"c":48,"mp":[822,825,1022,1023],"s":[[6,134858,"St. Louis Scott Gallagher Navy ECNL G2009/10",8,32,2,16]]}
-,{"b":[2008,2009],"c":48,"mp":[822,825],"s":[[6,134859,"St. Louis Scott Gallagher Navy ECNL G2008/09",8,27,7,16]]}
+,{"b":[2008,2009],"c":48,"mp":[822,825],"s":[[6,134859,"St. Louis Scott Gallagher Navy ECNL G2008/09",8,27,8,16]]}
 ,{"b":[2009,2010],"c":48,"mp":[822,825,1022,1023],"s":[[6,134861,"St. Louis Scott Gallagher Green ECNL G2009/10",8,32,10,16]]}
 ,{"b":[2008,2009],"c":48,"mp":[822,825],"s":[[6,134867,"St. Louis Scott Gallagher Green ECNL G2008/09",8,27,14,16]]}
 ,{"b":[2008,2009],"c":129,"mp":[1251],"s":[[6,134963,"Philadelphia Ukrainian Nationals ECNL G2008/09",1,27,9,10]]}

@@ -12,7 +12,6 @@
 {"season":"2024-25","stage":"Playoffs","eventID":3865,"eventName":"ECNL Girls National Playoffs","divisionID":18502,"division":"G2009","flightID":32803,"flightName":"Showcase Cup B","tier":"Showcase Cup B","teamID":59311,"games":3,"played":3,"w":3,"d":0,"l":0,"gf":6,"ga":3,"group":null,"reached":"Final","champion":true,"cup":null,"reconstructed":false,"dataGap":false},
 {"season":"2025-26","stage":"Playoffs & Finals","eventID":4251,"eventName":"ECNL Girls National Playoffs and Finals","divisionID":21548,"division":"G2009","flightID":39390,"flightName":"North American Cup","tier":"North American Cup","teamID":59311,"games":3,"played":3,"w":2,"d":0,"l":1,"gf":7,"ga":2,"group":null,"reached":"Round of 16","champion":false,"cup":"Round 1 Losers: Semifinals","reconstructed":false,"dataGap":false}
 ],"showcases":[],"maybe":[
-{"season":"2026-27","teamID":131496,"name":"GSA ECNL G2008/09","division":"GU18/19","conference":"Southeast"},
-{"season":"2026-27","teamID":131497,"name":"GSA ECNL G2009/10","division":"GU17","conference":"Southeast"}
+{"season":"2026-27","teamID":131496,"name":"GSA ECNL G2008/09","division":"GU18/19","conference":"Southeast"}
 ]}
 ]}
