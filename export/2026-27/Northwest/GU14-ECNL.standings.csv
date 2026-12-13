@@ -1,11 +1,11 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
-1,Eastside FC ECNL G2012/13,Eastside FC (WA),90882,1,1,0,0,3,3.0,2,0,2
-2,Portland Thorns ECNL G2012/13,Portland Thorns FC,129673,1,1,0,0,3,3.0,1,0,1
-3,Avalanche ECNL G2012/13,Utah Avalanche,103936,0,0,0,0,0,0.0,0,0,0
-4,Boise Thorns ECNL G2012/13,Boise Timbers | Thorns,115480,0,0,0,0,0,0.0,0,0,0
-5,La Roca FC ECNL G2012/13,La Roca FC,134144,0,0,0,0,0,0.0,0,0,0
-6,Seattle United ECNL G2012/13,Seattle United,88412,0,0,0,0,0,0.0,0,0,0
-7,XF ECNL G2012/13,Crossfire Premier,104549,0,0,0,0,0,0.0,0,0,0
-8,Washington Premier ECNL G2012/13,Washington Premier FC,83471,0,0,0,0,0,0.0,0,0,0
-9,Oregon Surf ECNL G2012/13,Oregon Surf SC,130048,1,0,1,0,0,0.0,0,1,-1
+1,Washington Premier ECNL G2012/13,Washington Premier FC,83471,1,1,0,0,3,3.0,3,1,2
+2,Eastside FC ECNL G2012/13,Eastside FC (WA),90882,1,1,0,0,3,3.0,2,0,2
+3,Portland Thorns ECNL G2012/13,Portland Thorns FC,129673,1,1,0,0,3,3.0,1,0,1
+4,Seattle United ECNL G2012/13,Seattle United,88412,1,1,0,0,3,3.0,1,0,1
+5,Boise Thorns ECNL G2012/13,Boise Timbers | Thorns,115480,1,0,0,1,1,1.0,0,0,0
+6,XF ECNL G2012/13,Crossfire Premier,104549,1,0,0,1,1,1.0,0,0,0
+7,La Roca FC ECNL G2012/13,La Roca FC,134144,1,0,1,0,0,0.0,0,1,-1
+8,Oregon Surf ECNL G2012/13,Oregon Surf SC,130048,1,0,1,0,0,0.0,0,1,-1
+9,Avalanche ECNL G2012/13,Utah Avalanche,103936,1,0,1,0,0,0.0,1,3,-2
 10,PacNW SC ECNL G2012/13,PacNW,104642,1,0,1,0,0,0.0,0,2,-2
