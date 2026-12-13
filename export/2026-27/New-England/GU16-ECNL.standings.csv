@@ -1,10 +1,10 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
-1,FC Stars Blue ECNL G2010/11,FC Stars,46955,1,1,0,0,3,3.0,7,0,7
+1,FC Stars Blue ECNL G2010/11,FC Stars,46955,2,2,0,0,6,3.0,10,0,10
 2,Select ECNL G2010/11,Select,134373,1,1,0,0,3,3.0,4,0,4
-3,Scorpions SC ECNL G2010/11,Scorpions SC,69533,2,1,1,0,3,1.5,2,4,-2
+3,FSA FC ECNL G2010/11,FSA FC,60789,2,1,1,0,3,1.5,3,8,-5
 4,Connecticut FC United ECNL G2010/11,Connecticut FC,82324,1,0,0,1,1,1.0,0,0,0
 5,World Class FC ECNL G2010/11,World Class FC,40890,1,0,0,1,1,1.0,0,0,0
-6,East Meadow Soccer Club ECNL G2010/11,East Meadow Soccer Club,134807,0,0,0,0,0,0.0,0,0,0
-7,SUSA FC ECNL G2010/11,SUSA FC,59943,0,0,0,0,0,0.0,0,0,0
-8,FC Stars White ECNL G2010/11,FC Stars,46951,1,0,1,0,0,0.0,0,2,-2
-9,FSA FC ECNL G2010/11,FSA FC,60789,1,0,1,0,0,0.0,0,7,-7
+6,Scorpions SC ECNL G2010/11,Scorpions SC,69533,3,1,2,0,3,1.0,2,7,-5
+7,East Meadow Soccer Club ECNL G2010/11,East Meadow Soccer Club,134807,0,0,0,0,0,0.0,0,0,0
+8,SUSA FC ECNL G2010/11,SUSA FC,59943,0,0,0,0,0,0.0,0,0,0
+9,FC Stars White ECNL G2010/11,FC Stars,46951,2,0,2,0,0,0.0,1,5,-4

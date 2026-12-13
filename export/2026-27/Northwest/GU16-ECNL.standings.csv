@@ -1,11 +1,11 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,Eastside FC ECNL G2010/11,Eastside FC (WA),76992,1,1,0,0,3,3.0,5,0,5
-2,Portland Thorns ECNL G2010/11,Portland Thorns FC,129740,1,1,0,0,3,3.0,3,0,3
-3,XF ECNL G2010/11,Crossfire Premier,82131,1,1,0,0,3,3.0,1,0,1
-4,Washington Premier ECNL G2010/11,Washington Premier FC,81526,1,1,0,0,3,3.0,1,0,1
-5,La Roca FC ECNL G2010/11,La Roca FC,134130,1,0,0,1,1,1.0,2,2,0
-6,Seattle United ECNL G2010/11,Seattle United,62229,1,0,0,1,1,1.0,2,2,0
-7,Avalanche ECNL G2010/11,Utah Avalanche,69910,1,0,1,0,0,0.0,0,1,-1
-8,Boise Thorns ECNL G2010/11,Boise Timbers | Thorns,82108,1,0,1,0,0,0.0,0,1,-1
-9,Oregon Surf ECNL G2010/11,Oregon Surf SC,130035,1,0,1,0,0,0.0,0,3,-3
+2,XF ECNL G2010/11,Crossfire Premier,82131,2,2,0,0,6,3.0,4,0,4
+3,Washington Premier ECNL G2010/11,Washington Premier FC,81526,2,2,0,0,6,3.0,3,0,3
+4,Portland Thorns ECNL G2010/11,Portland Thorns FC,129740,1,1,0,0,3,3.0,3,0,3
+5,Avalanche ECNL G2010/11,Utah Avalanche,69910,2,1,1,0,3,1.5,6,3,3
+6,La Roca FC ECNL G2010/11,La Roca FC,134130,2,0,1,1,1,0.5,2,4,-2
+7,Seattle United ECNL G2010/11,Seattle United,62229,2,0,1,1,1,0.5,4,8,-4
+8,Oregon Surf ECNL G2010/11,Oregon Surf SC,130035,1,0,1,0,0,0.0,0,3,-3
+9,Boise Thorns ECNL G2010/11,Boise Timbers | Thorns,82108,2,0,2,0,0,0.0,0,4,-4
 10,PacNW SC ECNL G2010/11,PacNW,81140,1,0,1,0,0,0.0,0,5,-5
