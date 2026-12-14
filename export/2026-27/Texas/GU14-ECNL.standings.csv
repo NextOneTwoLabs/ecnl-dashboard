@@ -1,5 +1,5 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
-1,SOLAR SC ECNL G2012/13,Solar SC,59794,9,9,0,0,27,3.0,32,8,24
+1,SOLAR SC ECNL G2012/13,Solar SC,59794,10,10,0,0,30,3.0,36,8,28
 2,FC Dallas Youth ECNL G2012/13,FC Dallas Youth,115991,11,9,1,1,28,2.55,34,10,24
 3,Sting Black ECNL G2012/13,Sting Soccer Club,82159,9,7,2,0,21,2.33,20,13,7
 4,Sting Royal ECNL G2012/13,Sting Soccer Club,111849,12,9,3,0,27,2.25,22,12,10
@@ -12,6 +12,6 @@ rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 11,Dallas Texans ECNL G2012/13,Dallas Texans,134489,11,2,6,3,9,0.82,7,14,-7
 12,Colorado Storm ECNL G2012/13,Colorado Storm,111254,12,2,7,3,9,0.75,13,23,-10
 13,Albion Hurricanes FC ECNL G2012/13,Albion Hurricanes FC,71431,8,0,4,4,4,0.5,6,20,-14
-14,West Side Alliance ECNL G2012/13,West Side Alliance SC,78763,9,1,7,1,4,0.44,3,21,-18
+14,West Side Alliance ECNL G2012/13,West Side Alliance SC,78763,10,1,8,1,4,0.4,3,25,-22
 15,Lonestar ATX Red ECNL G2012/13,Lonestar ATX,132703,11,1,9,1,4,0.36,13,26,-13
 16,Real Colorado Athletico ECNL G2012/13,Real Colorado,99153,13,0,11,2,2,0.15,4,38,-34

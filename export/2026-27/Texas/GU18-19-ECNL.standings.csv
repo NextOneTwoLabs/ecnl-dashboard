@@ -1,7 +1,7 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,Real Colorado National ECNL G2008/09,Real Colorado,58631,15,13,0,2,41,2.73,50,10,40
 2,FC Dallas Youth ECNL G2008/09,FC Dallas Youth,58541,15,13,1,1,40,2.67,46,12,34
-3,SOLAR SC ECNL G2008/09,Solar SC,59562,13,11,2,0,33,2.54,39,14,25
+3,SOLAR SC ECNL G2008/09,Solar SC,59562,14,12,2,0,36,2.57,46,15,31
 4,FC Westlake ECNL G2008/09,FC Westlake ,131277,15,10,3,2,32,2.13,46,26,20
 5,Challenge SC ECNL G2008/09,Challenge SC,129337,15,6,4,5,23,1.53,27,27,0
 6,Sting Black ECNL G2008/09,Sting Soccer Club,59553,15,7,7,1,22,1.47,30,27,3
@@ -14,4 +14,4 @@ rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 13,Colorado Rush ECNL G2008/09,Colorado Rush,94982,11,3,7,1,10,0.91,17,19,-2
 14,Lonestar ATX Red ECNL G2008/09,Lonestar ATX,132696,15,2,11,2,8,0.53,20,48,-28
 15,Real Colorado Athletico ECNL G2008/09,Real Colorado,58634,13,1,10,2,5,0.38,12,38,-26
-16,West Side Alliance ECNL G2008/09,West Side Alliance SC,110465,10,1,9,0,3,0.3,9,25,-16
+16,West Side Alliance ECNL G2008/09,West Side Alliance SC,110465,11,1,10,0,3,0.27,10,32,-22

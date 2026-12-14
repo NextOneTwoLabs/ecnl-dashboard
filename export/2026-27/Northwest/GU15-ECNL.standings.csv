@@ -1,9 +1,9 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,XF ECNL G2011/12,Crossfire Premier,94927,2,2,0,0,6,3.0,8,1,7
-2,Washington Premier ECNL G2011/12,Washington Premier FC,134546,1,1,0,0,3,3.0,6,0,6
+2,Washington Premier ECNL G2011/12,Washington Premier FC,134546,2,2,0,0,6,3.0,7,0,7
 3,Portland Thorns ECNL G2011/12,Portland Thorns FC,129741,1,1,0,0,3,3.0,5,0,5
-4,La Roca FC ECNL G2011/12,La Roca FC,134137,1,1,0,0,3,3.0,5,1,4
-5,Eastside FC ECNL G2011/12,Eastside FC (WA),80480,1,1,0,0,3,3.0,1,0,1
+4,Eastside FC ECNL G2011/12,Eastside FC (WA),80480,1,1,0,0,3,3.0,1,0,1
+5,La Roca FC ECNL G2011/12,La Roca FC,134137,2,1,1,0,3,1.5,5,2,3
 6,Seattle United ECNL G2011/12,Seattle United,77000,2,1,1,0,3,1.5,3,5,-2
 7,PacNW SC ECNL G2011/12,PacNW,85527,1,0,1,0,0,0.0,0,1,-1
 8,Oregon Surf ECNL G2011/12,Oregon Surf SC,130041,1,0,1,0,0,0.0,0,5,-5

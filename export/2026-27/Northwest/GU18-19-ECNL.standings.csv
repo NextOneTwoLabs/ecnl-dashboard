@@ -1,11 +1,11 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
-1,Oregon Surf ECNL G2008/09,Oregon Surf SC,130026,1,1,0,0,3,3.0,3,1,2
-2,PacNW SC ECNL G2008/09,PacNW,46755,1,1,0,0,3,3.0,1,0,1
-3,XF ECNL G2008/09,Crossfire Premier,60436,1,1,0,0,3,3.0,1,0,1
+1,XF ECNL G2008/09,Crossfire Premier,60436,2,2,0,0,6,3.0,6,0,6
+2,Oregon Surf ECNL G2008/09,Oregon Surf SC,130026,1,1,0,0,3,3.0,3,1,2
+3,PacNW SC ECNL G2008/09,PacNW,46755,1,1,0,0,3,3.0,1,0,1
 4,Seattle United ECNL G2008/09,Seattle United,39162,2,1,0,1,4,2.0,7,6,1
 5,La Roca FC ECNL G2008/09,La Roca FC,134116,2,1,0,1,4,2.0,5,4,1
 6,Avalanche ECNL G2008/09,Utah Avalanche,58149,2,1,1,0,3,1.5,7,5,2
-7,Boise Thorns ECNL G2008/09,Boise Timbers | Thorns,59556,1,0,1,0,0,0.0,0,1,-1
-8,Eastside FC ECNL G2008/09,Eastside FC (WA),59855,1,0,1,0,0,0.0,0,1,-1
-9,Portland Thorns ECNL G2008/09,Portland Thorns FC,129742,1,0,1,0,0,0.0,1,3,-2
-10,Washington Premier ECNL G2008/09,Washington Premier FC,54576,2,0,2,0,0,0.0,2,6,-4
+7,Eastside FC ECNL G2008/09,Eastside FC (WA),59855,1,0,1,0,0,0.0,0,1,-1
+8,Portland Thorns ECNL G2008/09,Portland Thorns FC,129742,1,0,1,0,0,0.0,1,3,-2
+9,Washington Premier ECNL G2008/09,Washington Premier FC,54576,2,0,2,0,0,0.0,2,6,-4
+10,Boise Thorns ECNL G2008/09,Boise Timbers | Thorns,59556,2,0,2,0,0,0.0,0,6,-6
