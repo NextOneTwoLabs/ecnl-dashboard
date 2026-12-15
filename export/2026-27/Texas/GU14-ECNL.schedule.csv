@@ -62,7 +62,6 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2026-10-25,09:00 AM,Group Play,West Side Alliance ECNL G2012/13,0,2,Sting Black ECNL G2012/13,RiverCity Parks,Field 10,On Time,1073803
 2026-10-25,10:45 AM,Group Play,Colorado Rush ECNL G2012/13,0,4,FC Dallas Youth ECNL G2012/13,Addenbrooke Classical,Field 1,On Time,1073785
 2026-10-25,11:15 AM,Group Play,Real Colorado Athletico ECNL G2012/13,1,2,Sting Royal ECNL G2012/13,Real Colorado Soccer Complex,RCSC 1,On Time,1073791
-2026-11-07,TBD,Group Play,Albion Hurricanes FC ECNL G2012/13,,,Challenge SC ECNL G2012/13,,,On Time,1073827
 2026-11-07,09:00 AM,Group Play,FC Westlake ECNL G2012/13,2,1,Sting Royal ECNL G2012/13,Onion Creek Soccer Complex,Field 8,On Time,1073839
 2026-11-07,11:00 AM,Group Play,Lonestar ATX Red ECNL G2012/13,1,2,FC Dallas Youth ECNL G2012/13,Burger Activity Center,Field 2,On Time,1073833
 2026-11-07,11:15 AM,Group Play,Real Colorado National ECNL G2012/13,1,1,Colorado Storm ECNL G2012/13,Real Colorado Soccer Complex,RCSC 1,On Time,1073809
@@ -82,7 +81,7 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2026-12-06,11:00 AM,Group Play,Dallas Texans ECNL G2012/13,1,0,West Side Alliance ECNL G2012/13,Plano ISD Clark Central,Field 1,On Time,1073917
 2026-12-12,11:00 AM,Group Play,DKSC ECNL G2012/13,1,2,Colorado Rush ECNL G2012/13,Clark East Field,Field 2,On Time,1073923
 2026-12-12,11:00 AM,Group Play,Sting Black ECNL G2012/13,3,0,Real Colorado Athletico ECNL G2012/13,Sting National Training Center,Field 3,On Time,1073929
-2026-12-13,11:00 AM,Group Play,DKSC ECNL G2012/13,5,0,Real Colorado Athletico ECNL G2012/13,Clark East Field,Field 2,On Time,1073941
+2026-12-13,11:00 AM,Group Play,DKSC ECNL G2012/13,5,2,Real Colorado Athletico ECNL G2012/13,Clark East Field,Field 2,On Time,1073941
 2026-12-13,01:00 PM,Group Play,Sting Black ECNL G2012/13,2,0,Colorado Rush ECNL G2012/13,Sting National Training Center,Field 3,On Time,1073935
 2026-12-13,03:00 PM,Group Play,West Side Alliance ECNL G2012/13,0,4,SOLAR SC ECNL G2012/13,RiverCity Parks,Field 10,On Time,1073947
 2027-01-23,11:00 AM,Group Play,OK Energy FC ECNL G2012/13,,,West Side Alliance ECNL G2012/13,North Oklahoma City FC,NOKC Red 4,On Time,1073869
@@ -100,6 +99,7 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-03-13,TBD,Group Play,Sting Black ECNL G2012/13,,,Challenge SC ECNL G2012/13,,,On Time,1073635
 2027-03-14,TBD,Group Play,Sting Black ECNL G2012/13,,,Albion Hurricanes FC ECNL G2012/13,,,On Time,1073653
 2027-03-14,TBD,Group Play,DKSC ECNL G2012/13,,,Challenge SC ECNL G2012/13,,,On Time,1073659
+2027-04-10,TBD,Group Play,Albion Hurricanes FC ECNL G2012/13,,,Challenge SC ECNL G2012/13,,,On Time,1073827
 2027-04-17,09:00 AM,Group Play,Lonestar ATX Red ECNL G2012/13,,,Albion Hurricanes FC ECNL G2012/13,St. Andrew's Episcopal School,Field 1,On Time,1074019
 2027-04-17,11:00 AM,Group Play,Sting Black ECNL G2012/13,,,FC Dallas Youth ECNL G2012/13,Sting National Training Center,Field A,On Time,1074007
 2027-04-17,11:00 AM,Group Play,DKSC ECNL G2012/13,,,Sting Royal ECNL G2012/13,Clark East Field,Field 1,On Time,1074013
