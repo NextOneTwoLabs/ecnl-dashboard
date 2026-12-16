@@ -1,6 +1,6 @@
 {"schema":2
-,"build":"a2439402078da57d"
-,"directoryBuild":"037a5d51537f51e8"
+,"build":"0cbc248c4cfbc6fb"
+,"directoryBuild":"839d078a51762925"
 ,"activeSeason":"2026-27"
 ,"seasons":["2020-21","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"]
 ,"birthYears":[2002,2014]
@@ -882,7 +882,7 @@
 ,{"b":[2009],"best":0,"c":97,"e":[[1,2,0,"Group 4/4"],[4,8,2,"Quarterfinals"]],"m":[1531,1539],"s":[[1,46948,"Pipeline SC ECNL GU13",1,22,3,9],[2,46948,"Pipeline SC ECNL G09",1,23,5,10],[3,46948,"Pipeline SC ECNL G09",1,24,6,10],[4,46948,"Pipeline SC ECNL G09",1,25,6,11],[5,46948,"Pipeline SC ECNL G09",1,26,6,10]]}
 ,{"b":[2009],"best":0,"c":18,"e":[[2,4,0,"Group 4/4"]],"s":[[1,46953,"FSA FC ECNL GU13",3,22,5,9],[2,46953,"FSA FC ECNL G09",3,23,2,8],[3,46953,"FSA FC ECNL G09",3,24,5,8],[4,46953,"FSA FC ECNL G09",3,25,8,9],[5,46953,"FSA FC ECNL G09",3,26,9,9],[6,46953,"FSA FC ECNL G2008/09",3,27,9,9]]}
 ,{"b":[2009],"c":29,"e":[[4,8,7,"Round of 16"]],"m":[1904,1905],"s":[[1,46957,"East Meadow SC ECNL GU13",3,22,8,9],[2,46957,"East Meadow SC ECNL G09",3,23,7,8],[3,46957,"East Meadow SC ECNL G09",3,24,7,8],[4,46957,"East Meadow SC ECNL G09",3,25,5,9],[5,46957,"East Meadow SC ECNL G09",3,26,8,9]]}
-,{"b":[2009],"best":3,"c":44,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 16"]],"s":[[1,46959,"World Class FC ECNL GU13",3,22,2,9],[2,46959,"World Class FC ECNL G09",3,23,4,8],[3,46959,"World Class FC ECNL G09",3,24,3,8],[4,46959,"World Class FC ECNL G09",3,25,2,9],[5,46959,"World Class FC ECNL G09",3,26,1,9],[6,46959,"World Class FC ECNL G2008/09",3,27,3,9]]}
+,{"b":[2009],"best":3,"c":44,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 16"]],"s":[[1,46959,"World Class FC ECNL GU13",3,22,2,9],[2,46959,"World Class FC ECNL G09",3,23,4,8],[3,46959,"World Class FC ECNL G09",3,24,3,8],[4,46959,"World Class FC ECNL G09",3,25,2,9],[5,46959,"World Class FC ECNL G09",3,26,1,9],[6,46959,"World Class FC ECNL G2008/09",3,27,2,9]]}
 ,{"b":[2009],"c":17,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Round of 16"],[5,12,11,""]],"s":[[1,46961,"Scorpions Soccer ECNL GU13",3,22,7,9],[2,36639,"Scorpions Soccer ECNL G09",3,23,6,8],[3,36639,"Scorpions SC ECNL G09",3,24,4,8],[4,36639,"Scorpions SC ECNL G09",3,25,6,9],[5,36639,"Scorpions SC ECNL G09",3,26,6,9],[6,36639,"Scorpions SC ECNL G2008/09",3,27,4,9]]}
 ,{"b":[2009],"best":1,"c":82,"e":[[1,2,0,"Round of 16"],[1,3,5,"Quarterfinals"],[2,4,0,"Group 2/4"],[3,6,0,"Group 2/4"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"s":[[1,46963,"SUSA FC ECNL GU13",3,22,1,9],[2,46963,"SUSA FC ECNL G09",3,23,1,8],[3,46963,"SUSA FC ECNL G09",3,24,2,8],[4,46963,"SUSA FC ECNL G09",3,25,3,9],[5,46963,"SUSA FC ECNL G09",3,26,4,9],[6,46963,"SUSA FC ECNL G2008/09",3,27,6,9]]}
 ,{"b":[2009],"c":112,"e":[[3,6,7,"Quarterfinals"],[4,8,2,"Semifinals"],[5,12,11,""]],"s":[[1,46987,"Cleveland Force SC ECNL GU13",9,22,3,6],[2,46987,"Cleveland Force SC ECNL G09",9,23,3,6],[3,46987,"Cleveland Force SC ECNL G09",9,24,3,6],[4,46987,"Cleveland Force SC ECNL G09",9,25,8,12],[5,46987,"Cleveland Force SC ECNL G09",9,26,5,6],[6,46987,"Cleveland Force SC ECNL G2008/09",9,27,12,12]]}
@@ -1607,7 +1607,7 @@
 ,{"b":[2009,2010],"c":21,"mp":[732,978],"s":[[6,5544,"Eagles SC ECNL G2009/10",0,32,12,17]]}
 ,{"b":[2008,2009],"c":21,"mp":[732],"s":[[6,6122,"Eagles SC ECNL G2008/09",0,27,11,17]]}
 ,{"b":[2008,2009],"c":40,"mp":[817],"s":[[6,13888,"NC Fusion ECNL G2008/09",2,27,10,11]]}
-,{"b":[2008,2009],"c":4,"mp":[747],"s":[[6,21552,"FC Stars White ECNL G2008/09",3,27,2,9]]}
+,{"b":[2008,2009],"c":4,"mp":[747],"s":[[6,21552,"FC Stars White ECNL G2008/09",3,27,3,9]]}
 ,{"b":[2011,2012],"c":21,"mp":[1084,1235],"s":[[6,25917,"Eagles SC ECNL G2011/12",0,39,11,17]]}
 ,{"b":[2008,2009],"c":45,"mp":[783],"s":[[6,27972,"CESA Liberty ECNL G2008/09",4,27,5,16]]}
 ,{"b":[2013,2014],"c":73,"s":[[6,34961,"Florida Kraze Krush ECNL G2013/14",4,42,6,16]]}
