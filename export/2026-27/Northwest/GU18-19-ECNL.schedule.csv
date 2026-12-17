@@ -9,7 +9,7 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2026-12-13,01:00 PM,Group Play,XF ECNL G2008/09,5,0,Boise Thorns ECNL G2008/09,Marymoor Park,Field 2,On Time,1058676
 2027-01-16,TBD,Group Play,PacNW SC ECNL G2008/09,,,Portland Thorns ECNL G2008/09,,,On Time,1058688
 2027-01-16,12:00 PM,Group Play,Oregon Surf ECNL G2008/09,,,Boise Thorns ECNL G2008/09,Valley Ridge Park,Field 2,On Time,1058687
-2027-01-17,TBD,Group Play,PacNW SC ECNL G2008/09,,,Oregon Surf ECNL G2008/09,,,On Time,1058704
+2027-01-17,10:00 AM,Group Play,PacNW SC ECNL G2008/09,,,Oregon Surf ECNL G2008/09,Valley Ridge,Field 1,On Time,1058704
 2027-01-17,11:00 AM,Group Play,XF ECNL G2008/09,,,Washington Premier ECNL G2008/09,Marymoor Park,Field 2,On Time,1058706
 2027-01-17,12:00 PM,Group Play,Portland Thorns ECNL G2008/09,,,Boise Thorns ECNL G2008/09,Valley Ridge Park,Field 2,On Time,1058705
 2027-01-23,TBD,Group Play,PacNW SC ECNL G2008/09,,,XF ECNL G2008/09,,,On Time,1058723
@@ -79,9 +79,9 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-04-17,09:00 AM,Group Play,Avalanche ECNL G2008/09,,,Portland Thorns ECNL G2008/09,St. Joseph Catholic High School,Turf Field,On Time,1059089
 2027-04-17,11:15 AM,Group Play,La Roca FC ECNL G2008/09,,,Portland Thorns ECNL G2008/09,La Roca Park,Field 1,On Time,1059087
 2027-04-17,12:00 PM,Group Play,Washington Premier ECNL G2008/09,,,Eastside FC ECNL G2008/09,WPFC Field Complex,Field 4,On Time,1059090
-2027-04-18,TBD,Group Play,Boise Thorns ECNL G2008/09,,,Seattle United ECNL G2008/09,,,On Time,1059116
 2027-04-18,TBD,Group Play,La Roca FC ECNL G2008/09,,,Portland Thorns ECNL G2008/09,,,On Time,1059118
 2027-04-18,09:00 AM,Group Play,Avalanche ECNL G2008/09,,,Oregon Surf ECNL G2008/09,St. Joseph Catholic High School,Turf Field,On Time,1059119
+2027-04-18,01:00 PM,Group Play,Boise Thorns ECNL G2008/09,,,Seattle United ECNL G2008/09,Boise Timbers|Thorns - Soccer Complex,Field 3,On Time,1059116
 2027-04-24,TBD,Group Play,Portland Thorns ECNL G2008/09,,,XF ECNL G2008/09,,,On Time,1059143
 2027-04-24,TBD,Group Play,Avalanche ECNL G2008/09,,,PacNW SC ECNL G2008/09,,,On Time,1059144
 2027-04-24,01:30 PM,Group Play,La Roca FC ECNL G2008/09,,,Washington Premier ECNL G2008/09,La Roca Park,Field 2,On Time,1059141
