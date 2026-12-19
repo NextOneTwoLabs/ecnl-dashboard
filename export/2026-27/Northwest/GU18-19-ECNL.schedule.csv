@@ -7,8 +7,8 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2026-12-13,09:00 AM,Group Play,Seattle United ECNL G2008/09,4,3,Avalanche ECNL G2008/09,Ingraham High School,North,On Time,1058674
 2026-12-13,11:00 AM,Group Play,Washington Premier ECNL G2008/09,1,2,La Roca FC ECNL G2008/09,WPFC Field Complex,Field 4,On Time,1058675
 2026-12-13,01:00 PM,Group Play,XF ECNL G2008/09,5,0,Boise Thorns ECNL G2008/09,Marymoor Park,Field 2,On Time,1058676
-2027-01-16,TBD,Group Play,PacNW SC ECNL G2008/09,,,Portland Thorns ECNL G2008/09,,,On Time,1058688
 2027-01-16,12:00 PM,Group Play,Oregon Surf ECNL G2008/09,,,Boise Thorns ECNL G2008/09,Valley Ridge Park,Field 2,On Time,1058687
+2027-01-16,12:00 PM,Group Play,PacNW SC ECNL G2008/09,,,Portland Thorns ECNL G2008/09,Valley Ridge,Field 1,On Time,1058688
 2027-01-17,10:00 AM,Group Play,PacNW SC ECNL G2008/09,,,Oregon Surf ECNL G2008/09,Valley Ridge,Field 1,On Time,1058704
 2027-01-17,11:00 AM,Group Play,XF ECNL G2008/09,,,Washington Premier ECNL G2008/09,Marymoor Park,Field 2,On Time,1058706
 2027-01-17,12:00 PM,Group Play,Portland Thorns ECNL G2008/09,,,Boise Thorns ECNL G2008/09,Valley Ridge Park,Field 2,On Time,1058705
@@ -29,11 +29,11 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-02-20,TBD,Group Play,PacNW SC ECNL G2008/09,,,Washington Premier ECNL G2008/09,,,On Time,1058802
 2027-02-20,01:00 PM,Group Play,Eastside FC ECNL G2008/09,,,Boise Thorns ECNL G2008/09,PRESTON PARK ATHLETIC FIELDS,Field 1,On Time,1058801
 2027-02-21,TBD,Group Play,PacNW SC ECNL G2008/09,,,Boise Thorns ECNL G2008/09,,,On Time,1058819
-2027-02-21,TBD,Group Play,XF ECNL G2008/09,,,Portland Thorns ECNL G2008/09,,,On Time,1058820
 2027-02-21,01:00 PM,Group Play,Eastside FC ECNL G2008/09,,,Washington Premier ECNL G2008/09,PRESTON PARK ATHLETIC FIELDS,Field 1,On Time,1058818
-2027-02-27,TBD,Group Play,XF ECNL G2008/09,,,Eastside FC ECNL G2008/09,,,On Time,1058838
+2027-02-21,01:00 PM,Group Play,XF ECNL G2008/09,,,Portland Thorns ECNL G2008/09,Marymoor Park,Field 2,On Time,1058820
 2027-02-27,07:30 AM,Group Play,Seattle United ECNL G2008/09,,,PacNW SC ECNL G2008/09,TBD,Field 2,On Time,1058836
 2027-02-27,11:00 AM,Group Play,Washington Premier ECNL G2008/09,,,Oregon Surf ECNL G2008/09,WPFC Field Complex,Field 3,On Time,1058837
+2027-02-27,03:00 PM,Group Play,XF ECNL G2008/09,,,Eastside FC ECNL G2008/09,Marymoor Park,Field 3,On Time,1058838
 2027-02-28,09:00 AM,Group Play,Boise Thorns ECNL G2008/09,,,Portland Thorns ECNL G2008/09,Meridian High School ,Field 1,On Time,1058854
 2027-02-28,11:00 AM,Group Play,Washington Premier ECNL G2008/09,,,XF ECNL G2008/09,WPFC Field Complex,Field 3,On Time,1058856
 2027-02-28,03:00 PM,Group Play,Eastside FC ECNL G2008/09,,,Oregon Surf ECNL G2008/09,PRESTON PARK ATHLETIC FIELDS,Field 1,On Time,1058855
