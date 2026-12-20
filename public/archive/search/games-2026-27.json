@@ -1,7 +1,7 @@
 {"schema":1
 ,"season":"2026-27"
 ,"base":"2026-07-01"
-,"build":"6c6841092b500222"
+,"build":"e4bc0f9fd4e19026"
 ,"flights":{
 "40551":[4263,"c","GU13","ECNL"]
 ,"40552":[4263,"c","GU14","ECNL"]
@@ -7146,8 +7146,8 @@
 ,[1,3041200,40552,131431,95059,null,null,null,null,6446,6,null,[1,0]]
 ,[1,3040900,40551,135364,133050,null,null,null,null,6323,"Upper Turf",null,[1,0]]
 ,[1,3041045,40552,135363,113303,null,null,null,null,6323,"Upper Turf",null,[1,0]]
-,[1,3049999,40551,129050,132023,null,null,null,null,null,null,null,[1,0]]
-,[1,3049999,40552,129049,98907,null,null,null,null,null,null,null,[1,0]]
+,[1,3040900,40551,129050,132023,null,null,null,null,6696,3,null,[1,0]]
+,[1,3040900,40552,129049,98907,null,null,null,null,6696,2,null,[1,0]]
 ,[1,3189999,40551,134240,133050,null,null,null,null,null,null,null,[1,0]]
 ,[1,3189999,40552,134239,113303,null,null,null,null,null,null,null,[1,0]]
 ,[1,3181200,40551,132023,135516,null,null,null,null,3458,5,null,[1,0]]
