@@ -1,11 +1,11 @@
 rank,team,club,teamID,gp,w,l,d,pts,ppg,gf,ga,gd
 1,Tennessee SC ECNL G2008/09,Tennessee SC,133467,2,2,0,0,6,3.0,7,1,6
 2,Ohio Elite SA ECNL G2008/09,Ohio Elite Soccer Academy,47010,1,1,0,0,3,3.0,3,2,1
-3,Internationals SC ECNL G2008/2009,Internationals SC,47003,1,1,0,0,3,3.0,1,0,1
-4,WNY Flash ECNL G2008/09,WNY Flash Academy,47038,3,2,1,0,6,2.0,8,4,4
+3,WNY Flash ECNL G2008/09,WNY Flash Academy,47038,3,2,1,0,6,2.0,8,4,4
+4,Internationals SC ECNL G2008/2009,Internationals SC,47003,2,1,0,1,4,2.0,4,3,1
 5,Ohio Premier ECNL G2008/09,Ohio Premier,60137,2,1,1,0,3,1.5,2,1,1
-6,GTFC Impact ECNL G2008/09,GTFC Impact,108207,2,1,1,0,3,1.5,5,4,1
-7,Racing Louisville Academy ECNL G2008/09,LouCity / Racing Youth Academy,133007,3,1,1,1,4,1.33,9,5,4
+6,Racing Louisville Academy ECNL G2008/09,LouCity / Racing Youth Academy,133007,3,1,1,1,4,1.33,9,5,4
+7,GTFC Impact ECNL G2008/09,GTFC Impact,108207,3,1,1,1,4,1.33,8,7,1
 8,Indy Eleven ECNL G2008/09,Indy Eleven Academy,46997,2,0,0,2,2,1.0,3,3,0
 9,FC Alliance TN ECNL G2008/09,FC Alliance TN,134643,2,0,1,1,1,0.5,2,4,-2
 10,FC Pride Elite ECNL G2008/09,FC Pride,45768,2,0,1,1,1,0.5,1,6,-5

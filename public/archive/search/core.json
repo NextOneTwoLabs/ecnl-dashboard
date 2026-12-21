@@ -1,6 +1,6 @@
 {"schema":2
-,"build":"12ea6b77af862ca4"
-,"directoryBuild":"4d96d95923586ff9"
+,"build":"d0a1188b96e22231"
+,"directoryBuild":"73ad388cb01d97d4"
 ,"activeSeason":"2026-27"
 ,"seasons":["2020-21","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"]
 ,"birthYears":[2002,2014]
@@ -892,7 +892,7 @@
 ,{"b":[2005],"c":112,"e":[[1,2,2,"Round of 16"]],"s":[[1,46992,"Cleveland Force SC ECNL GU17",9,10,6,6],[2,46992,"Cleveland Force SC ECNL G05/04",9,11,6,6]]}
 ,{"b":[2003,2004],"c":112,"s":[[1,46993,"Cleveland Force SC ECNL GU18/U19",9,7,6,6]]}
 ,{"b":[2009],"best":2,"c":50,"e":[[3,6,7,"Round of 16"],[4,8,7,"Round of 16"],[5,10,0,"Round of 32"]],"s":[[1,46997,"Indiana Fire ECNL GU13",9,22,4,6],[2,46997,"Indiana Fire ECNL G09",9,23,4,6],[3,46997,"Indy Eleven Pro Academy ECNL G09",9,24,3,6],[4,46997,"Indy Eleven Pro Academy ECNL G09",9,25,6,12],[5,46997,"Indy Eleven Pro Academy ECNL G09",9,26,2,6],[6,46997,"Indy Eleven ECNL G2008/09",9,27,8,12]]}
-,{"b":[2009],"best":4,"c":59,"e":[[1,2,0,"Group 2/4"],[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[1,47003,"Internationals SC ECNL GU13",9,22,1,6],[2,47003,"Internationals SC ECNL G09",9,23,1,6],[3,47003,"Internationals SC ECNL G09",9,24,1,6],[4,47003,"Internationals SC ECNL G09",9,25,1,12],[5,47003,"Internationals SC ECNL G09",9,26,1,6],[6,47003,"Internationals SC ECNL G2008/2009",9,27,3,12]]}
+,{"b":[2009],"best":4,"c":59,"e":[[1,2,0,"Group 2/4"],[2,4,0,"Group 3/4"],[3,6,0,"Group 3/4"],[4,8,0,"Group 3/4"],[5,10,0,"Round of 32"],[5,12,11,""]],"s":[[1,47003,"Internationals SC ECNL GU13",9,22,1,6],[2,47003,"Internationals SC ECNL G09",9,23,1,6],[3,47003,"Internationals SC ECNL G09",9,24,1,6],[4,47003,"Internationals SC ECNL G09",9,25,1,12],[5,47003,"Internationals SC ECNL G09",9,26,1,6],[6,47003,"Internationals SC ECNL G2008/2009",9,27,4,12]]}
 ,{"b":[2009],"best":3,"c":41,"e":[[1,2,0,"Group 4/4"],[3,6,0,"Group 3/4"],[4,8,7,"Final"],[5,10,0,"Round of 32"]],"s":[[1,47010,"Ohio Elite Soccer Academy ECNL GU13",9,22,2,6],[2,47010,"Ohio Elite Soccer Academy ECNL G09",9,23,3,6],[3,47010,"Ohio Elite Soccer Academy ECNL G09",9,24,1,6],[4,47010,"Ohio Elite Soccer Academy ECNL G09",9,25,5,12],[5,47010,"Ohio Elite SA ECNL G09",9,26,1,6],[6,47010,"Ohio Elite SA ECNL G2008/09",9,27,2,12]]}
 ,{"b":[2009],"c":113,"e":[[4,8,2,"Quarterfinals"]],"s":[[1,47016,"Kings Hammer SC ECNL GU13",9,22,5,6],[2,47016,"Kings Hammer SC ECNL G09",9,23,4,6],[3,47016,"Kings Hammer SC ECNL G09",9,24,4,6],[4,47016,"Kings Hammer SC ECNL G09",9,25,7,12]]}
 ,{"b":[2008],"best":0,"c":113,"e":[[2,4,0,"Group 2/4"]],"s":[[1,47017,"Kings Hammer SC ECNL GU14",9,13,3,6],[2,47017,"Kings Hammer SC ECNL G08",9,14,1,6],[3,47017,"Kings Hammer SC ECNL G08",9,15,4,6],[4,47017,"Kings Hammer SC ECNL G08",9,16,9,12]]}
@@ -902,7 +902,7 @@
 ,{"b":[2003,2004],"c":113,"s":[[1,47023,"Kings Hammer SC ECNL GU18/U19",9,7,4,6]]}
 ,{"b":[2009],"best":0,"c":30,"e":[[4,8,0,"Group 3/4"],[5,12,11,""]],"s":[[1,47024,"Connecticut FC ECNL GU13",3,22,6,9],[2,47024,"Connecticut FC ECNL G09",3,23,5,8],[3,47024,"Connecticut FC ECNL G09",3,24,6,8],[4,47024,"Connecticut FC ECNL G09",3,25,4,9],[5,47024,"Connecticut FC United ECNL G09",3,26,7,9],[6,47024,"Connecticut FC United ECNL G2008/09",3,27,9,9]]}
 ,{"b":[2009],"best":2,"c":65,"e":[[1,2,0,"Group 3/4"],[2,4,0,"Group 4/4"],[3,6,0,"Round of 16"],[4,8,0,"Group 3/4"],[5,10,7,"Round of 16"]],"m":[1811,1812],"s":[[1,47036,"Tennessee Soccer Club ECNL GU13",9,22,1,6],[2,47036,"Tennessee Soccer Club ECNL G09",9,23,1,6],[3,47036,"Tennessee Soccer Club ECNL G09",9,24,2,6],[4,47036,"Tennessee SC ECNL G09",9,25,4,12],[5,47036,"Tennessee SC ECNL G09",9,26,3,6]]}
-,{"b":[2009],"c":60,"e":[[5,12,11,""]],"s":[[1,47038,"WNY Flash Academy ECNL GU13",9,22,4,6],[2,47038,"WNY Flash ECNL G09",9,23,6,6],[3,47038,"WNY Flash ECNL G09",9,24,5,6],[4,47038,"WNY Flash ECNL G09",9,25,9,12],[5,47038,"WNY Flash ECNL G09",9,26,4,6],[6,47038,"WNY Flash ECNL G2008/09",9,27,4,12]]}
+,{"b":[2009],"c":60,"e":[[5,12,11,""]],"s":[[1,47038,"WNY Flash Academy ECNL GU13",9,22,4,6],[2,47038,"WNY Flash ECNL G09",9,23,6,6],[3,47038,"WNY Flash ECNL G09",9,24,5,6],[4,47038,"WNY Flash ECNL G09",9,25,9,12],[5,47038,"WNY Flash ECNL G09",9,26,4,6],[6,47038,"WNY Flash ECNL G2008/09",9,27,3,12]]}
 ,{"b":[2009],"best":1,"c":114,"e":[[1,2,0,"Round of 16"],[2,4,0,"Round of 16"]],"s":[[1,47082,"DKSC ECNL GU13",6,22,2,12],[2,47082,"DKSC ECNL G09",6,23,1,12],[3,47082,"DKSC ECNL G09",6,24,15,16],[4,47082,"DKSC ECNL G09",6,25,13,16],[5,47082,"DKSC ECNL G09",6,26,12,16],[6,47082,"DKSC ECNL G2008/09",6,27,13,16]]}
 ,{"b":[2009],"c":61,"m":[1523],"s":[[1,49152,"Tampa Bay United ECNL GU13",4,22,3,7],[2,49152,"Tampa Bay United ECNL G09",4,23,14,16],[3,49152,"Tampa Bay United ECNL G09",4,24,15,16],[4,49152,"Tampa Bay United ECNL G09",4,25,14,16],[5,49152,"Tampa Bay United ECNL G09",4,26,15,16]]}
 ,{"b":[2009],"best":0,"c":43,"e":[[1,2,0,"Group 2/4"],[5,12,11,""]],"m":[1772,1773],"s":[[1,49621,"Santa Rosa United ECNL GU13",5,22,3,8],[2,49621,"Santa Rosa United ECNL G09",7,23,5,10],[3,49621,"Santa Rosa United ECNL G09",7,24,8,10],[4,49621,"Santa Rosa United ECNL G09",7,25,7,10],[5,49621,"Santa Rosa United ECNL G09",7,26,10,11]]}
@@ -1710,7 +1710,7 @@
 ,{"b":[2013,2014],"c":45,"mp":[1458],"s":[[6,106034,"CESA Liberty ECNL G2013/14",4,42,8,16]]}
 ,{"b":[2013,2014],"c":125,"s":[[6,106267,"Placer United ECNL G2013/14",7,42,6,12]]}
 ,{"b":[2013,2014],"c":1,"s":[[6,107988,"SLAMMERS FC ECNL G2013/14",0,42,3,17]]}
-,{"b":[2008,2009],"c":135,"mp":[1462],"s":[[6,108207,"GTFC Impact ECNL G2008/09",9,27,6,12]]}
+,{"b":[2008,2009],"c":135,"mp":[1462],"s":[[6,108207,"GTFC Impact ECNL G2008/09",9,27,7,12]]}
 ,{"b":[2009,2010],"c":135,"mp":[1462,1463],"s":[[6,108209,"GTFC Impact ECNL G2009/10",9,32,6,6]]}
 ,{"b":[2010,2011],"c":135,"mp":[1463,1464],"s":[[6,108210,"GTFC Impact ECNL G2010/11",9,36,6,6]]}
 ,{"b":[2011,2012],"c":135,"mp":[1464,1465],"s":[[6,108211,"GTFC Impact ECNL G2011/12",9,39,6,6]]}
@@ -1886,7 +1886,7 @@
 ,{"b":[2011,2012],"c":142,"mp":[1109,1232],"s":[[6,133000,"Racing Louisville Academy ECNL G2011/12",9,39,6,6]]}
 ,{"b":[2010,2011],"c":142,"mp":[971,1109],"s":[[6,133002,"Racing Louisville Academy ECNL G2010/11",9,36,5,6]]}
 ,{"b":[2009,2010],"c":142,"mp":[872,971],"s":[[6,133004,"Racing Louisville Academy ECNL G2009/10",9,32,4,6]]}
-,{"b":[2008,2009],"c":142,"mp":[872],"s":[[6,133007,"Racing Louisville Academy ECNL G2008/09",9,27,7,12]]}
+,{"b":[2008,2009],"c":142,"mp":[872],"s":[[6,133007,"Racing Louisville Academy ECNL G2008/09",9,27,6,12]]}
 ,{"b":[2008,2009],"c":108,"mp":[734],"s":[[6,133009,"Legends FC (CA) ECNL G2008/09",0,27,7,17]]}
 ,{"b":[2009,2010],"c":108,"mp":[734,992],"s":[[6,133022,"Legends FC (CA) ECNL G2009/10",0,32,3,17]]}
 ,{"b":[2010,2011],"c":108,"mp":[992,1083],"s":[[6,133024,"Legends FC (CA) ECNL G2010/11",0,36,3,17]]}
