@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:27:36Z",
+  "updatedAt": "2026-12-23T20:32:07Z",
   "activeSeason": "2026-27",
   "runDate": "2026-12-23",
   "sweep": false,
@@ -7,13 +7,13 @@
   "lastSweepDate": "2026-12-23",
   "lastClubSweepDate": "2026-12-02",
   "lastClubSweepAttempt": "2026-12-02",
-  "historyAsOf": "2026-12-23T13:27:36Z",
+  "historyAsOf": "2026-12-23T20:32:07Z",
   "flightsConsidered": 65,
   "flightsRefreshed": 10,
   "standingsRefreshed": 0,
   "requests": 10,
   "failed": 0,
-  "durationSeconds": 7.9,
+  "durationSeconds": 10.4,
   "pendingResultFlights": 10,
   "pendingResultGames": 10
 }
