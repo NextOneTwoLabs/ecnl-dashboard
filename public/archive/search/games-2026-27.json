@@ -1,7 +1,7 @@
 {"schema":1
 ,"season":"2026-27"
 ,"base":"2026-07-01"
-,"build":"fefddd7add76e176"
+,"build":"082181651fb71e32"
 ,"flights":{
 "40551":[4263,"c","GU13","ECNL"]
 ,"40552":[4263,"c","GU14","ECNL"]
@@ -3884,8 +3884,8 @@
 ,[1,2631100,40588,132998,71387,null,null,null,null,2232,3,null,[1,0]]
 ,[1,2831415,40587,81549,108214,null,null,null,null,4218,3,null,[1,0]]
 ,[1,2831230,40588,71387,108213,null,null,null,null,4218,3,null,[1,0]]
-,[1,2830900,40587,71160,81322,null,null,null,null,433,"OT 11v11",null,[1,0]]
-,[1,2831045,40588,69614,80685,null,null,null,null,433,"OT 11v11",null,[1,0]]
+,[1,2831315,40587,71160,81322,null,null,null,null,433,"OT 11v11",null,[1,0]]
+,[1,2831500,40588,69614,80685,null,null,null,null,433,"OT 11v11",null,[1,0]]
 ,[1,2831000,40587,69943,111880,null,null,null,null,421,10,null,[1,0]]
 ,[1,2831130,40588,69457,71192,null,null,null,null,421,10,null,[1,0]]
 ,[1,2830900,40587,132995,82462,null,null,null,null,2232,3,null,[1,0]]
@@ -3982,7 +3982,7 @@
 ,[1,1441000,40592,45768,133007,0,5,null,null,1862,1,null,[1,0]]
 ,[1,2281300,40592,45768,47010,null,null,null,null,8024,1,null,[1,0]]
 ,[1,2411430,40592,133467,46987,null,null,null,null,2751,1,null,[1,0]]
-,[1,2419999,40592,134643,47003,null,null,null,null,null,null,null,[1,0]]
+,[1,2411430,40592,134643,47003,null,null,null,null,5466,1,null,[1,0]]
 ,[1,2429999,40592,133467,47003,null,null,null,null,null,null,null,[1,0]]
 ,[1,2429999,40592,134643,46987,null,null,null,null,null,null,null,[1,0]]
 ,[1,2481530,40592,47010,133467,null,null,null,null,458,"Lower Field",null,[1,0]]
@@ -4001,7 +4001,7 @@
 ,[1,2621430,40592,47003,4298,null,null,null,null,433,"OT 11v11",null,[1,0]]
 ,[1,2629999,40592,108207,46997,null,null,null,null,null,null,null,[1,0]]
 ,[1,2629999,40592,60137,45768,null,null,null,null,null,null,null,[1,0]]
-,[1,2639999,40592,46987,4298,null,null,null,null,null,null,null,[1,0]]
+,[1,2631500,40592,46987,4298,null,null,null,null,4218,4,null,[1,0]]
 ,[1,2631430,40592,47003,47038,null,null,null,null,433,"OT 11v11",null,[1,0]]
 ,[1,2639999,40592,108207,45768,null,null,null,null,null,null,null,[1,0]]
 ,[1,2639999,40592,60137,46997,null,null,null,null,null,null,null,[1,0]]
@@ -7191,9 +7191,9 @@
 ,[1,2410900,41862,133464,60141,null,null,null,null,2751,1,null,[1,0]]
 ,[1,2410830,41863,133465,60170,null,null,null,null,2751,2,null,[1,0]]
 ,[1,2411200,41864,133466,46986,null,null,null,null,2751,1,null,[1,0]]
-,[1,2419999,41862,134640,61433,null,null,null,null,null,null,null,[1,0]]
-,[1,2419999,41863,134641,54724,null,null,null,null,null,null,null,[1,0]]
-,[1,2419999,41864,134642,47002,null,null,null,null,null,null,null,[1,0]]
+,[1,2410900,41862,134640,61433,null,null,null,null,5466,1,null,[1,0]]
+,[1,2411045,41863,134641,54724,null,null,null,null,5466,1,null,[1,0]]
+,[1,2411230,41864,134642,47002,null,null,null,null,5466,1,null,[1,0]]
 ,[1,2429999,41862,133464,61433,null,null,null,null,null,null,null,[1,0]]
 ,[1,2429999,41863,133465,54724,null,null,null,null,null,null,null,[1,0]]
 ,[1,2429999,41864,133466,47002,null,null,null,null,null,null,null,[1,0]]
@@ -7263,9 +7263,9 @@
 ,[1,2629999,41861,71333,59612,null,null,null,null,null,null,null,[1,0]]
 ,[1,2629999,41860,65017,45765,null,null,null,null,null,null,null,[1,0]]
 ,[1,2629999,41859,65018,45767,null,null,null,null,null,null,null,[1,0]]
-,[1,2639999,41861,60141,69761,null,null,null,null,null,null,null,[1,0]]
-,[1,2639999,41860,60170,82213,null,null,null,null,null,null,null,[1,0]]
-,[1,2639999,41859,46986,60737,null,null,null,null,null,null,null,[1,0]]
+,[1,2630900,41861,60141,69761,null,null,null,null,4218,4,null,[1,0]]
+,[1,2631100,41860,60170,82213,null,null,null,null,4218,4,null,[1,0]]
+,[1,2631300,41859,46986,60737,null,null,null,null,4218,4,null,[1,0]]
 ,[1,2630900,41861,61433,61753,null,null,null,null,433,"OT 11v11",null,[1,0]]
 ,[1,2631045,41860,54724,36933,null,null,null,null,433,"OT 11v11",null,[1,0]]
 ,[1,2631230,41859,47002,47037,null,null,null,null,433,"OT 11v11",null,[1,0]]
