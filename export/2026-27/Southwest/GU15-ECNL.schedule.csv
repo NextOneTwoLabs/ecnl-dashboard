@@ -62,7 +62,6 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2026-11-21,02:45 PM,Group Play,LAFC So Cal ECNL G2011/12,0,3,So Cal Blues ECNL G2011/12,Oak Park High School,Stadium,On Time,1085718
 2026-11-21,05:00 PM,Group Play,Legends FC Del Mar ECNL G2011/12,3,1,Pateadores ECNL G2011/12,Miramesa High School ,Field 1 - Stadium,On Time,1085730
 2026-11-22,09:00 AM,Group Play,Phoenix Rising FC ECNL G2011/12,2,6,San Diego Surf ECNL G2011/12,Reata Sports Complex,Field 18,On Time,1085754
-2026-11-22,02:45 PM,Group Play,Beach Futbol Club (CA) ECNL G2011/12,,,Legends FC (CA) ECNL G2011/12,El Camino College,Stadium,On Time,1085472
 2027-03-13,02:45 PM,Group Play,LAFC So Cal ECNL G2011/12,,,Rebels SC ECNL G2011/12,Oak Park High School,Stadium,On Time,1085394
 2027-03-20,TBD,Group Play,Beach Futbol Club (CA) ECNL G2011/12,,,Eagles SC ECNL G2011/12,,,On Time,1085760
 2027-03-20,TBD,Group Play,LAFC So Cal ECNL G2011/12,,,Arizona Arsenal ECNL G2011/12,,,On Time,1085772
@@ -89,6 +88,7 @@ date,time,type,homeTeam,homeScore,awayScore,awayTeam,complex,venue,status,matchI
 2027-04-10,01:00 PM,Group Play,San Diego Surf ECNL G2011/12,,,Legends FC (CA) ECNL G2011/12,Surf Sports Park,Field 4,On Time,1085880
 2027-04-11,TBD,Group Play,Arizona Arsenal ECNL G2011/12,,,Pateadores ECNL G2011/12,,,On Time,1085892
 2027-04-11,TBD,Group Play,SLAMMERS FC ECNL G2011/12,,,Phoenix Rising FC ECNL G2011/12,,,On Time,1085898
+2027-04-11,02:45 PM,Group Play,Beach Futbol Club (CA) ECNL G2011/12,,,Legends FC (CA) ECNL G2011/12,El Camino College,Stadium,On Time,1085472
 2027-04-17,TBD,Group Play,Arizona Arsenal ECNL G2011/12,,,So Cal Blues ECNL G2011/12,,,On Time,1085904
 2027-04-17,TBD,Group Play,Legends FC Del Mar ECNL G2011/12,,,LAFC So Cal ECNL G2011/12,,,On Time,1085910
 2027-04-17,TBD,Group Play,LV Heat Surf ECNL G2011/12,,,Eagles SC ECNL G2011/12,,,On Time,1085916
